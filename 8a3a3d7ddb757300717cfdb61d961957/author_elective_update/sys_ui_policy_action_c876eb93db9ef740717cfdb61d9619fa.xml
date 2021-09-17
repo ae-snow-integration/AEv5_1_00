@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>catalog_questions</field>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-07-03 06:15:51</sys_created_on>
+        <sys_id>c876eb93db9ef740717cfdb61d9619fa</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>catalog_questions</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ui_policy_action_c876eb93db9ef740717cfdb61d9619fa</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-07-10 07:54:00</sys_updated_on>
+        <table>x_aetp_ae500_automationedge_mappings</table>
+        <ui_policy display_value="AETP ShowHideFields-CatalogOrNot">60de5f5fdb5ef740717cfdb61d961963</ui_policy>
+        <visible>false</visible>
+    </sys_ui_policy_action>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_ui_policy_action_c876eb93db9ef740717cfdb61d9619fa</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>catalog_questions</field>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-07-03 06:15:51</sys_created_on>
+        <sys_id>c876eb93db9ef740717cfdb61d9619fa</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>catalog_questions</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ui_policy_action_c876eb93db9ef740717cfdb61d9619fa</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-07-10 07:54:00</sys_updated_on>
+        <table>x_aetp_ae500_automationedge_mappings</table>
+        <ui_policy display_value="AETP ShowHideFields-CatalogOrNot">60de5f5fdb5ef740717cfdb61d961963</ui_policy>
+        <visible>false</visible>
+    </sys_ui_policy_action>
+</record_update>]]></payload>
+        <payload_hash>493440823</payload_hash>
+        <record_name>catalog_questions</record_name>
+        <reverted_from/>
+        <source>9a66ceef1b236410e4546395604bcba4</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>current</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2021-04-22 09:46:56</sys_created_on>
+        <sys_id>6c860e231b636410e4546395604bcbad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>178f8f9b1430000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2021-04-22 09:46:56</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>2c860e23ed636410ac7a6ddd9e1c44ad</update_guid>
+        <update_guid_history>2c860e23ed636410ac7a6ddd9e1c44ad:493440823</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 07:21:30</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>0fda503995164cc4866152fb7bb07e64</sys_id>
+        <sys_metadata>c876eb93db9ef740717cfdb61d9619fa</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>catalog_questions</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="">60de5f5fdb5ef740717cfdb61d961963</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_c876eb93db9ef740717cfdb61d9619fa</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_c876eb93db9ef740717cfdb61d9619fa">6c860e231b636410e4546395604bcbad</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 07:21:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

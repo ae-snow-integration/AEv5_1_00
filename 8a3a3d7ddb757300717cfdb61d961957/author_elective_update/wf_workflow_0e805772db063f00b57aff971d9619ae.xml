@@ -1,0 +1,1902 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="wf_workflow_version">
+    <wf_workflow_version action="DELETE">
+        <active>true</active>
+        <activity_stages>{"activities":{},"stages":{},"subflows":[],"ends":["fd25a671dbea14505a70fdb61d961978"]}</activity_stages>
+        <after_business_rules>false</after_business_rules>
+        <checked_out/>
+        <checked_out_by/>
+        <column_renderer display_value="Workflow-driven">a56213111b030100adca1e094f0713ac</column_renderer>
+        <condition/>
+        <condition_type/>
+        <description>Core Integration Workflow for Automating the Service Catalog through 3rd Party Application - AutomationEdge</description>
+        <expected_sequences>f125a671dbea14505a70fdb61d96197a,2125ee31dbea14505a70fdb61d96193b,6525ee31dbea14505a70fdb61d961942,a925ee31dbea14505a70fdb61d96193e,2525ee31dbea14505a70fdb61d96193d,fd25a671dbea14505a70fdb61d961978</expected_sequences>
+        <expected_time>1970-01-01 14:00:00</expected_time>
+        <expected_time_type/>
+        <full_sequences>f125a671dbea14505a70fdb61d96197a,2125ee31dbea14505a70fdb61d96193b,6525ee31dbea14505a70fdb61d961942,a925ee31dbea14505a70fdb61d96193e,2525ee31dbea14505a70fdb61d96193d,fd25a671dbea14505a70fdb61d961978</full_sequences>
+        <journal/>
+        <max_activity_count>100</max_activity_count>
+        <name>AutomationEdge Integration - Service Catalog Automation</name>
+        <not_cacheable>false</not_cacheable>
+        <on_cancel><![CDATA[// This script executes if the workflow is cancelled.// The global variable context_sys_id contains the sys_id of the cancelled workflow context.]]></on_cancel>
+        <order>100</order>
+        <pin_type>set_by_activity</pin_type>
+        <published>true</published>
+        <relative_duration/>
+        <requires_ert>true</requires_ert>
+        <run_multiple>false</run_multiple>
+        <schedule/>
+        <stage_field>stage</stage_field>
+        <stage_order>computed</stage_order>
+        <start display_value="Begin">f125a671dbea14505a70fdb61d96197a</start>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2525ee31dbea14505a70fdb61d961938</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:22:49</sys_updated_on>
+        <table>sc_req_item</table>
+        <timezone/>
+        <validated>false</validated>
+        <workflow display_value="AutomationEdge Integration - Service Catalog Automation">0e805772db063f00b57aff971d9619ae</workflow>
+    </wf_workflow_version>
+    <wf_workflow action="DELETE">
+        <access>public</access>
+        <description>Core Integration Workflow for Automating the Service Catalog through 3rd Party Application - AutomationEdge</description>
+        <name>AutomationEdge Integration - Service Catalog Automation</name>
+        <preview/>
+        <sys_class_name>wf_workflow</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-19 05:07:15</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0e805772db063f00b57aff971d9619ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AutomationEdge Integration - Service Catalog Automation</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>wf_workflow_0e805772db063f00b57aff971d9619ae</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-06-19 05:07:15</sys_updated_on>
+        <table>sc_req_item</table>
+        <template>false</template>
+        <vars/>
+    </wf_workflow>
+    <wf_stage action="DELETE">
+        <name>Completed</name>
+        <ola>1970-01-01 00:00:00</ola>
+        <order>1100</order>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e125ee31dbea14505a70fdb61d96193a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>complete</value>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+    </wf_stage>
+    <wf_stage action="DELETE">
+        <name>Delivery</name>
+        <ola>1970-01-03 00:00:00</ola>
+        <order>140</order>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6125ee31dbea14505a70fdb61d96193a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>delivery</value>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+    </wf_stage>
+    <wf_stage action="DELETE">
+        <name>Fulfillment</name>
+        <ola>1970-01-02 00:00:00</ola>
+        <order>120</order>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6525ee31dbea14505a70fdb61d96193a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>fulfillment</value>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+    </wf_stage>
+    <wf_stage action="DELETE">
+        <name>Request Cancelled</name>
+        <ola>1970-01-01 00:00:00</ola>
+        <order>1000</order>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>ad25ee31dbea14505a70fdb61d961939</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>Request Cancelled</value>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+    </wf_stage>
+    <wf_stage action="DELETE">
+        <name>Request Approved</name>
+        <ola>1970-01-01 00:00:00</ola>
+        <order>90</order>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6925ee31dbea14505a70fdb61d96193a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>request_approved</value>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+    </wf_stage>
+    <wf_stage action="DELETE">
+        <name>Waiting for Approval</name>
+        <ola>1970-01-02 00:00:00</ola>
+        <order>100</order>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e525ee31dbea14505a70fdb61d96193a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>waiting_for_approval</value>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+    </wf_stage>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Begin">c7a5e32c0a0a0b3a002377c24ed8ea76</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>1</databus_lookup_id>
+        <height/>
+        <input/>
+        <is_parent>false</is_parent>
+        <name>Begin</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>f125a671dbea14505a70fdb61d96197a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width>80</width>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+        <x>18</x>
+        <y>18</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=f125a671dbea14505a70fdb61d96197a"/>
+    <wf_condition action="DELETE">
+        <activity display_value="Begin">f125a671dbea14505a70fdb61d96197a</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>3125a671dbea14505a70fdb61d96197b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Catalog Task">38891b6f0a0a0b1e00efdfdd77602027</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>4</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>Create Automation Catalog Task</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6525ee31dbea14505a70fdb61d961942</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+        <x>227</x>
+        <y>13</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=6525ee31dbea14505a70fdb61d961942"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2125a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7f2bd33c0a801650021da8ff242a081</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2925a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">c360b4100a0a0ba97c533f1148325820</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>700</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2d25a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f68b111c0a800662a07dc10fa198c4f</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1660</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>3125a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&#13;
+var logPrefix = logPrefix + 'AEWF : SCA : Create Automation Catalog Task : ';&#13;
+logPrefix = 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&#13;
+task.short_description='Automation Catalog Task for ' + current.number + ' - Workflow - ' + workflow.scratchpad.wfName;&#13;
+task.x_aetp_ae500_automationedge_mapping=workflow.scratchpad.payloadJson;&#13;
+task.request_item = current.sys_id;&#13;
+task.state = 1;&#13;
+</value>
+        <variable display_value="">98b96f90c0a800666b58ec516f330397</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>3525a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f722677c0a800664d3a879fadd87bfc</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>720</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>3d25a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f6d4120c0a8006655edc4495deb43ab</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1650</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6125ee31dbea14505a70fdb61d961943</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>1</value>
+        <variable display_value="">98b91165c0a800665c43a410b6f29fe5</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>250</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6525a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">c360b80b0a0a0ba97c533f11a0c9814c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6925a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>Automation Catalog Task for </value>
+        <variable display_value="">d7f61655c0a8016500793dd16da8beff</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>7125a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7ec9d5cc0a8016500a4ed439b25f438</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>7925a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f5ec60dc0a800667063095e6702d1ee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1000</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>7d25a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>Fields</value>
+        <variable display_value="">d7ee92ddc0a8016500b307a89bbf3db1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>2000</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a125a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>// Set 'answer' to the number of seconds this timer should wait&#13;
+answer = 0;</value>
+        <variable display_value="">8f79bbdbc0a80066479b2d5ea4863c24</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1500</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a525a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7f79afac0a80165001b98ae987d06a5</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>ad25a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7f3c998c0a8016500d0204c0005453b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>ad25ee31dbea14505a70fdb61d961942</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f63ae0fc0a80066697c832ba44df4e1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>610</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>b525a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f6728b4c0a80066478f02b692654b58</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>620</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>b925a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>08fcd0830a0a0b2600079f56b1adb9ae</value>
+        <variable display_value="">8f6814cfc0a8006605477949c2fa6e6e</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>710</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e125a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f6c1eb6c0a8006633bb0f81ef62d520</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e925a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>3bf802c20a0a0b52008e2859cd8abcf2</value>
+        <variable display_value="">8f630a2cc0a80066385b16d90585802d</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1700</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e925ee31dbea14505a70fdb61d961942</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">acb99baa0a0a0ba300d0938182192ad4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>40</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>ed25a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>0</value>
+        <variable display_value="">c360af110a0a0ba97c533f11e09f464f</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>f125a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7f6e527c0a801650053e44a74e34315</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>f525a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="">d7eb710cc0a80165001dace00d26aee0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>10</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>f525a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>sc_task</value>
+        <variable display_value="">d7eb710cc0a80165001dace00d26aee0</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>20</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>7125a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7ec9d5cc0a8016500a4ed439b25f438</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>40</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>ed25a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>0</value>
+        <variable display_value="">c360af110a0a0ba97c533f11e09f464f</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>7925a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f5ec60dc0a800667063095e6702d1ee</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>250</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6525a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">c360b80b0a0a0ba97c533f11a0c9814c</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>3525a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f722677c0a800664d3a879fadd87bfc</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e925a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>3bf802c20a0a0b52008e2859cd8abcf2</value>
+        <variable display_value="">8f630a2cc0a80066385b16d90585802d</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>ad25ee31dbea14505a70fdb61d961942</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f63ae0fc0a80066697c832ba44df4e1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>610</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>b525a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f6728b4c0a80066478f02b692654b58</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>620</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>b925a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>08fcd0830a0a0b2600079f56b1adb9ae</value>
+        <variable display_value="">8f6814cfc0a8006605477949c2fa6e6e</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>700</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2d25a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f68b111c0a800662a07dc10fa198c4f</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>710</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e125a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f6c1eb6c0a8006633bb0f81ef62d520</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>720</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>3d25a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">8f6d4120c0a8006655edc4495deb43ab</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1000</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>7d25a671dbea14505a70fdb61d961976</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>Fields</value>
+        <variable display_value="">d7ee92ddc0a8016500b307a89bbf3db1</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2125a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7f2bd33c0a801650021da8ff242a081</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>ad25a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7f3c998c0a8016500d0204c0005453b</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6925a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>Automation Catalog Task for </value>
+        <variable display_value="">d7f61655c0a8016500793dd16da8beff</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1400</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>f125a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7f6e527c0a801650053e44a74e34315</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1500</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a525a671dbea14505a70fdb61d961974</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">d7f79afac0a80165001b98ae987d06a5</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1600</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2925a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">c360b4100a0a0ba97c533f1148325820</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1650</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6125ee31dbea14505a70fdb61d961943</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>1</value>
+        <variable display_value="">98b91165c0a800665c43a410b6f29fe5</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1660</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>3125a671dbea14505a70fdb61d961977</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&#13;
+var logPrefix = logPrefix + 'AEWF : SCA : Create Automation Catalog Task : ';&#13;
+logPrefix = 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&#13;
+task.short_description='Automation Catalog Task for ' + current.number + ' - Workflow - ' + workflow.scratchpad.wfName;&#13;
+task.x_aetp_ae500_automationedge_mapping=workflow.scratchpad.payloadJson;&#13;
+task.request_item = current.sys_id;&#13;
+task.state = 1;&#13;
+</value>
+        <variable display_value="">98b96f90c0a800666b58ec516f330397</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>1700</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e925ee31dbea14505a70fdb61d961942</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">acb99baa0a0a0ba300d0938182192ad4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>6525ee31dbea14505a70fdb61d961942</document_key>
+        <order>2000</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a125a671dbea14505a70fdb61d961975</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>// Set 'answer' to the number of seconds this timer should wait&#13;
+answer = 0;</value>
+        <variable display_value="">8f79bbdbc0a80066479b2d5ea4863c24</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="Create Automation Catalog Task">6525ee31dbea14505a70fdb61d961942</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>b525a671dbea14505a70fdb61d961978</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="End">c7a66f7d0a0a0b3a004544a6d2f14076</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>2</databus_lookup_id>
+        <height/>
+        <input/>
+        <is_parent>false</is_parent>
+        <name>End</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>fd25a671dbea14505a70fdb61d961978</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width>80</width>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+        <x>790</x>
+        <y>238</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=fd25a671dbea14505a70fdb61d961978"/>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Run Script">db8c65aec0a8016501d00259bc7203a4</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>3</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>Generate Payload for AutomationEdge Call</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2125ee31dbea14505a70fdb61d96193b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:21:52</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+        <x>18</x>
+        <y>114</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=2125ee31dbea14505a70fdb61d96193b"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>2125ee31dbea14505a70fdb61d96193b</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6925ee31dbea14505a70fdb61d96193b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:21:52</sys_updated_on>
+        <value>var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&#13;
+var logPrefix = 'AEWF : SCA : Generate Payload for AutomationEdge Call : ';&#13;
+try{&#13;
+	var currentItemID = current.cat_item;&#13;
+	var currentRequest = current.request.number;&#13;
+	logPrefix = logPrefix + 'REQUEST ' + currentRequest + ' : RITM ' + current.number + ' : ';&#13;
+	var workflowName = '', questionName = '', jsonPayload = '', cfgSource = '', cfgOrg = '';&#13;
+	var catalogQuery = 'is_catalog_automation=true^catalog_itemISNOTEMPTY^workflow_name_stringISNOTEMPTY^catalog_item=' + currentItemID;&#13;
+	if(logger)&#13;
+		gs.debug(logPrefix + 'Query String : ' + catalogQuery);&#13;
+	var gr=new GlideRecord('x_aetp_ae500_automationedge_mappings');&#13;
+	gr.addEncodedQuery(catalogQuery);&#13;
+	gr.query();&#13;
+	if(gr.next()){&#13;
+		workflowName = gr.workflow_name_string;&#13;
+		jsonPayload = JSON.parse(gr.automationedge_payload);&#13;
+		cfgOrg = gr.automationedge_configuration.organization_code.toString();&#13;
+		cfgSource = gr.automationedge_configuration.source.toString();&#13;
+		if(logger)&#13;
+			gs.debug(logPrefix + workflowName + ' : ' + gr.automationedge_payload + ' : ' + cfgOrg);&#13;
+	}&#13;
+	var parmsString = JSON.stringify(jsonPayload.params);&#13;
+	if(logger)&#13;
+		gs.debug(logPrefix + 'Query String : ' + catalogQuery);&#13;
+	&#13;
+	var questions= new GlideRecord('sc_item_option_mtom');&#13;
+	questions.addQuery('request_item', current.sys_id);&#13;
+	questions.query();&#13;
+	if(questions.hasNext()){&#13;
+		while(questions.next()){&#13;
+			var qName = questions.sc_item_option.item_option_new.name;&#13;
+			var qValue = questions.sc_item_option.value;&#13;
+			parmsString = parmsString.replace(qName, qValue);&#13;
+		}&#13;
+	}&#13;
+	jsonPayload.params = JSON.parse(parmsString);&#13;
+	jsonPayload.sourceId=current.sys_id.toString();&#13;
+	jsonPayload.userId = gs.getUserName();&#13;
+	jsonPayload.source = cfgSource;&#13;
+	jsonPayload.orgCode = cfgOrg;&#13;
+	workflow.scratchpad.wfName = jsonPayload.workflowName;&#13;
+	workflow.scratchpad.payloadJson = JSON.stringify(jsonPayload);&#13;
+	if(logger)&#13;
+		gs.debug(logPrefix + workflow.scratchpad.wfName + ' - ' + workflow.scratchpad.payloadJson);&#13;
+}catch(e){&#13;
+	gs.debug('EXCEPTION RAISED : ' + logPrefix + e);&#13;
+}&#13;
+</value>
+        <variable display_value="">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>2125ee31dbea14505a70fdb61d96193b</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>6925ee31dbea14505a70fdb61d96193b</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:21:52</sys_updated_on>
+        <value>var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&#13;
+var logPrefix = 'AEWF : SCA : Generate Payload for AutomationEdge Call : ';&#13;
+try{&#13;
+	var currentItemID = current.cat_item;&#13;
+	var currentRequest = current.request.number;&#13;
+	logPrefix = logPrefix + 'REQUEST ' + currentRequest + ' : RITM ' + current.number + ' : ';&#13;
+	var workflowName = '', questionName = '', jsonPayload = '', cfgSource = '', cfgOrg = '';&#13;
+	var catalogQuery = 'is_catalog_automation=true^catalog_itemISNOTEMPTY^workflow_name_stringISNOTEMPTY^catalog_item=' + currentItemID;&#13;
+	if(logger)&#13;
+		gs.debug(logPrefix + 'Query String : ' + catalogQuery);&#13;
+	var gr=new GlideRecord('x_aetp_ae500_automationedge_mappings');&#13;
+	gr.addEncodedQuery(catalogQuery);&#13;
+	gr.query();&#13;
+	if(gr.next()){&#13;
+		workflowName = gr.workflow_name_string;&#13;
+		jsonPayload = JSON.parse(gr.automationedge_payload);&#13;
+		cfgOrg = gr.automationedge_configuration.organization_code.toString();&#13;
+		cfgSource = gr.automationedge_configuration.source.toString();&#13;
+		if(logger)&#13;
+			gs.debug(logPrefix + workflowName + ' : ' + gr.automationedge_payload + ' : ' + cfgOrg);&#13;
+	}&#13;
+	var parmsString = JSON.stringify(jsonPayload.params);&#13;
+	if(logger)&#13;
+		gs.debug(logPrefix + 'Query String : ' + catalogQuery);&#13;
+	&#13;
+	var questions= new GlideRecord('sc_item_option_mtom');&#13;
+	questions.addQuery('request_item', current.sys_id);&#13;
+	questions.query();&#13;
+	if(questions.hasNext()){&#13;
+		while(questions.next()){&#13;
+			var qName = questions.sc_item_option.item_option_new.name;&#13;
+			var qValue = questions.sc_item_option.value;&#13;
+			parmsString = parmsString.replace(qName, qValue);&#13;
+		}&#13;
+	}&#13;
+	jsonPayload.params = JSON.parse(parmsString);&#13;
+	jsonPayload.sourceId=current.sys_id.toString();&#13;
+	jsonPayload.userId = gs.getUserName();&#13;
+	jsonPayload.source = cfgSource;&#13;
+	jsonPayload.orgCode = cfgOrg;&#13;
+	workflow.scratchpad.wfName = jsonPayload.workflowName;&#13;
+	workflow.scratchpad.payloadJson = JSON.stringify(jsonPayload);&#13;
+	if(logger)&#13;
+		gs.debug(logPrefix + workflow.scratchpad.wfName + ' - ' + workflow.scratchpad.payloadJson);&#13;
+}catch(e){&#13;
+	gs.debug('EXCEPTION RAISED : ' + logPrefix + e);&#13;
+}&#13;
+</value>
+        <variable display_value="">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="Generate Payload for AutomationEdge Call">2125ee31dbea14505a70fdb61d96193b</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a925ee31dbea14505a70fdb61d96193c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="If">98f621ca0a0a0b5900f7c291f5e45a0e</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>5</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>If Sequential?</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a925ee31dbea14505a70fdb61d96193e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+        <x>345</x>
+        <y>145</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=a925ee31dbea14505a70fdb61d96193e"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>a925ee31dbea14505a70fdb61d96193e</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2125ee31dbea14505a70fdb61d96193f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">493cba6a0a6a803f07df24b118473551</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>a925ee31dbea14505a70fdb61d96193e</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a525ee31dbea14505a70fdb61d96193f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&#13;
+var logPrefix = 'AEWF : SCA : If Sequential? : ';&#13;
+logPrefix = logPrefix + 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&#13;
+&#13;
+answer=checkSeq();&#13;
+&#13;
+function checkSeq(){&#13;
+	var st = '';&#13;
+	var rs=new GlideRecord('sc_request');&#13;
+	rs.get(current.request);&#13;
+	if(rs.isValidRecord()){&#13;
+		if(rs.state&lt;2){&#13;
+			rs.state=2;&#13;
+			st=rs.state;&#13;
+			rs.update();&#13;
+			if(logger)&#13;
+				gs.info(logPrefix + ' Marked Request in Progress');&#13;
+		}else{&#13;
+			st=rs.state;&#13;
+		}&#13;
+	}&#13;
+	if(current.x_aetp_ae500_sequential==false &amp;&amp; st==2){&#13;
+			if(logger)&#13;
+				gs.info(logPrefix + ' RITM Not Sequential : Marked In Progress');&#13;
+		current.state=2;&#13;
+		var gr=new GlideRecord('sc_task');&#13;
+		gr.addQuery('request_item',current.sys_id);&#13;
+		gr.query();&#13;
+		while(gr.next()){&#13;
+			if(logger)&#13;
+				gs.info(logPrefix + gr.number + ' Task Not Sequential : Marked In Progress');&#13;
+			gr.state=2;&#13;
+			gr.update();&#13;
+		}&#13;
+		return 'no';&#13;
+	}&#13;
+	return 'yes';&#13;
+}&#13;
+</value>
+        <variable display_value="">c35e50810a0a0ba96248a709b450fc32</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>a925ee31dbea14505a70fdb61d96193e</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e125ee31dbea14505a70fdb61d96193f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>1</value>
+        <variable display_value="">493d2c1d0a6a803f3217a75738ea3289</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>a925ee31dbea14505a70fdb61d96193e</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2125ee31dbea14505a70fdb61d96193f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value/>
+        <variable display_value="">493cba6a0a6a803f07df24b118473551</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>a925ee31dbea14505a70fdb61d96193e</document_key>
+        <order>200</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>e125ee31dbea14505a70fdb61d96193f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>1</value>
+        <variable display_value="">493d2c1d0a6a803f3217a75738ea3289</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>a925ee31dbea14505a70fdb61d96193e</document_key>
+        <order>300</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a525ee31dbea14505a70fdb61d96193f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <value>var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&#13;
+var logPrefix = 'AEWF : SCA : If Sequential? : ';&#13;
+logPrefix = logPrefix + 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&#13;
+&#13;
+answer=checkSeq();&#13;
+&#13;
+function checkSeq(){&#13;
+	var st = '';&#13;
+	var rs=new GlideRecord('sc_request');&#13;
+	rs.get(current.request);&#13;
+	if(rs.isValidRecord()){&#13;
+		if(rs.state&lt;2){&#13;
+			rs.state=2;&#13;
+			st=rs.state;&#13;
+			rs.update();&#13;
+			if(logger)&#13;
+				gs.info(logPrefix + ' Marked Request in Progress');&#13;
+		}else{&#13;
+			st=rs.state;&#13;
+		}&#13;
+	}&#13;
+	if(current.x_aetp_ae500_sequential==false &amp;&amp; st==2){&#13;
+			if(logger)&#13;
+				gs.info(logPrefix + ' RITM Not Sequential : Marked In Progress');&#13;
+		current.state=2;&#13;
+		var gr=new GlideRecord('sc_task');&#13;
+		gr.addQuery('request_item',current.sys_id);&#13;
+		gr.query();&#13;
+		while(gr.next()){&#13;
+			if(logger)&#13;
+				gs.info(logPrefix + gr.number + ' Task Not Sequential : Marked In Progress');&#13;
+			gr.state=2;&#13;
+			gr.update();&#13;
+		}&#13;
+		return 'no';&#13;
+	}&#13;
+	return 'yes';&#13;
+}&#13;
+</value>
+        <variable display_value="">c35e50810a0a0ba96248a709b450fc32</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="If Sequential?">a925ee31dbea14505a70fdb61d96193e</activity>
+        <condition>activity.result == 'no'</condition>
+        <condition_default display_value="No">c1eff6430a0a0b59000f955abe842c94</condition_default>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>false</is_positive>
+        <name>No</name>
+        <order>200</order>
+        <short_description/>
+        <skip_during_generate>true</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a125ee31dbea14505a70fdb61d961940</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+    </wf_condition>
+    <wf_condition action="DELETE">
+        <activity display_value="If Sequential?">a925ee31dbea14505a70fdb61d96193e</activity>
+        <condition>activity.result == 'yes'</condition>
+        <condition_default display_value="Yes">c1ef63200a0a0b59005ef89bae78feb7</condition_default>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Yes</name>
+        <order>100</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2125ee31dbea14505a70fdb61d961940</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Run Script">db8c65aec0a8016501d00259bc7203a4</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>6</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>Process Sequential Tasks</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2525ee31dbea14505a70fdb61d96193d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:22:35</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+        <x>775</x>
+        <y>42</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=2525ee31dbea14505a70fdb61d96193d"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>2525ee31dbea14505a70fdb61d96193d</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a525ee31dbea14505a70fdb61d96193d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:22:35</sys_updated_on>
+        <value>var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&#13;
+var logPrefix = 'AEWF : SCA : Process Sequential Tasks : ';&#13;
+logPrefix = logPrefix + 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&#13;
+&#13;
+var reqSysID="";&#13;
+var aux=new GlideRecord('x_aetp_ae500_automationedge_auxiliary_data');&#13;
+aux.addQuery('service_request',current.request);&#13;
+aux.addQuery('resolved',false);&#13;
+aux.orderBy('sequence');&#13;
+aux.query();&#13;
+if(aux.next()){&#13;
+	reqSysID=aux.requested_item;&#13;
+	if(logger)&#13;
+		gs.debug(logPrefix + 'RITM found as ' + aux.requested_item.number);&#13;
+	var cTask=new GlideRecord('sc_task');&#13;
+	cTask.addQuery('request_item',reqSysID);&#13;
+	cTask.query();&#13;
+	if(cTask.next()){&#13;
+		if(logger)&#13;
+			gs.debug(logPrefix + 'Task found as ' + cTask.number + ' : Marking as In Progress');&#13;
+		if(cTask.state&lt;2){&#13;
+			cTask.state=2;&#13;
+			if(logger)&#13;
+				gs.debug(logPrefix + 'Task ' + cTask.number + ' : Marked as In Progress');&#13;
+			var grReqItem= new GlideRecord('sc_req_item');&#13;
+			grReqItem.get(reqSysID);&#13;
+			if(grReqItem.isValidRecord()){&#13;
+				grReqItem.state=2;&#13;
+				grReqItem.update();&#13;
+			}&#13;
+			cTask.update();&#13;
+		}&#13;
+	}&#13;
+}&#13;
+if(logger)&#13;
+	gs.debug(logPrefix + 'Exiting Workflow');&#13;
+&#13;
+</value>
+        <variable display_value="">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>2525ee31dbea14505a70fdb61d96193d</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>a525ee31dbea14505a70fdb61d96193d</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:22:35</sys_updated_on>
+        <value>var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&#13;
+var logPrefix = 'AEWF : SCA : Process Sequential Tasks : ';&#13;
+logPrefix = logPrefix + 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&#13;
+&#13;
+var reqSysID="";&#13;
+var aux=new GlideRecord('x_aetp_ae500_automationedge_auxiliary_data');&#13;
+aux.addQuery('service_request',current.request);&#13;
+aux.addQuery('resolved',false);&#13;
+aux.orderBy('sequence');&#13;
+aux.query();&#13;
+if(aux.next()){&#13;
+	reqSysID=aux.requested_item;&#13;
+	if(logger)&#13;
+		gs.debug(logPrefix + 'RITM found as ' + aux.requested_item.number);&#13;
+	var cTask=new GlideRecord('sc_task');&#13;
+	cTask.addQuery('request_item',reqSysID);&#13;
+	cTask.query();&#13;
+	if(cTask.next()){&#13;
+		if(logger)&#13;
+			gs.debug(logPrefix + 'Task found as ' + cTask.number + ' : Marking as In Progress');&#13;
+		if(cTask.state&lt;2){&#13;
+			cTask.state=2;&#13;
+			if(logger)&#13;
+				gs.debug(logPrefix + 'Task ' + cTask.number + ' : Marked as In Progress');&#13;
+			var grReqItem= new GlideRecord('sc_req_item');&#13;
+			grReqItem.get(reqSysID);&#13;
+			if(grReqItem.isValidRecord()){&#13;
+				grReqItem.state=2;&#13;
+				grReqItem.update();&#13;
+			}&#13;
+			cTask.update();&#13;
+		}&#13;
+	}&#13;
+}&#13;
+if(logger)&#13;
+	gs.debug(logPrefix + 'Exiting Workflow');&#13;
+&#13;
+</value>
+        <variable display_value="">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="Process Sequential Tasks">2525ee31dbea14505a70fdb61d96193d</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>ad25ee31dbea14505a70fdb61d96193d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+    </wf_condition>
+    <wf_transition action="DELETE">
+        <condition display_value="Yes">2125ee31dbea14505a70fdb61d961940</condition>
+        <from display_value="If Sequential?">a925ee31dbea14505a70fdb61d96193e</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>3925a671dbea14505a70fdb61d96197c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+        <to display_value="Process Sequential Tasks">2525ee31dbea14505a70fdb61d96193d</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">3125a671dbea14505a70fdb61d96197b</condition>
+        <from display_value="Begin">f125a671dbea14505a70fdb61d96197a</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>7525a671dbea14505a70fdb61d96197c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+        <to display_value="Generate Payload for AutomationEdge Call">2125ee31dbea14505a70fdb61d96193b</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">b525a671dbea14505a70fdb61d961978</condition>
+        <from display_value="Create Automation Catalog Task">6525ee31dbea14505a70fdb61d961942</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>b125a671dbea14505a70fdb61d96197c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+        <to display_value="If Sequential?">a925ee31dbea14505a70fdb61d96193e</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="No">a125ee31dbea14505a70fdb61d961940</condition>
+        <from display_value="If Sequential?">a925ee31dbea14505a70fdb61d96193e</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>b925a671dbea14505a70fdb61d96197c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+        <to display_value="End">fd25a671dbea14505a70fdb61d961978</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">ad25ee31dbea14505a70fdb61d96193d</condition>
+        <from display_value="Process Sequential Tasks">2525ee31dbea14505a70fdb61d96193d</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>bd25a671dbea14505a70fdb61d96197b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+        <to display_value="End">fd25a671dbea14505a70fdb61d961978</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">a925ee31dbea14505a70fdb61d96193c</condition>
+        <from display_value="Generate Payload for AutomationEdge Call">2125ee31dbea14505a70fdb61d96193b</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:31</sys_created_on>
+        <sys_id>bd25a671dbea14505a70fdb61d96197c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:31</sys_updated_on>
+        <to display_value="Create Automation Catalog Task">6525ee31dbea14505a70fdb61d961942</to>
+    </wf_transition>
+    <wf_estimated_runtime_config action="DELETE">
+        <estimated_run_time/>
+        <no_of_data_points>1</no_of_data_points>
+        <percentage_threshold_ert>20</percentage_threshold_ert>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:17:30</sys_created_on>
+        <sys_id>2925ee31dbea14505a70fdb61d961938</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:17:30</sys_updated_on>
+        <workflow_version display_value="AutomationEdge Integration - Service Catalog Automation">2525ee31dbea14505a70fdb61d961938</workflow_version>
+    </wf_estimated_runtime_config>
+    <wf_workflow_version action="DELETE" query="workflow=0e805772db063f00b57aff971d9619ae^sys_id!=2525ee31dbea14505a70fdb61d961938">
+        <published>false</published>
+    </wf_workflow_version>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>wf_workflow_0e805772db063f00b57aff971d9619ae</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="wf_workflow_version"&gt;&lt;wf_workflow_version action="INSERT_OR_UPDATE"&gt;&lt;active&gt;true&lt;/active&gt;&lt;activity_stages&gt;{"activities":{},"stages":{},"subflows":[],"ends":["fd25a671dbea14505a70fdb61d961978"]}&lt;/activity_stages&gt;&lt;after_business_rules&gt;false&lt;/after_business_rules&gt;&lt;checked_out/&gt;&lt;checked_out_by/&gt;&lt;column_renderer display_value="Workflow-driven"&gt;a56213111b030100adca1e094f0713ac&lt;/column_renderer&gt;&lt;condition/&gt;&lt;condition_type/&gt;&lt;description&gt;Core Integration Workflow for Automating the Service Catalog through 3rd Party Application - AutomationEdge&lt;/description&gt;&lt;expected_sequences&gt;f125a671dbea14505a70fdb61d96197a,2125ee31dbea14505a70fdb61d96193b,6525ee31dbea14505a70fdb61d961942,a925ee31dbea14505a70fdb61d96193e,2525ee31dbea14505a70fdb61d96193d,fd25a671dbea14505a70fdb61d961978&lt;/expected_sequences&gt;&lt;expected_time&gt;1970-01-01 14:00:00&lt;/expected_time&gt;&lt;expected_time_type/&gt;&lt;full_sequences&gt;f125a671dbea14505a70fdb61d96197a,2125ee31dbea14505a70fdb61d96193b,6525ee31dbea14505a70fdb61d961942,a925ee31dbea14505a70fdb61d96193e,2525ee31dbea14505a70fdb61d96193d,fd25a671dbea14505a70fdb61d961978&lt;/full_sequences&gt;&lt;journal/&gt;&lt;max_activity_count&gt;100&lt;/max_activity_count&gt;&lt;name&gt;AutomationEdge Integration - Service Catalog Automation&lt;/name&gt;&lt;not_cacheable&gt;false&lt;/not_cacheable&gt;&lt;on_cancel&gt;&lt;![CDATA[// This script executes if the workflow is cancelled.// The global variable context_sys_id contains the sys_id of the cancelled workflow context.]]&gt;&lt;/on_cancel&gt;&lt;order&gt;100&lt;/order&gt;&lt;pin_type&gt;set_by_activity&lt;/pin_type&gt;&lt;published&gt;true&lt;/published&gt;&lt;relative_duration/&gt;&lt;requires_ert&gt;true&lt;/requires_ert&gt;&lt;run_multiple&gt;false&lt;/run_multiple&gt;&lt;schedule/&gt;&lt;stage_field&gt;stage&lt;/stage_field&gt;&lt;stage_order&gt;computed&lt;/stage_order&gt;&lt;start display_value="Begin"&gt;f125a671dbea14505a70fdb61d96197a&lt;/start&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2525ee31dbea14505a70fdb61d961938&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:22:49&lt;/sys_updated_on&gt;&lt;table&gt;sc_req_item&lt;/table&gt;&lt;timezone/&gt;&lt;validated&gt;false&lt;/validated&gt;&lt;workflow display_value="AutomationEdge Integration - Service Catalog Automation"&gt;0e805772db063f00b57aff971d9619ae&lt;/workflow&gt;&lt;/wf_workflow_version&gt;&lt;wf_workflow action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;description&gt;Core Integration Workflow for Automating the Service Catalog through 3rd Party Application - AutomationEdge&lt;/description&gt;&lt;name&gt;AutomationEdge Integration - Service Catalog Automation&lt;/name&gt;&lt;preview/&gt;&lt;sys_class_name&gt;wf_workflow&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2019-06-19 05:07:15&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;0e805772db063f00b57aff971d9619ae&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;AutomationEdge Integration - Service Catalog Automation&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;&lt;sys_update_name&gt;wf_workflow_0e805772db063f00b57aff971d9619ae&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2019-06-19 05:07:15&lt;/sys_updated_on&gt;&lt;table&gt;sc_req_item&lt;/table&gt;&lt;template&gt;false&lt;/template&gt;&lt;vars/&gt;&lt;/wf_workflow&gt;&lt;wf_stage action="INSERT_OR_UPDATE"&gt;&lt;name&gt;Completed&lt;/name&gt;&lt;ola&gt;1970-01-01 00:00:00&lt;/ola&gt;&lt;order&gt;1100&lt;/order&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e125ee31dbea14505a70fdb61d96193a&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;complete&lt;/value&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;/wf_stage&gt;&lt;wf_stage action="INSERT_OR_UPDATE"&gt;&lt;name&gt;Delivery&lt;/name&gt;&lt;ola&gt;1970-01-03 00:00:00&lt;/ola&gt;&lt;order&gt;140&lt;/order&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6125ee31dbea14505a70fdb61d96193a&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;delivery&lt;/value&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;/wf_stage&gt;&lt;wf_stage action="INSERT_OR_UPDATE"&gt;&lt;name&gt;Fulfillment&lt;/name&gt;&lt;ola&gt;1970-01-02 00:00:00&lt;/ola&gt;&lt;order&gt;120&lt;/order&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6525ee31dbea14505a70fdb61d96193a&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;fulfillment&lt;/value&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;/wf_stage&gt;&lt;wf_stage action="INSERT_OR_UPDATE"&gt;&lt;name&gt;Request Cancelled&lt;/name&gt;&lt;ola&gt;1970-01-01 00:00:00&lt;/ola&gt;&lt;order&gt;1000&lt;/order&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;ad25ee31dbea14505a70fdb61d961939&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;Request Cancelled&lt;/value&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;/wf_stage&gt;&lt;wf_stage action="INSERT_OR_UPDATE"&gt;&lt;name&gt;Request Approved&lt;/name&gt;&lt;ola&gt;1970-01-01 00:00:00&lt;/ola&gt;&lt;order&gt;90&lt;/order&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6925ee31dbea14505a70fdb61d96193a&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;request_approved&lt;/value&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;/wf_stage&gt;&lt;wf_stage action="INSERT_OR_UPDATE"&gt;&lt;name&gt;Waiting for Approval&lt;/name&gt;&lt;ola&gt;1970-01-02 00:00:00&lt;/ola&gt;&lt;order&gt;100&lt;/order&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e525ee31dbea14505a70fdb61d96193a&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;waiting_for_approval&lt;/value&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;/wf_stage&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Begin"&gt;c7a5e32c0a0a0b3a002377c24ed8ea76&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;1&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input/&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Begin&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;f125a671dbea14505a70fdb61d96197a&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width&gt;80&lt;/width&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;x&gt;18&lt;/x&gt;&lt;y&gt;18&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=f125a671dbea14505a70fdb61d96197a"/&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Begin"&gt;f125a671dbea14505a70fdb61d96197a&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;3125a671dbea14505a70fdb61d96197b&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Catalog Task"&gt;38891b6f0a0a0b1e00efdfdd77602027&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;4&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Create Automation Catalog Task&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6525ee31dbea14505a70fdb61d961942&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;x&gt;227&lt;/x&gt;&lt;y&gt;13&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=6525ee31dbea14505a70fdb61d961942"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1100&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2125a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7f2bd33c0a801650021da8ff242a081&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1600&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2925a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;c360b4100a0a0ba97c533f1148325820&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;700&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2d25a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f68b111c0a800662a07dc10fa198c4f&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1660&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;3125a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&amp;#13;
+var logPrefix = logPrefix + 'AEWF : SCA : Create Automation Catalog Task : ';&amp;#13;
+logPrefix = 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&amp;#13;
+task.short_description='Automation Catalog Task for ' + current.number + ' - Workflow - ' + workflow.scratchpad.wfName;&amp;#13;
+task.x_aetp_ae500_automationedge_mapping=workflow.scratchpad.payloadJson;&amp;#13;
+task.request_item = current.sys_id;&amp;#13;
+task.state = 1;&amp;#13;
+&lt;/value&gt;&lt;variable display_value=""&gt;98b96f90c0a800666b58ec516f330397&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;300&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;3525a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f722677c0a800664d3a879fadd87bfc&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;720&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;3d25a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f6d4120c0a8006655edc4495deb43ab&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1650&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6125ee31dbea14505a70fdb61d961943&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;1&lt;/value&gt;&lt;variable display_value=""&gt;98b91165c0a800665c43a410b6f29fe5&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;250&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6525a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;c360b80b0a0a0ba97c533f11a0c9814c&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1300&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6925a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;Automation Catalog Task for &lt;/value&gt;&lt;variable display_value=""&gt;d7f61655c0a8016500793dd16da8beff&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;20&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;7125a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7ec9d5cc0a8016500a4ed439b25f438&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;200&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;7925a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f5ec60dc0a800667063095e6702d1ee&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1000&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;7d25a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;Fields&lt;/value&gt;&lt;variable display_value=""&gt;d7ee92ddc0a8016500b307a89bbf3db1&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;2000&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a125a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;// Set 'answer' to the number of seconds this timer should wait&amp;#13;
+answer = 0;&lt;/value&gt;&lt;variable display_value=""&gt;8f79bbdbc0a80066479b2d5ea4863c24&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1500&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a525a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7f79afac0a80165001b98ae987d06a5&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1200&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;ad25a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7f3c998c0a8016500d0204c0005453b&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;600&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;ad25ee31dbea14505a70fdb61d961942&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f63ae0fc0a80066697c832ba44df4e1&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;610&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;b525a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f6728b4c0a80066478f02b692654b58&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;620&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;b925a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;08fcd0830a0a0b2600079f56b1adb9ae&lt;/value&gt;&lt;variable display_value=""&gt;8f6814cfc0a8006605477949c2fa6e6e&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;710&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e125a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f6c1eb6c0a8006633bb0f81ef62d520&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;400&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e925a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;3bf802c20a0a0b52008e2859cd8abcf2&lt;/value&gt;&lt;variable display_value=""&gt;8f630a2cc0a80066385b16d90585802d&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1700&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e925ee31dbea14505a70fdb61d961942&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;acb99baa0a0a0ba300d0938182192ad4&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;40&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;ed25a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;0&lt;/value&gt;&lt;variable display_value=""&gt;c360af110a0a0ba97c533f11e09f464f&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1400&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;f125a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7f6e527c0a801650053e44a74e34315&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;10&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;f525a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;sc_task&lt;/value&gt;&lt;variable display_value=""&gt;d7eb710cc0a80165001dace00d26aee0&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;10&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;f525a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;sc_task&lt;/value&gt;&lt;variable display_value=""&gt;d7eb710cc0a80165001dace00d26aee0&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;20&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;7125a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7ec9d5cc0a8016500a4ed439b25f438&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;40&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;ed25a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;0&lt;/value&gt;&lt;variable display_value=""&gt;c360af110a0a0ba97c533f11e09f464f&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;200&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;7925a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f5ec60dc0a800667063095e6702d1ee&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;250&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6525a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;c360b80b0a0a0ba97c533f11a0c9814c&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;300&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;3525a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f722677c0a800664d3a879fadd87bfc&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;400&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e925a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;3bf802c20a0a0b52008e2859cd8abcf2&lt;/value&gt;&lt;variable display_value=""&gt;8f630a2cc0a80066385b16d90585802d&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;600&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;ad25ee31dbea14505a70fdb61d961942&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f63ae0fc0a80066697c832ba44df4e1&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;610&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;b525a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f6728b4c0a80066478f02b692654b58&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;620&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;b925a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;08fcd0830a0a0b2600079f56b1adb9ae&lt;/value&gt;&lt;variable display_value=""&gt;8f6814cfc0a8006605477949c2fa6e6e&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;700&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2d25a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f68b111c0a800662a07dc10fa198c4f&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;710&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e125a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f6c1eb6c0a8006633bb0f81ef62d520&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;720&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;3d25a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;8f6d4120c0a8006655edc4495deb43ab&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1000&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;7d25a671dbea14505a70fdb61d961976&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;Fields&lt;/value&gt;&lt;variable display_value=""&gt;d7ee92ddc0a8016500b307a89bbf3db1&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1100&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2125a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7f2bd33c0a801650021da8ff242a081&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1200&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;ad25a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7f3c998c0a8016500d0204c0005453b&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1300&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6925a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;Automation Catalog Task for &lt;/value&gt;&lt;variable display_value=""&gt;d7f61655c0a8016500793dd16da8beff&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1400&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;f125a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7f6e527c0a801650053e44a74e34315&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1500&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a525a671dbea14505a70fdb61d961974&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;d7f79afac0a80165001b98ae987d06a5&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1600&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2925a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;c360b4100a0a0ba97c533f1148325820&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1650&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6125ee31dbea14505a70fdb61d961943&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;1&lt;/value&gt;&lt;variable display_value=""&gt;98b91165c0a800665c43a410b6f29fe5&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1660&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;3125a671dbea14505a70fdb61d961977&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&amp;#13;
+var logPrefix = logPrefix + 'AEWF : SCA : Create Automation Catalog Task : ';&amp;#13;
+logPrefix = 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&amp;#13;
+task.short_description='Automation Catalog Task for ' + current.number + ' - Workflow - ' + workflow.scratchpad.wfName;&amp;#13;
+task.x_aetp_ae500_automationedge_mapping=workflow.scratchpad.payloadJson;&amp;#13;
+task.request_item = current.sys_id;&amp;#13;
+task.state = 1;&amp;#13;
+&lt;/value&gt;&lt;variable display_value=""&gt;98b96f90c0a800666b58ec516f330397&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;1700&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e925ee31dbea14505a70fdb61d961942&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;acb99baa0a0a0ba300d0938182192ad4&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;6525ee31dbea14505a70fdb61d961942&lt;/document_key&gt;&lt;order&gt;2000&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a125a671dbea14505a70fdb61d961975&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;// Set 'answer' to the number of seconds this timer should wait&amp;#13;
+answer = 0;&lt;/value&gt;&lt;variable display_value=""&gt;8f79bbdbc0a80066479b2d5ea4863c24&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Create Automation Catalog Task"&gt;6525ee31dbea14505a70fdb61d961942&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;b525a671dbea14505a70fdb61d961978&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="End"&gt;c7a66f7d0a0a0b3a004544a6d2f14076&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;2&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input/&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;End&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;fd25a671dbea14505a70fdb61d961978&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width&gt;80&lt;/width&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;x&gt;790&lt;/x&gt;&lt;y&gt;238&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=fd25a671dbea14505a70fdb61d961978"/&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Run Script"&gt;db8c65aec0a8016501d00259bc7203a4&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;3&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Generate Payload for AutomationEdge Call&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2125ee31dbea14505a70fdb61d96193b&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:21:52&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;x&gt;18&lt;/x&gt;&lt;y&gt;114&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=2125ee31dbea14505a70fdb61d96193b"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;2125ee31dbea14505a70fdb61d96193b&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6925ee31dbea14505a70fdb61d96193b&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:21:52&lt;/sys_updated_on&gt;&lt;value&gt;var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&amp;#13;
+var logPrefix = 'AEWF : SCA : Generate Payload for AutomationEdge Call : ';&amp;#13;
+try{&amp;#13;
+	var currentItemID = current.cat_item;&amp;#13;
+	var currentRequest = current.request.number;&amp;#13;
+	logPrefix = logPrefix + 'REQUEST ' + currentRequest + ' : RITM ' + current.number + ' : ';&amp;#13;
+	var workflowName = '', questionName = '', jsonPayload = '', cfgSource = '', cfgOrg = '';&amp;#13;
+	var catalogQuery = 'is_catalog_automation=true^catalog_itemISNOTEMPTY^workflow_name_stringISNOTEMPTY^catalog_item=' + currentItemID;&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug(logPrefix + 'Query String : ' + catalogQuery);&amp;#13;
+	var gr=new GlideRecord('x_aetp_ae500_automationedge_mappings');&amp;#13;
+	gr.addEncodedQuery(catalogQuery);&amp;#13;
+	gr.query();&amp;#13;
+	if(gr.next()){&amp;#13;
+		workflowName = gr.workflow_name_string;&amp;#13;
+		jsonPayload = JSON.parse(gr.automationedge_payload);&amp;#13;
+		cfgOrg = gr.automationedge_configuration.organization_code.toString();&amp;#13;
+		cfgSource = gr.automationedge_configuration.source.toString();&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug(logPrefix + workflowName + ' : ' + gr.automationedge_payload + ' : ' + cfgOrg);&amp;#13;
+	}&amp;#13;
+	var parmsString = JSON.stringify(jsonPayload.params);&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug(logPrefix + 'Query String : ' + catalogQuery);&amp;#13;
+	&amp;#13;
+	var questions= new GlideRecord('sc_item_option_mtom');&amp;#13;
+	questions.addQuery('request_item', current.sys_id);&amp;#13;
+	questions.query();&amp;#13;
+	if(questions.hasNext()){&amp;#13;
+		while(questions.next()){&amp;#13;
+			var qName = questions.sc_item_option.item_option_new.name;&amp;#13;
+			var qValue = questions.sc_item_option.value;&amp;#13;
+			parmsString = parmsString.replace(qName, qValue);&amp;#13;
+		}&amp;#13;
+	}&amp;#13;
+	jsonPayload.params = JSON.parse(parmsString);&amp;#13;
+	jsonPayload.sourceId=current.sys_id.toString();&amp;#13;
+	jsonPayload.userId = gs.getUserName();&amp;#13;
+	jsonPayload.source = cfgSource;&amp;#13;
+	jsonPayload.orgCode = cfgOrg;&amp;#13;
+	workflow.scratchpad.wfName = jsonPayload.workflowName;&amp;#13;
+	workflow.scratchpad.payloadJson = JSON.stringify(jsonPayload);&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug(logPrefix + workflow.scratchpad.wfName + ' - ' + workflow.scratchpad.payloadJson);&amp;#13;
+}catch(e){&amp;#13;
+	gs.debug('EXCEPTION RAISED : ' + logPrefix + e);&amp;#13;
+}&amp;#13;
+&lt;/value&gt;&lt;variable display_value=""&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;2125ee31dbea14505a70fdb61d96193b&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;6925ee31dbea14505a70fdb61d96193b&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:21:52&lt;/sys_updated_on&gt;&lt;value&gt;var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&amp;#13;
+var logPrefix = 'AEWF : SCA : Generate Payload for AutomationEdge Call : ';&amp;#13;
+try{&amp;#13;
+	var currentItemID = current.cat_item;&amp;#13;
+	var currentRequest = current.request.number;&amp;#13;
+	logPrefix = logPrefix + 'REQUEST ' + currentRequest + ' : RITM ' + current.number + ' : ';&amp;#13;
+	var workflowName = '', questionName = '', jsonPayload = '', cfgSource = '', cfgOrg = '';&amp;#13;
+	var catalogQuery = 'is_catalog_automation=true^catalog_itemISNOTEMPTY^workflow_name_stringISNOTEMPTY^catalog_item=' + currentItemID;&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug(logPrefix + 'Query String : ' + catalogQuery);&amp;#13;
+	var gr=new GlideRecord('x_aetp_ae500_automationedge_mappings');&amp;#13;
+	gr.addEncodedQuery(catalogQuery);&amp;#13;
+	gr.query();&amp;#13;
+	if(gr.next()){&amp;#13;
+		workflowName = gr.workflow_name_string;&amp;#13;
+		jsonPayload = JSON.parse(gr.automationedge_payload);&amp;#13;
+		cfgOrg = gr.automationedge_configuration.organization_code.toString();&amp;#13;
+		cfgSource = gr.automationedge_configuration.source.toString();&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug(logPrefix + workflowName + ' : ' + gr.automationedge_payload + ' : ' + cfgOrg);&amp;#13;
+	}&amp;#13;
+	var parmsString = JSON.stringify(jsonPayload.params);&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug(logPrefix + 'Query String : ' + catalogQuery);&amp;#13;
+	&amp;#13;
+	var questions= new GlideRecord('sc_item_option_mtom');&amp;#13;
+	questions.addQuery('request_item', current.sys_id);&amp;#13;
+	questions.query();&amp;#13;
+	if(questions.hasNext()){&amp;#13;
+		while(questions.next()){&amp;#13;
+			var qName = questions.sc_item_option.item_option_new.name;&amp;#13;
+			var qValue = questions.sc_item_option.value;&amp;#13;
+			parmsString = parmsString.replace(qName, qValue);&amp;#13;
+		}&amp;#13;
+	}&amp;#13;
+	jsonPayload.params = JSON.parse(parmsString);&amp;#13;
+	jsonPayload.sourceId=current.sys_id.toString();&amp;#13;
+	jsonPayload.userId = gs.getUserName();&amp;#13;
+	jsonPayload.source = cfgSource;&amp;#13;
+	jsonPayload.orgCode = cfgOrg;&amp;#13;
+	workflow.scratchpad.wfName = jsonPayload.workflowName;&amp;#13;
+	workflow.scratchpad.payloadJson = JSON.stringify(jsonPayload);&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug(logPrefix + workflow.scratchpad.wfName + ' - ' + workflow.scratchpad.payloadJson);&amp;#13;
+}catch(e){&amp;#13;
+	gs.debug('EXCEPTION RAISED : ' + logPrefix + e);&amp;#13;
+}&amp;#13;
+&lt;/value&gt;&lt;variable display_value=""&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Generate Payload for AutomationEdge Call"&gt;2125ee31dbea14505a70fdb61d96193b&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a925ee31dbea14505a70fdb61d96193c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="If"&gt;98f621ca0a0a0b5900f7c291f5e45a0e&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;5&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;If Sequential?&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a925ee31dbea14505a70fdb61d96193e&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;x&gt;345&lt;/x&gt;&lt;y&gt;145&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=a925ee31dbea14505a70fdb61d96193e"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;a925ee31dbea14505a70fdb61d96193e&lt;/document_key&gt;&lt;order&gt;100&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2125ee31dbea14505a70fdb61d96193f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;493cba6a0a6a803f07df24b118473551&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;a925ee31dbea14505a70fdb61d96193e&lt;/document_key&gt;&lt;order&gt;300&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a525ee31dbea14505a70fdb61d96193f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&amp;#13;
+var logPrefix = 'AEWF : SCA : If Sequential? : ';&amp;#13;
+logPrefix = logPrefix + 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&amp;#13;
+&amp;#13;
+answer=checkSeq();&amp;#13;
+&amp;#13;
+function checkSeq(){&amp;#13;
+	var st = '';&amp;#13;
+	var rs=new GlideRecord('sc_request');&amp;#13;
+	rs.get(current.request);&amp;#13;
+	if(rs.isValidRecord()){&amp;#13;
+		if(rs.state&amp;lt;2){&amp;#13;
+			rs.state=2;&amp;#13;
+			st=rs.state;&amp;#13;
+			rs.update();&amp;#13;
+			if(logger)&amp;#13;
+				gs.info(logPrefix + ' Marked Request in Progress');&amp;#13;
+		}else{&amp;#13;
+			st=rs.state;&amp;#13;
+		}&amp;#13;
+	}&amp;#13;
+	if(current.x_aetp_ae500_sequential==false &amp;amp;&amp;amp; st==2){&amp;#13;
+			if(logger)&amp;#13;
+				gs.info(logPrefix + ' RITM Not Sequential : Marked In Progress');&amp;#13;
+		current.state=2;&amp;#13;
+		var gr=new GlideRecord('sc_task');&amp;#13;
+		gr.addQuery('request_item',current.sys_id);&amp;#13;
+		gr.query();&amp;#13;
+		while(gr.next()){&amp;#13;
+			if(logger)&amp;#13;
+				gs.info(logPrefix + gr.number + ' Task Not Sequential : Marked In Progress');&amp;#13;
+			gr.state=2;&amp;#13;
+			gr.update();&amp;#13;
+		}&amp;#13;
+		return 'no';&amp;#13;
+	}&amp;#13;
+	return 'yes';&amp;#13;
+}&amp;#13;
+&lt;/value&gt;&lt;variable display_value=""&gt;c35e50810a0a0ba96248a709b450fc32&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;a925ee31dbea14505a70fdb61d96193e&lt;/document_key&gt;&lt;order&gt;200&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e125ee31dbea14505a70fdb61d96193f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;1&lt;/value&gt;&lt;variable display_value=""&gt;493d2c1d0a6a803f3217a75738ea3289&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;a925ee31dbea14505a70fdb61d96193e&lt;/document_key&gt;&lt;order&gt;100&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2125ee31dbea14505a70fdb61d96193f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value/&gt;&lt;variable display_value=""&gt;493cba6a0a6a803f07df24b118473551&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;a925ee31dbea14505a70fdb61d96193e&lt;/document_key&gt;&lt;order&gt;200&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;e125ee31dbea14505a70fdb61d96193f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;1&lt;/value&gt;&lt;variable display_value=""&gt;493d2c1d0a6a803f3217a75738ea3289&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;a925ee31dbea14505a70fdb61d96193e&lt;/document_key&gt;&lt;order&gt;300&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a525ee31dbea14505a70fdb61d96193f&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;value&gt;var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&amp;#13;
+var logPrefix = 'AEWF : SCA : If Sequential? : ';&amp;#13;
+logPrefix = logPrefix + 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&amp;#13;
+&amp;#13;
+answer=checkSeq();&amp;#13;
+&amp;#13;
+function checkSeq(){&amp;#13;
+	var st = '';&amp;#13;
+	var rs=new GlideRecord('sc_request');&amp;#13;
+	rs.get(current.request);&amp;#13;
+	if(rs.isValidRecord()){&amp;#13;
+		if(rs.state&amp;lt;2){&amp;#13;
+			rs.state=2;&amp;#13;
+			st=rs.state;&amp;#13;
+			rs.update();&amp;#13;
+			if(logger)&amp;#13;
+				gs.info(logPrefix + ' Marked Request in Progress');&amp;#13;
+		}else{&amp;#13;
+			st=rs.state;&amp;#13;
+		}&amp;#13;
+	}&amp;#13;
+	if(current.x_aetp_ae500_sequential==false &amp;amp;&amp;amp; st==2){&amp;#13;
+			if(logger)&amp;#13;
+				gs.info(logPrefix + ' RITM Not Sequential : Marked In Progress');&amp;#13;
+		current.state=2;&amp;#13;
+		var gr=new GlideRecord('sc_task');&amp;#13;
+		gr.addQuery('request_item',current.sys_id);&amp;#13;
+		gr.query();&amp;#13;
+		while(gr.next()){&amp;#13;
+			if(logger)&amp;#13;
+				gs.info(logPrefix + gr.number + ' Task Not Sequential : Marked In Progress');&amp;#13;
+			gr.state=2;&amp;#13;
+			gr.update();&amp;#13;
+		}&amp;#13;
+		return 'no';&amp;#13;
+	}&amp;#13;
+	return 'yes';&amp;#13;
+}&amp;#13;
+&lt;/value&gt;&lt;variable display_value=""&gt;c35e50810a0a0ba96248a709b450fc32&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="If Sequential?"&gt;a925ee31dbea14505a70fdb61d96193e&lt;/activity&gt;&lt;condition&gt;activity.result == 'no'&lt;/condition&gt;&lt;condition_default display_value="No"&gt;c1eff6430a0a0b59000f955abe842c94&lt;/condition_default&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;false&lt;/is_positive&gt;&lt;name&gt;No&lt;/name&gt;&lt;order&gt;200&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;true&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a125ee31dbea14505a70fdb61d961940&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="If Sequential?"&gt;a925ee31dbea14505a70fdb61d96193e&lt;/activity&gt;&lt;condition&gt;activity.result == 'yes'&lt;/condition&gt;&lt;condition_default display_value="Yes"&gt;c1ef63200a0a0b59005ef89bae78feb7&lt;/condition_default&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Yes&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2125ee31dbea14505a70fdb61d961940&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Run Script"&gt;db8c65aec0a8016501d00259bc7203a4&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;6&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Process Sequential Tasks&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2525ee31dbea14505a70fdb61d96193d&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:22:35&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;x&gt;775&lt;/x&gt;&lt;y&gt;42&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=2525ee31dbea14505a70fdb61d96193d"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;2525ee31dbea14505a70fdb61d96193d&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a525ee31dbea14505a70fdb61d96193d&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:22:35&lt;/sys_updated_on&gt;&lt;value&gt;var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&amp;#13;
+var logPrefix = 'AEWF : SCA : Process Sequential Tasks : ';&amp;#13;
+logPrefix = logPrefix + 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&amp;#13;
+&amp;#13;
+var reqSysID="";&amp;#13;
+var aux=new GlideRecord('x_aetp_ae500_automationedge_auxiliary_data');&amp;#13;
+aux.addQuery('service_request',current.request);&amp;#13;
+aux.addQuery('resolved',false);&amp;#13;
+aux.orderBy('sequence');&amp;#13;
+aux.query();&amp;#13;
+if(aux.next()){&amp;#13;
+	reqSysID=aux.requested_item;&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug(logPrefix + 'RITM found as ' + aux.requested_item.number);&amp;#13;
+	var cTask=new GlideRecord('sc_task');&amp;#13;
+	cTask.addQuery('request_item',reqSysID);&amp;#13;
+	cTask.query();&amp;#13;
+	if(cTask.next()){&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug(logPrefix + 'Task found as ' + cTask.number + ' : Marking as In Progress');&amp;#13;
+		if(cTask.state&amp;lt;2){&amp;#13;
+			cTask.state=2;&amp;#13;
+			if(logger)&amp;#13;
+				gs.debug(logPrefix + 'Task ' + cTask.number + ' : Marked as In Progress');&amp;#13;
+			var grReqItem= new GlideRecord('sc_req_item');&amp;#13;
+			grReqItem.get(reqSysID);&amp;#13;
+			if(grReqItem.isValidRecord()){&amp;#13;
+				grReqItem.state=2;&amp;#13;
+				grReqItem.update();&amp;#13;
+			}&amp;#13;
+			cTask.update();&amp;#13;
+		}&amp;#13;
+	}&amp;#13;
+}&amp;#13;
+if(logger)&amp;#13;
+	gs.debug(logPrefix + 'Exiting Workflow');&amp;#13;
+&amp;#13;
+&lt;/value&gt;&lt;variable display_value=""&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;2525ee31dbea14505a70fdb61d96193d&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;a525ee31dbea14505a70fdb61d96193d&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:22:35&lt;/sys_updated_on&gt;&lt;value&gt;var logger = gs.getProperty('x_aetp_ae500.logger.enable')?true:false;&amp;#13;
+var logPrefix = 'AEWF : SCA : Process Sequential Tasks : ';&amp;#13;
+logPrefix = logPrefix + 'REQUEST ' + current.request.number + ' : RITM ' + current.number + ' : ';&amp;#13;
+&amp;#13;
+var reqSysID="";&amp;#13;
+var aux=new GlideRecord('x_aetp_ae500_automationedge_auxiliary_data');&amp;#13;
+aux.addQuery('service_request',current.request);&amp;#13;
+aux.addQuery('resolved',false);&amp;#13;
+aux.orderBy('sequence');&amp;#13;
+aux.query();&amp;#13;
+if(aux.next()){&amp;#13;
+	reqSysID=aux.requested_item;&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug(logPrefix + 'RITM found as ' + aux.requested_item.number);&amp;#13;
+	var cTask=new GlideRecord('sc_task');&amp;#13;
+	cTask.addQuery('request_item',reqSysID);&amp;#13;
+	cTask.query();&amp;#13;
+	if(cTask.next()){&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug(logPrefix + 'Task found as ' + cTask.number + ' : Marking as In Progress');&amp;#13;
+		if(cTask.state&amp;lt;2){&amp;#13;
+			cTask.state=2;&amp;#13;
+			if(logger)&amp;#13;
+				gs.debug(logPrefix + 'Task ' + cTask.number + ' : Marked as In Progress');&amp;#13;
+			var grReqItem= new GlideRecord('sc_req_item');&amp;#13;
+			grReqItem.get(reqSysID);&amp;#13;
+			if(grReqItem.isValidRecord()){&amp;#13;
+				grReqItem.state=2;&amp;#13;
+				grReqItem.update();&amp;#13;
+			}&amp;#13;
+			cTask.update();&amp;#13;
+		}&amp;#13;
+	}&amp;#13;
+}&amp;#13;
+if(logger)&amp;#13;
+	gs.debug(logPrefix + 'Exiting Workflow');&amp;#13;
+&amp;#13;
+&lt;/value&gt;&lt;variable display_value=""&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Process Sequential Tasks"&gt;2525ee31dbea14505a70fdb61d96193d&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;ad25ee31dbea14505a70fdb61d96193d&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Yes"&gt;2125ee31dbea14505a70fdb61d961940&lt;/condition&gt;&lt;from display_value="If Sequential?"&gt;a925ee31dbea14505a70fdb61d96193e&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;3925a671dbea14505a70fdb61d96197c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;to display_value="Process Sequential Tasks"&gt;2525ee31dbea14505a70fdb61d96193d&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;3125a671dbea14505a70fdb61d96197b&lt;/condition&gt;&lt;from display_value="Begin"&gt;f125a671dbea14505a70fdb61d96197a&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;7525a671dbea14505a70fdb61d96197c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;to display_value="Generate Payload for AutomationEdge Call"&gt;2125ee31dbea14505a70fdb61d96193b&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;b525a671dbea14505a70fdb61d961978&lt;/condition&gt;&lt;from display_value="Create Automation Catalog Task"&gt;6525ee31dbea14505a70fdb61d961942&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;b125a671dbea14505a70fdb61d96197c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;to display_value="If Sequential?"&gt;a925ee31dbea14505a70fdb61d96193e&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="No"&gt;a125ee31dbea14505a70fdb61d961940&lt;/condition&gt;&lt;from display_value="If Sequential?"&gt;a925ee31dbea14505a70fdb61d96193e&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;b925a671dbea14505a70fdb61d96197c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;to display_value="End"&gt;fd25a671dbea14505a70fdb61d961978&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;ad25ee31dbea14505a70fdb61d96193d&lt;/condition&gt;&lt;from display_value="Process Sequential Tasks"&gt;2525ee31dbea14505a70fdb61d96193d&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;bd25a671dbea14505a70fdb61d96197b&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;to display_value="End"&gt;fd25a671dbea14505a70fdb61d961978&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;a925ee31dbea14505a70fdb61d96193c&lt;/condition&gt;&lt;from display_value="Generate Payload for AutomationEdge Call"&gt;2125ee31dbea14505a70fdb61d96193b&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:31&lt;/sys_created_on&gt;&lt;sys_id&gt;bd25a671dbea14505a70fdb61d96197c&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:31&lt;/sys_updated_on&gt;&lt;to display_value="Create Automation Catalog Task"&gt;6525ee31dbea14505a70fdb61d961942&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_estimated_runtime_config action="INSERT_OR_UPDATE"&gt;&lt;estimated_run_time/&gt;&lt;no_of_data_points&gt;1&lt;/no_of_data_points&gt;&lt;percentage_threshold_ert&gt;20&lt;/percentage_threshold_ert&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:17:30&lt;/sys_created_on&gt;&lt;sys_id&gt;2925ee31dbea14505a70fdb61d961938&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:17:30&lt;/sys_updated_on&gt;&lt;workflow_version display_value="AutomationEdge Integration - Service Catalog Automation"&gt;2525ee31dbea14505a70fdb61d961938&lt;/workflow_version&gt;&lt;/wf_estimated_runtime_config&gt;&lt;wf_workflow_version action="update_multiple" query="workflow=0e805772db063f00b57aff971d9619ae^sys_id!=2525ee31dbea14505a70fdb61d961938"&gt;&lt;published&gt;false&lt;/published&gt;&lt;/wf_workflow_version&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>393621788</payload_hash>
+        <record_name>AutomationEdge Integration - Service Catalog Automation</record_name>
+        <reverted_from/>
+        <source>280f4eab1b636410e4546395604bcbd5</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-04-22 10:24:07</sys_created_on>
+        <sys_id>1d0f8eab1b636410e4546395604bcb66</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>178f91bb9c20000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-04-22 10:24:07</sys_updated_on>
+        <type>Workflow</type>
+        <update_guid>cb9059c12be7a490755cfc959ff86059</update_guid>
+        <update_guid_history>cb9059c12be7a490755cfc959ff86059:393621788,73e20d41e0a7a490da6a20a762afbf4a:-2080446579,6122850114a7a490090343cafe915b42:325482524,cbe1cdcd0767a4901cef19b66323109e:-909268339,f8904d4d8167a490f83349483b384fad:1215699854,33cf780d4267a490cad316e0327b1164:-213037711,349bb881e1a3a4505dd6955c89ce360e:1039029931,a756eab117ea14509500a2fc25bd8231:393621788,c111365ee09840108d798c5313b432c9:0,016b85d69cc00c108eb0569b0bad3edc:-652741576,3d4f67531473b70005cca5ed7065107d:1579003141,c24dafdfeb33b7003ff93768d32ec52a:-2104946818,e39b6f9f8733b7006d6560fb2d55601a:755838949,87e5ef9bc033b70094eb62a52c788bee:-673401752,0bdb9f174933b700be7175a0cfb5dc84:-294989988,5144fce460c3fb00b5806a95abe5da85:955845123,fca2085c1d0bbb0033babdbcedf52f4f:831501635,89eb3f48290bbb0022ba63807b6209ce:-683106063,a0d83308280bbb00b622908cd09b01bf:834629506,322773c4f40bbb00ba79139de99a31c4:1692401759,d89f864c3007bb005d7aa284dd4d4a95:-852146013,19868e2354636410777a01377e288903:1348073311</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="AutomationEdge Integration - Service Catalog Automation">c4d1fa461b493c90e4546395604bcbfd</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-01 10:39:25</sys_created_on>
+        <sys_db_object display_value="" name="wf_workflow">wf_workflow</sys_db_object>
+        <sys_id>27ce7ccd3ec74f558079697b2cf63761</sys_id>
+        <sys_metadata>0e805772db063f00b57aff971d9619ae</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AutomationEdge Integration - Service Catalog Automation</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>wf_workflow_0e805772db063f00b57aff971d9619ae</sys_update_name>
+        <sys_update_version display_value="wf_workflow_0e805772db063f00b57aff971d9619ae">1d0f8eab1b636410e4546395604bcb66</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-01 10:39:25</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

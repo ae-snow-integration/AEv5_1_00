@@ -1,0 +1,1475 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="wf_workflow_version">
+    <wf_workflow_version action="DELETE">
+        <active>false</active>
+        <activity_stages>{"activities":{},"stages":{},"subflows":[],"ends":["dcc622f1dbea14505a70fdb61d9619d4"]}</activity_stages>
+        <after_business_rules>false</after_business_rules>
+        <checked_out/>
+        <checked_out_by/>
+        <column_renderer display_value="Workflow-driven">a56213111b030100adca1e094f0713ac</column_renderer>
+        <condition table="x_aetp_ae500_automationedge_staging">automationedge_call_payloadISNOTEMPTY^automationedge_mappingISNOTEMPTY^is_synchronous=true^staging_request_status=In Progress^EQ<item endquery="false" field="automationedge_call_payload" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+            <item endquery="false" field="automationedge_mapping" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+            <item endquery="false" field="is_synchronous" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item display_value="In Progress" endquery="false" field="staging_request_status" goto="false" newquery="false" operator="=" or="false" value="In Progress"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </condition>
+        <condition_type>run_match</condition_type>
+        <description/>
+        <expected_sequences>14c662f1dbea14505a70fdb61d9619ae,54c662f1dbea14505a70fdb61d9619ac,d0c662f1dbea14505a70fdb61d9619ab,50c662f1dbea14505a70fdb61d9619aa,1cc622f1dbea14505a70fdb61d9619d3,dcc622f1dbea14505a70fdb61d9619d4</expected_sequences>
+        <expected_time>1970-01-01 14:00:00</expected_time>
+        <expected_time_type/>
+        <full_sequences>14c662f1dbea14505a70fdb61d9619ae,54c662f1dbea14505a70fdb61d9619ac,d0c662f1dbea14505a70fdb61d9619ab,50c662f1dbea14505a70fdb61d9619aa,54c662f1dbea14505a70fdb61d9619ad,1cc622f1dbea14505a70fdb61d9619d3,50c662f1dbea14505a70fdb61d9619a9,dcc622f1dbea14505a70fdb61d9619d4</full_sequences>
+        <journal/>
+        <max_activity_count>100</max_activity_count>
+        <name>AutomationEdge Integration - Synchronous Execution</name>
+        <not_cacheable>false</not_cacheable>
+        <on_cancel><![CDATA[// This script executes if the workflow is cancelled.// The global variable context_sys_id contains the sys_id of the cancelled workflow context.]]></on_cancel>
+        <order>100</order>
+        <pin_type>set_by_activity</pin_type>
+        <published>true</published>
+        <relative_duration display_value="2 business days by 4pm">3bf802c20a0a0b52008e2859cd8abcf2</relative_duration>
+        <requires_ert>true</requires_ert>
+        <run_multiple>false</run_multiple>
+        <schedule/>
+        <stage_field/>
+        <stage_order>computed</stage_order>
+        <start display_value="Begin">14c662f1dbea14505a70fdb61d9619ae</start>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>54c622f1dbea14505a70fdb61d9619d2</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-20 22:17:36</sys_updated_on>
+        <table>x_aetp_ae500_automationedge_staging</table>
+        <timezone/>
+        <validated>true</validated>
+        <workflow display_value="AutomationEdge Integration - Synchronous Execution">dc9254c7db863f00b57aff971d9619e9</workflow>
+    </wf_workflow_version>
+    <wf_workflow action="DELETE">
+        <access>public</access>
+        <description/>
+        <name>AutomationEdge Integration - Synchronous Execution</name>
+        <preview/>
+        <sys_class_name>wf_workflow</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-19 09:55:46</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>dc9254c7db863f00b57aff971d9619e9</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>AutomationEdge Integration - Synchronous Execution</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>wf_workflow_dc9254c7db863f00b57aff971d9619e9</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-09-09 14:48:52</sys_updated_on>
+        <table>x_aetp_ae500_automationedge_staging</table>
+        <template>false</template>
+        <vars/>
+    </wf_workflow>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Begin">c7a5e32c0a0a0b3a002377c24ed8ea76</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>1</databus_lookup_id>
+        <height/>
+        <input/>
+        <is_parent>false</is_parent>
+        <name>Begin</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>14c662f1dbea14505a70fdb61d9619ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width>80</width>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+        <x>20</x>
+        <y>20</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=14c662f1dbea14505a70fdb61d9619ae"/>
+    <wf_condition action="DELETE">
+        <activity display_value="Begin">14c662f1dbea14505a70fdb61d9619ae</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>98c662f1dbea14505a70fdb61d9619ae</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="End">c7a66f7d0a0a0b3a004544a6d2f14076</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>2</databus_lookup_id>
+        <height/>
+        <input/>
+        <is_parent>false</is_parent>
+        <name>End</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>dcc622f1dbea14505a70fdb61d9619d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width>80</width>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+        <x>1085</x>
+        <y>226</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=dcc622f1dbea14505a70fdb61d9619d4"/>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Run Script">db8c65aec0a8016501d00259bc7203a4</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>3</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>GetAESessionToken</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d0c662f1dbea14505a70fdb61d9619ab</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:26:01</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+        <x>237</x>
+        <y>19</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=d0c662f1dbea14505a70fdb61d9619ab"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>d0c662f1dbea14505a70fdb61d9619ab</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>54c662f1dbea14505a70fdb61d9619ab</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:26:01</sys_updated_on>
+        <value>var logger = true;&#13;
+workflow.scratchpad.OperationStatus = false;&#13;
+try{&#13;
+	var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall','GetToken');&#13;
+	{&#13;
+		var aeURL = current.automationedge_server.server_url;&#13;
+		workflow.scratchpad.AEServerURL = aeURL;&#13;
+		if(logger)&#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken : Server URL Retrieved as ' + aeURL );&#13;
+		if(aeURL){&#13;
+			r.setEndpoint(aeURL + r.getEndpoint());&#13;
+			var tokenReqBody = new AutomationEdgeIntegrationUtils().getAETokenRequestBody(current.automationedge_server.toString());&#13;
+			r.setRequestBody(tokenReqBody);&#13;
+			if(tokenReqBody){&#13;
+				if(logger &amp;&amp; tokenReqBody)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Password decrypted successfully');&#13;
+				var response = r.execute();&#13;
+				var responseBody = response.getBody();&#13;
+				var statusCode = response.getStatusCode();&#13;
+				if(logger)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Response received with Status Code ' + statusCode);&#13;
+				if(logger)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Response received as ' + responseBody);&#13;
+				if(statusCode ===200){&#13;
+					var responseJson = JSON.parse(responseBody);&#13;
+					var token = responseJson.sessionToken;&#13;
+					workflow.scratchpad.OperationStatus = true;&#13;
+					workflow.scratchpad.OperationMessage = 'Token Received Successfully';&#13;
+					workflow.scratchpad.AESessionToken = token;&#13;
+					if(logger)&#13;
+						gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Token received  as ' + token + ' - ' + workflow.variables.u_token);&#13;
+				}&#13;
+			}&#13;
+		}&#13;
+	}&#13;
+}catch(ex){&#13;
+	gs.debug("AutomationEdge Integration - Synchronous Execution : GetAESessionToken : EXCEPTION RAISED : " + ex.toString());&#13;
+	workflow.scratchpad.OperationStatus = false;&#13;
+	workflow.scratchpad.OperationMessage = 'No Token Received';&#13;
+	&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>d0c662f1dbea14505a70fdb61d9619ab</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>54c662f1dbea14505a70fdb61d9619ab</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:26:01</sys_updated_on>
+        <value>var logger = true;&#13;
+workflow.scratchpad.OperationStatus = false;&#13;
+try{&#13;
+	var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall','GetToken');&#13;
+	{&#13;
+		var aeURL = current.automationedge_server.server_url;&#13;
+		workflow.scratchpad.AEServerURL = aeURL;&#13;
+		if(logger)&#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken : Server URL Retrieved as ' + aeURL );&#13;
+		if(aeURL){&#13;
+			r.setEndpoint(aeURL + r.getEndpoint());&#13;
+			var tokenReqBody = new AutomationEdgeIntegrationUtils().getAETokenRequestBody(current.automationedge_server.toString());&#13;
+			r.setRequestBody(tokenReqBody);&#13;
+			if(tokenReqBody){&#13;
+				if(logger &amp;&amp; tokenReqBody)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Password decrypted successfully');&#13;
+				var response = r.execute();&#13;
+				var responseBody = response.getBody();&#13;
+				var statusCode = response.getStatusCode();&#13;
+				if(logger)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Response received with Status Code ' + statusCode);&#13;
+				if(logger)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Response received as ' + responseBody);&#13;
+				if(statusCode ===200){&#13;
+					var responseJson = JSON.parse(responseBody);&#13;
+					var token = responseJson.sessionToken;&#13;
+					workflow.scratchpad.OperationStatus = true;&#13;
+					workflow.scratchpad.OperationMessage = 'Token Received Successfully';&#13;
+					workflow.scratchpad.AESessionToken = token;&#13;
+					if(logger)&#13;
+						gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Token received  as ' + token + ' - ' + workflow.variables.u_token);&#13;
+				}&#13;
+			}&#13;
+		}&#13;
+	}&#13;
+}catch(ex){&#13;
+	gs.debug("AutomationEdge Integration - Synchronous Execution : GetAESessionToken : EXCEPTION RAISED : " + ex.toString());&#13;
+	workflow.scratchpad.OperationStatus = false;&#13;
+	workflow.scratchpad.OperationMessage = 'No Token Received';&#13;
+	&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="GetAESessionToken">d0c662f1dbea14505a70fdb61d9619ab</activity>
+        <condition>workflow.scratchpad.AESessionToken==null</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>false</is_positive>
+        <name>TokenFailed</name>
+        <order>1</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>1cc662f1dbea14505a70fdb61d9619ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_condition action="DELETE">
+        <activity display_value="GetAESessionToken">d0c662f1dbea14505a70fdb61d9619ab</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>else_flag</condition_type>
+        <else_flag>true</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>false</is_positive>
+        <name>TokenReceived</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>9cc662f1dbea14505a70fdb61d9619ab</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Run Script">db8c65aec0a8016501d00259bc7203a4</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>5</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>Make AutomationEdge Call</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>50c662f1dbea14505a70fdb61d9619aa</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:27:24</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+        <x>558</x>
+        <y>4</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=50c662f1dbea14505a70fdb61d9619aa"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>50c662f1dbea14505a70fdb61d9619aa</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d0c662f1dbea14505a70fdb61d9619aa</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:27:24</sys_updated_on>
+        <value>var logger = true;&#13;
+var tokenReceived = workflow.scratchpad.OperationStatus?true:false;&#13;
+try{&#13;
+	var token = workflow.scratchpad.AESessionToken;&#13;
+	if(tokenReceived){&#13;
+		if(logger)&#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Token Received as ' + token );&#13;
+		var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall','Execute');&#13;
+		var aeRequest = '';&#13;
+		var aeURL = workflow.scratchpad.AEServerURL;&#13;
+		if(logger)&#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  URL Received as ' + aeURL );&#13;
+		if(aeURL){&#13;
+			r.setEndpoint(aeURL + r.getEndpoint());&#13;
+			r.setRequestHeader('X-session-token', token);&#13;
+			r.setRequestBody(current.automationedge_call_payload);&#13;
+			if(logger)&#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Payload set as ' + current.automationedge_call_payload.toString());&#13;
+			var response = r.execute();&#13;
+			var responseBody = response.getBody();&#13;
+			var statusCode = response.getStatusCode();&#13;
+			if(logger)&#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Response received with Status Code as ' + statusCode + ' with Response Body as ' + responseBody);&#13;
+			if(statusCode ===200){&#13;
+				var responseJson = JSON.parse(responseBody);&#13;
+				if(logger)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : Response Received : ' + responseBody);&#13;
+				var responseState = responseJson.success;&#13;
+				if(logger)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : Response State : ' + responseState);&#13;
+				if(responseState===true){&#13;
+					aeRequest = responseJson.automationRequestId;&#13;
+					workflow.scratchpad.OperationStatus = true;&#13;
+					if(logger)&#13;
+						gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  AE Request created with ID as ' + aeRequest);&#13;
+				}&#13;
+			}&#13;
+			var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+			gr.get(current.sys_id);&#13;
+			gr.automationedge_request_id = aeRequest.toString();&#13;
+			gr.automationedge_response = responseBody.toString();&#13;
+			gr.setWorkflow(false);&#13;
+			var updated = gr.update();&#13;
+			if(logger)&#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Staging updated as ' + updated);&#13;
+		}else{&#13;
+			workflow.scratchpad.OperationStatus=false;&#13;
+			workflow.scratchpad.OperationMessage = 'URL Replacement Issue : ' + aeURL;&#13;
+		}&#13;
+	}else{&#13;
+		if(logger)&#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  No Token Received');&#13;
+		workflow.scratchpad.OperationStatus = false;&#13;
+		workflow.scratchpad.OperationMessage = 'No Token Received';&#13;
+	}&#13;
+}catch(ex){&#13;
+	gs.debug("AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : EXCEPTION RAISED : " + ex.toString());&#13;
+		workflow.scratchpad.OperationStatus = false;&#13;
+		workflow.scratchpad.OperationMessage = 'Exception Raised as &gt; ' + ex;&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>50c662f1dbea14505a70fdb61d9619aa</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d0c662f1dbea14505a70fdb61d9619aa</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:27:24</sys_updated_on>
+        <value>var logger = true;&#13;
+var tokenReceived = workflow.scratchpad.OperationStatus?true:false;&#13;
+try{&#13;
+	var token = workflow.scratchpad.AESessionToken;&#13;
+	if(tokenReceived){&#13;
+		if(logger)&#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Token Received as ' + token );&#13;
+		var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall','Execute');&#13;
+		var aeRequest = '';&#13;
+		var aeURL = workflow.scratchpad.AEServerURL;&#13;
+		if(logger)&#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  URL Received as ' + aeURL );&#13;
+		if(aeURL){&#13;
+			r.setEndpoint(aeURL + r.getEndpoint());&#13;
+			r.setRequestHeader('X-session-token', token);&#13;
+			r.setRequestBody(current.automationedge_call_payload);&#13;
+			if(logger)&#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Payload set as ' + current.automationedge_call_payload.toString());&#13;
+			var response = r.execute();&#13;
+			var responseBody = response.getBody();&#13;
+			var statusCode = response.getStatusCode();&#13;
+			if(logger)&#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Response received with Status Code as ' + statusCode + ' with Response Body as ' + responseBody);&#13;
+			if(statusCode ===200){&#13;
+				var responseJson = JSON.parse(responseBody);&#13;
+				if(logger)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : Response Received : ' + responseBody);&#13;
+				var responseState = responseJson.success;&#13;
+				if(logger)&#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : Response State : ' + responseState);&#13;
+				if(responseState===true){&#13;
+					aeRequest = responseJson.automationRequestId;&#13;
+					workflow.scratchpad.OperationStatus = true;&#13;
+					if(logger)&#13;
+						gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  AE Request created with ID as ' + aeRequest);&#13;
+				}&#13;
+			}&#13;
+			var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+			gr.get(current.sys_id);&#13;
+			gr.automationedge_request_id = aeRequest.toString();&#13;
+			gr.automationedge_response = responseBody.toString();&#13;
+			gr.setWorkflow(false);&#13;
+			var updated = gr.update();&#13;
+			if(logger)&#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Staging updated as ' + updated);&#13;
+		}else{&#13;
+			workflow.scratchpad.OperationStatus=false;&#13;
+			workflow.scratchpad.OperationMessage = 'URL Replacement Issue : ' + aeURL;&#13;
+		}&#13;
+	}else{&#13;
+		if(logger)&#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  No Token Received');&#13;
+		workflow.scratchpad.OperationStatus = false;&#13;
+		workflow.scratchpad.OperationMessage = 'No Token Received';&#13;
+	}&#13;
+}catch(ex){&#13;
+	gs.debug("AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : EXCEPTION RAISED : " + ex.toString());&#13;
+		workflow.scratchpad.OperationStatus = false;&#13;
+		workflow.scratchpad.OperationMessage = 'Exception Raised as &gt; ' + ex;&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="Make AutomationEdge Call">50c662f1dbea14505a70fdb61d9619aa</activity>
+        <condition/>
+        <condition_default/>
+        <condition_type>else_flag</condition_type>
+        <else_flag>true</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>false</is_positive>
+        <name>AE Response Failed</name>
+        <order>1</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>1cc662f1dbea14505a70fdb61d9619aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_condition action="DELETE">
+        <activity display_value="Make AutomationEdge Call">50c662f1dbea14505a70fdb61d9619aa</activity>
+        <condition>workflow.scratchpad.OperationStatus === true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>false</is_positive>
+        <name>AE Response Success</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>98c662f1dbea14505a70fdb61d9619aa</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Run Script">db8c65aec0a8016501d00259bc7203a4</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>6</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>Set Context</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>54c662f1dbea14505a70fdb61d9619ac</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:25:04</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+        <x>56</x>
+        <y>127</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=54c662f1dbea14505a70fdb61d9619ac"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>54c662f1dbea14505a70fdb61d9619ac</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d4c662f1dbea14505a70fdb61d9619ac</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:25:04</sys_updated_on>
+        <value>var logger = true;&#13;
+try{&#13;
+var wf = new global.Workflow().getRunningFlows(current);&#13;
+if(wf.next()){&#13;
+	if(logger)&#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Workflow Context found as ' + wf.sys_id );&#13;
+	var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+	gr.get(current.sys_id);&#13;
+	if(logger)&#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Staging Record found as ' + wf.sys_id );&#13;
+	gr.context = wf.sys_id;&#13;
+	if(logger)&#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Context set to ' + gr.context.toString());&#13;
+	gr.setWorkflow(false);&#13;
+	var updated = gr.update();&#13;
+	if(logger)&#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Staging Record updated as ' + updated );&#13;
+}&#13;
+}catch(ex){&#13;
+	gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Exception Raised : ' + ex);&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>54c662f1dbea14505a70fdb61d9619ac</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d4c662f1dbea14505a70fdb61d9619ac</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:25:04</sys_updated_on>
+        <value>var logger = true;&#13;
+try{&#13;
+var wf = new global.Workflow().getRunningFlows(current);&#13;
+if(wf.next()){&#13;
+	if(logger)&#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Workflow Context found as ' + wf.sys_id );&#13;
+	var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+	gr.get(current.sys_id);&#13;
+	if(logger)&#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Staging Record found as ' + wf.sys_id );&#13;
+	gr.context = wf.sys_id;&#13;
+	if(logger)&#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Context set to ' + gr.context.toString());&#13;
+	gr.setWorkflow(false);&#13;
+	var updated = gr.update();&#13;
+	if(logger)&#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Staging Record updated as ' + updated );&#13;
+}&#13;
+}catch(ex){&#13;
+	gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Exception Raised : ' + ex);&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="Set Context">54c662f1dbea14505a70fdb61d9619ac</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>9cc662f1dbea14505a70fdb61d9619ac</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Run Script">db8c65aec0a8016501d00259bc7203a4</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>9</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>Update Record If Response Fails</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>50c662f1dbea14505a70fdb61d9619a9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:29:20</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+        <x>826</x>
+        <y>99</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=50c662f1dbea14505a70fdb61d9619a9"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>50c662f1dbea14505a70fdb61d9619a9</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d0c662f1dbea14505a70fdb61d9619a9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:29:20</sys_updated_on>
+        <value>var logger = true;&#13;
+var tokenReceived = workflow.scratchpad.OperationStatus ? true : false;&#13;
+var opMessage = workflow.scratchpad.OperationMessage;&#13;
+var msgToUpdate = 'Operation Status : Call to AutomationEdge Failed with Message : ' + opMessage;&#13;
+try {&#13;
+    if (!tokenReceived) {&#13;
+        if (logger)&#13;
+            gs.debug('AutomationEdge Integration - Synchronous Execution : Update Record If Response Fails : Call Failed');&#13;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+        gr.get(current.sys_id);&#13;
+        gr.setWorkflow(false);&#13;
+        gr.notes = msgToUpdate;&#13;
+        gr.staging_request_status = "Completed - Error";&#13;
+        gr.update();&#13;
+    }&#13;
+} catch (ex) {&#13;
+    gs.debug("AutomationEdge Integration - Synchronous Execution : Update Record If Response Fails : EXCEPTION RAISED : " + ex.toString());&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>50c662f1dbea14505a70fdb61d9619a9</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d0c662f1dbea14505a70fdb61d9619a9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:29:20</sys_updated_on>
+        <value>var logger = true;&#13;
+var tokenReceived = workflow.scratchpad.OperationStatus ? true : false;&#13;
+var opMessage = workflow.scratchpad.OperationMessage;&#13;
+var msgToUpdate = 'Operation Status : Call to AutomationEdge Failed with Message : ' + opMessage;&#13;
+try {&#13;
+    if (!tokenReceived) {&#13;
+        if (logger)&#13;
+            gs.debug('AutomationEdge Integration - Synchronous Execution : Update Record If Response Fails : Call Failed');&#13;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+        gr.get(current.sys_id);&#13;
+        gr.setWorkflow(false);&#13;
+        gr.notes = msgToUpdate;&#13;
+        gr.staging_request_status = "Completed - Error";&#13;
+        gr.update();&#13;
+    }&#13;
+} catch (ex) {&#13;
+    gs.debug("AutomationEdge Integration - Synchronous Execution : Update Record If Response Fails : EXCEPTION RAISED : " + ex.toString());&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="Update Record If Response Fails">50c662f1dbea14505a70fdb61d9619a9</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>98c662f1dbea14505a70fdb61d9619a9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Run Script">db8c65aec0a8016501d00259bc7203a4</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>8</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>Update Record If Token Issue</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>54c662f1dbea14505a70fdb61d9619ad</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:28:37</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+        <x>363</x>
+        <y>156</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=54c662f1dbea14505a70fdb61d9619ad"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>54c662f1dbea14505a70fdb61d9619ad</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d4c662f1dbea14505a70fdb61d9619ad</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:28:37</sys_updated_on>
+        <value>var logger = true;&#13;
+var tokenReceived = workflow.scratchpad.OperationStatus ? true : false;&#13;
+var opMessage = workflow.scratchpad.OperationMessage;&#13;
+var msgToUpdate = 'Operation Status : Unable to retrieve token : ' + opMessage;&#13;
+try {&#13;
+    if (!tokenReceived) {&#13;
+        if (logger)&#13;
+            gs.debug('AutomationEdge Integration - Synchronous Execution : Update Record If Token Issue :  Token Not Received');&#13;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+        gr.get(current.sys_id);&#13;
+        gr.setWorkflow(false);&#13;
+        gr.notes = msgToUpdate;&#13;
+        gr.staging_request_status = "Completed - Error";&#13;
+        gr.update();&#13;
+    }&#13;
+} catch (ex) {&#13;
+    gs.debug("AutomationEdge Integration - Synchronous Execution : Update Record If Token Issue : EXCEPTION RAISED : " + ex.toString());&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>54c662f1dbea14505a70fdb61d9619ad</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d4c662f1dbea14505a70fdb61d9619ad</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:28:37</sys_updated_on>
+        <value>var logger = true;&#13;
+var tokenReceived = workflow.scratchpad.OperationStatus ? true : false;&#13;
+var opMessage = workflow.scratchpad.OperationMessage;&#13;
+var msgToUpdate = 'Operation Status : Unable to retrieve token : ' + opMessage;&#13;
+try {&#13;
+    if (!tokenReceived) {&#13;
+        if (logger)&#13;
+            gs.debug('AutomationEdge Integration - Synchronous Execution : Update Record If Token Issue :  Token Not Received');&#13;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+        gr.get(current.sys_id);&#13;
+        gr.setWorkflow(false);&#13;
+        gr.notes = msgToUpdate;&#13;
+        gr.staging_request_status = "Completed - Error";&#13;
+        gr.update();&#13;
+    }&#13;
+} catch (ex) {&#13;
+    gs.debug("AutomationEdge Integration - Synchronous Execution : Update Record If Token Issue : EXCEPTION RAISED : " + ex.toString());&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="Update Record If Token Issue">54c662f1dbea14505a70fdb61d9619ad</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>9cc662f1dbea14505a70fdb61d9619ad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_activity action="DELETE">
+        <activity_definition display_value="Run Script">db8c65aec0a8016501d00259bc7203a4</activity_definition>
+        <activity_definition_updated>false</activity_definition_updated>
+        <databus_lookup_id>7</databus_lookup_id>
+        <height/>
+        <input>{}</input>
+        <is_parent>false</is_parent>
+        <name>Update Source Record</name>
+        <new_activity_definition/>
+        <notes/>
+        <out_of_date>false</out_of_date>
+        <parent/>
+        <pinned>false</pinned>
+        <pinned_version/>
+        <stage/>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>1cc622f1dbea14505a70fdb61d9619d3</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:28:56</sys_updated_on>
+        <timeout>1970-01-01 00:00:00</timeout>
+        <vars/>
+        <width/>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+        <x>822</x>
+        <y>6</y>
+    </wf_activity>
+    <sys_variable_value action="DELETE" query="document_key=1cc622f1dbea14505a70fdb61d9619d3"/>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>1cc622f1dbea14505a70fdb61d9619d3</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>10c622f1dbea14505a70fdb61d9619d4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:28:56</sys_updated_on>
+        <value>var isSuccessful = workflow.scratchpad.OperationStatus?true:false;&#13;
+var opMessage = workflow.scratchpad.OperationMessage;&#13;
+var msgToUpdate = 'Operation Status : ' + isSuccessful + ' ; Message : ' + opMessage;&#13;
+try{&#13;
+var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+	gr.get(current.sys_id);&#13;
+	gr.setWorkflow(false);&#13;
+	gr.notes = msgToUpdate;&#13;
+	gr.update();&#13;
+}catch(ex){&#13;
+	gs.debug('AutomationEdge Integration - Synchronous Execution : Update Source Record : EXCEPTION RAISED : ' + ex);&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <sys_variable_value action="DELETE">
+        <document>wf_activity</document>
+        <document_key>1cc622f1dbea14505a70fdb61d9619d3</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>10c622f1dbea14505a70fdb61d9619d4</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:28:56</sys_updated_on>
+        <value>var isSuccessful = workflow.scratchpad.OperationStatus?true:false;&#13;
+var opMessage = workflow.scratchpad.OperationMessage;&#13;
+var msgToUpdate = 'Operation Status : ' + isSuccessful + ' ; Message : ' + opMessage;&#13;
+try{&#13;
+var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&#13;
+	gr.get(current.sys_id);&#13;
+	gr.setWorkflow(false);&#13;
+	gr.notes = msgToUpdate;&#13;
+	gr.update();&#13;
+}catch(ex){&#13;
+	gs.debug('AutomationEdge Integration - Synchronous Execution : Update Source Record : EXCEPTION RAISED : ' + ex);&#13;
+}</value>
+        <variable display_value="Script">c35ddef20a0a0ba96248a7090eccd518</variable>
+    </sys_variable_value>
+    <wf_condition action="DELETE">
+        <activity display_value="Update Source Record">1cc622f1dbea14505a70fdb61d9619d3</activity>
+        <condition>true</condition>
+        <condition_default/>
+        <condition_type>standard</condition_type>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <is_positive>true</is_positive>
+        <name>Always</name>
+        <order>0</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d4c622f1dbea14505a70fdb61d9619d4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+    </wf_condition>
+    <wf_transition action="DELETE">
+        <condition display_value="TokenFailed">1cc662f1dbea14505a70fdb61d9619ab</condition>
+        <from display_value="GetAESessionToken">d0c662f1dbea14505a70fdb61d9619ab</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>10c662f1dbea14505a70fdb61d9619b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="Update Record If Token Issue">54c662f1dbea14505a70fdb61d9619ad</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">98c662f1dbea14505a70fdb61d9619ae</condition>
+        <from display_value="Begin">14c662f1dbea14505a70fdb61d9619ae</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>14c662f1dbea14505a70fdb61d9619b1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="Set Context">54c662f1dbea14505a70fdb61d9619ac</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="AE Response Failed">1cc662f1dbea14505a70fdb61d9619aa</condition>
+        <from display_value="Make AutomationEdge Call">50c662f1dbea14505a70fdb61d9619aa</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>18c662f1dbea14505a70fdb61d9619b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="Update Record If Response Fails">50c662f1dbea14505a70fdb61d9619a9</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">98c662f1dbea14505a70fdb61d9619a9</condition>
+        <from display_value="Update Record If Response Fails">50c662f1dbea14505a70fdb61d9619a9</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>50c662f1dbea14505a70fdb61d9619b1</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="End">dcc622f1dbea14505a70fdb61d9619d4</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">9cc662f1dbea14505a70fdb61d9619ad</condition>
+        <from display_value="Update Record If Token Issue">54c662f1dbea14505a70fdb61d9619ad</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>54c662f1dbea14505a70fdb61d9619b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="End">dcc622f1dbea14505a70fdb61d9619d4</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">d4c622f1dbea14505a70fdb61d9619d4</condition>
+        <from display_value="Update Source Record">1cc622f1dbea14505a70fdb61d9619d3</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>5cc662f1dbea14505a70fdb61d9619af</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="End">dcc622f1dbea14505a70fdb61d9619d4</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="Always">9cc662f1dbea14505a70fdb61d9619ac</condition>
+        <from display_value="Set Context">54c662f1dbea14505a70fdb61d9619ac</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>5cc662f1dbea14505a70fdb61d9619b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="GetAESessionToken">d0c662f1dbea14505a70fdb61d9619ab</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="TokenReceived">9cc662f1dbea14505a70fdb61d9619ab</condition>
+        <from display_value="GetAESessionToken">d0c662f1dbea14505a70fdb61d9619ab</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>90c662f1dbea14505a70fdb61d9619b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="Make AutomationEdge Call">50c662f1dbea14505a70fdb61d9619aa</to>
+    </wf_transition>
+    <wf_transition action="DELETE">
+        <condition display_value="AE Response Success">98c662f1dbea14505a70fdb61d9619aa</condition>
+        <from display_value="Make AutomationEdge Call">50c662f1dbea14505a70fdb61d9619aa</from>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>98c662f1dbea14505a70fdb61d9619b0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <to display_value="Update Source Record">1cc622f1dbea14505a70fdb61d9619d3</to>
+    </wf_transition>
+    <wf_estimated_runtime_config action="DELETE">
+        <estimated_run_time/>
+        <no_of_data_points>1</no_of_data_points>
+        <percentage_threshold_ert>20</percentage_threshold_ert>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-08-11 12:24:31</sys_created_on>
+        <sys_id>d4c622f1dbea14505a70fdb61d9619d2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-08-11 12:24:31</sys_updated_on>
+        <workflow_version display_value="AutomationEdge Integration - Synchronous Execution">54c622f1dbea14505a70fdb61d9619d2</workflow_version>
+    </wf_estimated_runtime_config>
+    <wf_workflow_version action="DELETE" query="workflow=dc9254c7db863f00b57aff971d9619e9^sys_id!=54c622f1dbea14505a70fdb61d9619d2">
+        <published>false</published>
+    </wf_workflow_version>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>wf_workflow_dc9254c7db863f00b57aff971d9619e9</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update table="wf_workflow_version"&gt;&lt;wf_workflow_version action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;activity_stages&gt;{"activities":{},"stages":{},"subflows":[],"ends":["dcc622f1dbea14505a70fdb61d9619d4"]}&lt;/activity_stages&gt;&lt;after_business_rules&gt;false&lt;/after_business_rules&gt;&lt;checked_out/&gt;&lt;checked_out_by/&gt;&lt;column_renderer display_value="Workflow-driven"&gt;a56213111b030100adca1e094f0713ac&lt;/column_renderer&gt;&lt;condition table="x_aetp_ae500_automationedge_staging"&gt;automationedge_call_payloadISNOTEMPTY^automationedge_mappingISNOTEMPTY^is_synchronous=true^staging_request_status=In Progress^EQ&lt;item endquery="false" field="automationedge_call_payload" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item endquery="false" field="automationedge_mapping" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/&gt;&lt;item endquery="false" field="is_synchronous" goto="false" newquery="false" operator="=" or="false" value="true"/&gt;&lt;item display_value="In Progress" endquery="false" field="staging_request_status" goto="false" newquery="false" operator="=" or="false" value="In Progress"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/condition&gt;&lt;condition_type&gt;run_match&lt;/condition_type&gt;&lt;description/&gt;&lt;expected_sequences&gt;14c662f1dbea14505a70fdb61d9619ae,54c662f1dbea14505a70fdb61d9619ac,d0c662f1dbea14505a70fdb61d9619ab,50c662f1dbea14505a70fdb61d9619aa,1cc622f1dbea14505a70fdb61d9619d3,dcc622f1dbea14505a70fdb61d9619d4&lt;/expected_sequences&gt;&lt;expected_time&gt;1970-01-01 14:00:00&lt;/expected_time&gt;&lt;expected_time_type/&gt;&lt;full_sequences&gt;14c662f1dbea14505a70fdb61d9619ae,54c662f1dbea14505a70fdb61d9619ac,d0c662f1dbea14505a70fdb61d9619ab,50c662f1dbea14505a70fdb61d9619aa,54c662f1dbea14505a70fdb61d9619ad,1cc622f1dbea14505a70fdb61d9619d3,50c662f1dbea14505a70fdb61d9619a9,dcc622f1dbea14505a70fdb61d9619d4&lt;/full_sequences&gt;&lt;journal/&gt;&lt;max_activity_count&gt;100&lt;/max_activity_count&gt;&lt;name&gt;AutomationEdge Integration - Synchronous Execution&lt;/name&gt;&lt;not_cacheable&gt;false&lt;/not_cacheable&gt;&lt;on_cancel&gt;&lt;![CDATA[// This script executes if the workflow is cancelled.// The global variable context_sys_id contains the sys_id of the cancelled workflow context.]]&gt;&lt;/on_cancel&gt;&lt;order&gt;100&lt;/order&gt;&lt;pin_type&gt;set_by_activity&lt;/pin_type&gt;&lt;published&gt;true&lt;/published&gt;&lt;relative_duration display_value="2 business days by 4pm"&gt;3bf802c20a0a0b52008e2859cd8abcf2&lt;/relative_duration&gt;&lt;requires_ert&gt;true&lt;/requires_ert&gt;&lt;run_multiple&gt;false&lt;/run_multiple&gt;&lt;schedule/&gt;&lt;stage_field/&gt;&lt;stage_order&gt;computed&lt;/stage_order&gt;&lt;start display_value="Begin"&gt;14c662f1dbea14505a70fdb61d9619ae&lt;/start&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/sys_id&gt;&lt;sys_mod_count&gt;17&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;dev.sharmaa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2021-06-20 22:17:36&lt;/sys_updated_on&gt;&lt;table&gt;x_aetp_ae500_automationedge_staging&lt;/table&gt;&lt;timezone/&gt;&lt;validated&gt;true&lt;/validated&gt;&lt;workflow display_value="AutomationEdge Integration - Synchronous Execution"&gt;dc9254c7db863f00b57aff971d9619e9&lt;/workflow&gt;&lt;/wf_workflow_version&gt;&lt;wf_workflow action="INSERT_OR_UPDATE"&gt;&lt;access&gt;public&lt;/access&gt;&lt;description/&gt;&lt;name&gt;AutomationEdge Integration - Synchronous Execution&lt;/name&gt;&lt;preview/&gt;&lt;sys_class_name&gt;wf_workflow&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2019-06-19 09:55:46&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;dc9254c7db863f00b57aff971d9619e9&lt;/sys_id&gt;&lt;sys_mod_count&gt;2&lt;/sys_mod_count&gt;&lt;sys_name&gt;AutomationEdge Integration - Synchronous Execution&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;&lt;sys_update_name&gt;wf_workflow_dc9254c7db863f00b57aff971d9619e9&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2019-09-09 14:48:52&lt;/sys_updated_on&gt;&lt;table&gt;x_aetp_ae500_automationedge_staging&lt;/table&gt;&lt;template&gt;false&lt;/template&gt;&lt;vars/&gt;&lt;/wf_workflow&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Begin"&gt;c7a5e32c0a0a0b3a002377c24ed8ea76&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;1&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input/&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Begin&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;14c662f1dbea14505a70fdb61d9619ae&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width&gt;80&lt;/width&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;x&gt;20&lt;/x&gt;&lt;y&gt;20&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=14c662f1dbea14505a70fdb61d9619ae"/&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Begin"&gt;14c662f1dbea14505a70fdb61d9619ae&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;98c662f1dbea14505a70fdb61d9619ae&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="End"&gt;c7a66f7d0a0a0b3a004544a6d2f14076&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;2&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input/&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;End&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;dcc622f1dbea14505a70fdb61d9619d4&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width&gt;80&lt;/width&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;x&gt;1085&lt;/x&gt;&lt;y&gt;226&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=dcc622f1dbea14505a70fdb61d9619d4"/&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Run Script"&gt;db8c65aec0a8016501d00259bc7203a4&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;3&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;GetAESessionToken&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d0c662f1dbea14505a70fdb61d9619ab&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:26:01&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;x&gt;237&lt;/x&gt;&lt;y&gt;19&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=d0c662f1dbea14505a70fdb61d9619ab"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;d0c662f1dbea14505a70fdb61d9619ab&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;54c662f1dbea14505a70fdb61d9619ab&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:26:01&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+workflow.scratchpad.OperationStatus = false;&amp;#13;
+try{&amp;#13;
+	var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall','GetToken');&amp;#13;
+	{&amp;#13;
+		var aeURL = current.automationedge_server.server_url;&amp;#13;
+		workflow.scratchpad.AEServerURL = aeURL;&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken : Server URL Retrieved as ' + aeURL );&amp;#13;
+		if(aeURL){&amp;#13;
+			r.setEndpoint(aeURL + r.getEndpoint());&amp;#13;
+			var tokenReqBody = new AutomationEdgeIntegrationUtils().getAETokenRequestBody(current.automationedge_server.toString());&amp;#13;
+			r.setRequestBody(tokenReqBody);&amp;#13;
+			if(tokenReqBody){&amp;#13;
+				if(logger &amp;amp;&amp;amp; tokenReqBody)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Password decrypted successfully');&amp;#13;
+				var response = r.execute();&amp;#13;
+				var responseBody = response.getBody();&amp;#13;
+				var statusCode = response.getStatusCode();&amp;#13;
+				if(logger)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Response received with Status Code ' + statusCode);&amp;#13;
+				if(logger)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Response received as ' + responseBody);&amp;#13;
+				if(statusCode ===200){&amp;#13;
+					var responseJson = JSON.parse(responseBody);&amp;#13;
+					var token = responseJson.sessionToken;&amp;#13;
+					workflow.scratchpad.OperationStatus = true;&amp;#13;
+					workflow.scratchpad.OperationMessage = 'Token Received Successfully';&amp;#13;
+					workflow.scratchpad.AESessionToken = token;&amp;#13;
+					if(logger)&amp;#13;
+						gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Token received  as ' + token + ' - ' + workflow.variables.u_token);&amp;#13;
+				}&amp;#13;
+			}&amp;#13;
+		}&amp;#13;
+	}&amp;#13;
+}catch(ex){&amp;#13;
+	gs.debug("AutomationEdge Integration - Synchronous Execution : GetAESessionToken : EXCEPTION RAISED : " + ex.toString());&amp;#13;
+	workflow.scratchpad.OperationStatus = false;&amp;#13;
+	workflow.scratchpad.OperationMessage = 'No Token Received';&amp;#13;
+	&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;d0c662f1dbea14505a70fdb61d9619ab&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;54c662f1dbea14505a70fdb61d9619ab&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:26:01&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+workflow.scratchpad.OperationStatus = false;&amp;#13;
+try{&amp;#13;
+	var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall','GetToken');&amp;#13;
+	{&amp;#13;
+		var aeURL = current.automationedge_server.server_url;&amp;#13;
+		workflow.scratchpad.AEServerURL = aeURL;&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken : Server URL Retrieved as ' + aeURL );&amp;#13;
+		if(aeURL){&amp;#13;
+			r.setEndpoint(aeURL + r.getEndpoint());&amp;#13;
+			var tokenReqBody = new AutomationEdgeIntegrationUtils().getAETokenRequestBody(current.automationedge_server.toString());&amp;#13;
+			r.setRequestBody(tokenReqBody);&amp;#13;
+			if(tokenReqBody){&amp;#13;
+				if(logger &amp;amp;&amp;amp; tokenReqBody)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Password decrypted successfully');&amp;#13;
+				var response = r.execute();&amp;#13;
+				var responseBody = response.getBody();&amp;#13;
+				var statusCode = response.getStatusCode();&amp;#13;
+				if(logger)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Response received with Status Code ' + statusCode);&amp;#13;
+				if(logger)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Response received as ' + responseBody);&amp;#13;
+				if(statusCode ===200){&amp;#13;
+					var responseJson = JSON.parse(responseBody);&amp;#13;
+					var token = responseJson.sessionToken;&amp;#13;
+					workflow.scratchpad.OperationStatus = true;&amp;#13;
+					workflow.scratchpad.OperationMessage = 'Token Received Successfully';&amp;#13;
+					workflow.scratchpad.AESessionToken = token;&amp;#13;
+					if(logger)&amp;#13;
+						gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Token received  as ' + token + ' - ' + workflow.variables.u_token);&amp;#13;
+				}&amp;#13;
+			}&amp;#13;
+		}&amp;#13;
+	}&amp;#13;
+}catch(ex){&amp;#13;
+	gs.debug("AutomationEdge Integration - Synchronous Execution : GetAESessionToken : EXCEPTION RAISED : " + ex.toString());&amp;#13;
+	workflow.scratchpad.OperationStatus = false;&amp;#13;
+	workflow.scratchpad.OperationMessage = 'No Token Received';&amp;#13;
+	&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="GetAESessionToken"&gt;d0c662f1dbea14505a70fdb61d9619ab&lt;/activity&gt;&lt;condition&gt;workflow.scratchpad.AESessionToken==null&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;false&lt;/is_positive&gt;&lt;name&gt;TokenFailed&lt;/name&gt;&lt;order&gt;1&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;1cc662f1dbea14505a70fdb61d9619ab&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="GetAESessionToken"&gt;d0c662f1dbea14505a70fdb61d9619ab&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;else_flag&lt;/condition_type&gt;&lt;else_flag&gt;true&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;false&lt;/is_positive&gt;&lt;name&gt;TokenReceived&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;9cc662f1dbea14505a70fdb61d9619ab&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Run Script"&gt;db8c65aec0a8016501d00259bc7203a4&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;5&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Make AutomationEdge Call&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;50c662f1dbea14505a70fdb61d9619aa&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:27:24&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;x&gt;558&lt;/x&gt;&lt;y&gt;4&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=50c662f1dbea14505a70fdb61d9619aa"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;50c662f1dbea14505a70fdb61d9619aa&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d0c662f1dbea14505a70fdb61d9619aa&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:27:24&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+var tokenReceived = workflow.scratchpad.OperationStatus?true:false;&amp;#13;
+try{&amp;#13;
+	var token = workflow.scratchpad.AESessionToken;&amp;#13;
+	if(tokenReceived){&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Token Received as ' + token );&amp;#13;
+		var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall','Execute');&amp;#13;
+		var aeRequest = '';&amp;#13;
+		var aeURL = workflow.scratchpad.AEServerURL;&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  URL Received as ' + aeURL );&amp;#13;
+		if(aeURL){&amp;#13;
+			r.setEndpoint(aeURL + r.getEndpoint());&amp;#13;
+			r.setRequestHeader('X-session-token', token);&amp;#13;
+			r.setRequestBody(current.automationedge_call_payload);&amp;#13;
+			if(logger)&amp;#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Payload set as ' + current.automationedge_call_payload.toString());&amp;#13;
+			var response = r.execute();&amp;#13;
+			var responseBody = response.getBody();&amp;#13;
+			var statusCode = response.getStatusCode();&amp;#13;
+			if(logger)&amp;#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Response received with Status Code as ' + statusCode + ' with Response Body as ' + responseBody);&amp;#13;
+			if(statusCode ===200){&amp;#13;
+				var responseJson = JSON.parse(responseBody);&amp;#13;
+				if(logger)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : Response Received : ' + responseBody);&amp;#13;
+				var responseState = responseJson.success;&amp;#13;
+				if(logger)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : Response State : ' + responseState);&amp;#13;
+				if(responseState===true){&amp;#13;
+					aeRequest = responseJson.automationRequestId;&amp;#13;
+					workflow.scratchpad.OperationStatus = true;&amp;#13;
+					if(logger)&amp;#13;
+						gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  AE Request created with ID as ' + aeRequest);&amp;#13;
+				}&amp;#13;
+			}&amp;#13;
+			var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+			gr.get(current.sys_id);&amp;#13;
+			gr.automationedge_request_id = aeRequest.toString();&amp;#13;
+			gr.automationedge_response = responseBody.toString();&amp;#13;
+			gr.setWorkflow(false);&amp;#13;
+			var updated = gr.update();&amp;#13;
+			if(logger)&amp;#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Staging updated as ' + updated);&amp;#13;
+		}else{&amp;#13;
+			workflow.scratchpad.OperationStatus=false;&amp;#13;
+			workflow.scratchpad.OperationMessage = 'URL Replacement Issue : ' + aeURL;&amp;#13;
+		}&amp;#13;
+	}else{&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  No Token Received');&amp;#13;
+		workflow.scratchpad.OperationStatus = false;&amp;#13;
+		workflow.scratchpad.OperationMessage = 'No Token Received';&amp;#13;
+	}&amp;#13;
+}catch(ex){&amp;#13;
+	gs.debug("AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : EXCEPTION RAISED : " + ex.toString());&amp;#13;
+		workflow.scratchpad.OperationStatus = false;&amp;#13;
+		workflow.scratchpad.OperationMessage = 'Exception Raised as &amp;gt; ' + ex;&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;50c662f1dbea14505a70fdb61d9619aa&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d0c662f1dbea14505a70fdb61d9619aa&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:27:24&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+var tokenReceived = workflow.scratchpad.OperationStatus?true:false;&amp;#13;
+try{&amp;#13;
+	var token = workflow.scratchpad.AESessionToken;&amp;#13;
+	if(tokenReceived){&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Token Received as ' + token );&amp;#13;
+		var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall','Execute');&amp;#13;
+		var aeRequest = '';&amp;#13;
+		var aeURL = workflow.scratchpad.AEServerURL;&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  URL Received as ' + aeURL );&amp;#13;
+		if(aeURL){&amp;#13;
+			r.setEndpoint(aeURL + r.getEndpoint());&amp;#13;
+			r.setRequestHeader('X-session-token', token);&amp;#13;
+			r.setRequestBody(current.automationedge_call_payload);&amp;#13;
+			if(logger)&amp;#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Payload set as ' + current.automationedge_call_payload.toString());&amp;#13;
+			var response = r.execute();&amp;#13;
+			var responseBody = response.getBody();&amp;#13;
+			var statusCode = response.getStatusCode();&amp;#13;
+			if(logger)&amp;#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Response received with Status Code as ' + statusCode + ' with Response Body as ' + responseBody);&amp;#13;
+			if(statusCode ===200){&amp;#13;
+				var responseJson = JSON.parse(responseBody);&amp;#13;
+				if(logger)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : Response Received : ' + responseBody);&amp;#13;
+				var responseState = responseJson.success;&amp;#13;
+				if(logger)&amp;#13;
+					gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : Response State : ' + responseState);&amp;#13;
+				if(responseState===true){&amp;#13;
+					aeRequest = responseJson.automationRequestId;&amp;#13;
+					workflow.scratchpad.OperationStatus = true;&amp;#13;
+					if(logger)&amp;#13;
+						gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  AE Request created with ID as ' + aeRequest);&amp;#13;
+				}&amp;#13;
+			}&amp;#13;
+			var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+			gr.get(current.sys_id);&amp;#13;
+			gr.automationedge_request_id = aeRequest.toString();&amp;#13;
+			gr.automationedge_response = responseBody.toString();&amp;#13;
+			gr.setWorkflow(false);&amp;#13;
+			var updated = gr.update();&amp;#13;
+			if(logger)&amp;#13;
+				gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  Staging updated as ' + updated);&amp;#13;
+		}else{&amp;#13;
+			workflow.scratchpad.OperationStatus=false;&amp;#13;
+			workflow.scratchpad.OperationMessage = 'URL Replacement Issue : ' + aeURL;&amp;#13;
+		}&amp;#13;
+	}else{&amp;#13;
+		if(logger)&amp;#13;
+			gs.debug('AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call :  No Token Received');&amp;#13;
+		workflow.scratchpad.OperationStatus = false;&amp;#13;
+		workflow.scratchpad.OperationMessage = 'No Token Received';&amp;#13;
+	}&amp;#13;
+}catch(ex){&amp;#13;
+	gs.debug("AutomationEdge Integration - Synchronous Execution : Make AutomationEdge Call : EXCEPTION RAISED : " + ex.toString());&amp;#13;
+		workflow.scratchpad.OperationStatus = false;&amp;#13;
+		workflow.scratchpad.OperationMessage = 'Exception Raised as &amp;gt; ' + ex;&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Make AutomationEdge Call"&gt;50c662f1dbea14505a70fdb61d9619aa&lt;/activity&gt;&lt;condition/&gt;&lt;condition_default/&gt;&lt;condition_type&gt;else_flag&lt;/condition_type&gt;&lt;else_flag&gt;true&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;false&lt;/is_positive&gt;&lt;name&gt;AE Response Failed&lt;/name&gt;&lt;order&gt;1&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;1cc662f1dbea14505a70fdb61d9619aa&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Make AutomationEdge Call"&gt;50c662f1dbea14505a70fdb61d9619aa&lt;/activity&gt;&lt;condition&gt;workflow.scratchpad.OperationStatus === true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;false&lt;/is_positive&gt;&lt;name&gt;AE Response Success&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;98c662f1dbea14505a70fdb61d9619aa&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Run Script"&gt;db8c65aec0a8016501d00259bc7203a4&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;6&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Set Context&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;54c662f1dbea14505a70fdb61d9619ac&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:25:04&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;x&gt;56&lt;/x&gt;&lt;y&gt;127&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=54c662f1dbea14505a70fdb61d9619ac"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;54c662f1dbea14505a70fdb61d9619ac&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d4c662f1dbea14505a70fdb61d9619ac&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:25:04&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+try{&amp;#13;
+var wf = new global.Workflow().getRunningFlows(current);&amp;#13;
+if(wf.next()){&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Workflow Context found as ' + wf.sys_id );&amp;#13;
+	var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+	gr.get(current.sys_id);&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Staging Record found as ' + wf.sys_id );&amp;#13;
+	gr.context = wf.sys_id;&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Context set to ' + gr.context.toString());&amp;#13;
+	gr.setWorkflow(false);&amp;#13;
+	var updated = gr.update();&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Staging Record updated as ' + updated );&amp;#13;
+}&amp;#13;
+}catch(ex){&amp;#13;
+	gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Exception Raised : ' + ex);&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;54c662f1dbea14505a70fdb61d9619ac&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d4c662f1dbea14505a70fdb61d9619ac&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:25:04&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+try{&amp;#13;
+var wf = new global.Workflow().getRunningFlows(current);&amp;#13;
+if(wf.next()){&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Workflow Context found as ' + wf.sys_id );&amp;#13;
+	var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+	gr.get(current.sys_id);&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Staging Record found as ' + wf.sys_id );&amp;#13;
+	gr.context = wf.sys_id;&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Context set to ' + gr.context.toString());&amp;#13;
+	gr.setWorkflow(false);&amp;#13;
+	var updated = gr.update();&amp;#13;
+	if(logger)&amp;#13;
+		gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Staging Record updated as ' + updated );&amp;#13;
+}&amp;#13;
+}catch(ex){&amp;#13;
+	gs.debug('AutomationEdge Integration - Synchronous Execution : Set Context : Exception Raised : ' + ex);&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Set Context"&gt;54c662f1dbea14505a70fdb61d9619ac&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;9cc662f1dbea14505a70fdb61d9619ac&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Run Script"&gt;db8c65aec0a8016501d00259bc7203a4&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;9&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Update Record If Response Fails&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;50c662f1dbea14505a70fdb61d9619a9&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:29:20&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;x&gt;826&lt;/x&gt;&lt;y&gt;99&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=50c662f1dbea14505a70fdb61d9619a9"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;50c662f1dbea14505a70fdb61d9619a9&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d0c662f1dbea14505a70fdb61d9619a9&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:29:20&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+var tokenReceived = workflow.scratchpad.OperationStatus ? true : false;&amp;#13;
+var opMessage = workflow.scratchpad.OperationMessage;&amp;#13;
+var msgToUpdate = 'Operation Status : Call to AutomationEdge Failed with Message : ' + opMessage;&amp;#13;
+try {&amp;#13;
+    if (!tokenReceived) {&amp;#13;
+        if (logger)&amp;#13;
+            gs.debug('AutomationEdge Integration - Synchronous Execution : Update Record If Response Fails : Call Failed');&amp;#13;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+        gr.get(current.sys_id);&amp;#13;
+        gr.setWorkflow(false);&amp;#13;
+        gr.notes = msgToUpdate;&amp;#13;
+        gr.staging_request_status = "Completed - Error";&amp;#13;
+        gr.update();&amp;#13;
+    }&amp;#13;
+} catch (ex) {&amp;#13;
+    gs.debug("AutomationEdge Integration - Synchronous Execution : Update Record If Response Fails : EXCEPTION RAISED : " + ex.toString());&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;50c662f1dbea14505a70fdb61d9619a9&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d0c662f1dbea14505a70fdb61d9619a9&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:29:20&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+var tokenReceived = workflow.scratchpad.OperationStatus ? true : false;&amp;#13;
+var opMessage = workflow.scratchpad.OperationMessage;&amp;#13;
+var msgToUpdate = 'Operation Status : Call to AutomationEdge Failed with Message : ' + opMessage;&amp;#13;
+try {&amp;#13;
+    if (!tokenReceived) {&amp;#13;
+        if (logger)&amp;#13;
+            gs.debug('AutomationEdge Integration - Synchronous Execution : Update Record If Response Fails : Call Failed');&amp;#13;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+        gr.get(current.sys_id);&amp;#13;
+        gr.setWorkflow(false);&amp;#13;
+        gr.notes = msgToUpdate;&amp;#13;
+        gr.staging_request_status = "Completed - Error";&amp;#13;
+        gr.update();&amp;#13;
+    }&amp;#13;
+} catch (ex) {&amp;#13;
+    gs.debug("AutomationEdge Integration - Synchronous Execution : Update Record If Response Fails : EXCEPTION RAISED : " + ex.toString());&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Update Record If Response Fails"&gt;50c662f1dbea14505a70fdb61d9619a9&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;98c662f1dbea14505a70fdb61d9619a9&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Run Script"&gt;db8c65aec0a8016501d00259bc7203a4&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;8&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Update Record If Token Issue&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;54c662f1dbea14505a70fdb61d9619ad&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:28:37&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;x&gt;363&lt;/x&gt;&lt;y&gt;156&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=54c662f1dbea14505a70fdb61d9619ad"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;54c662f1dbea14505a70fdb61d9619ad&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d4c662f1dbea14505a70fdb61d9619ad&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:28:37&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+var tokenReceived = workflow.scratchpad.OperationStatus ? true : false;&amp;#13;
+var opMessage = workflow.scratchpad.OperationMessage;&amp;#13;
+var msgToUpdate = 'Operation Status : Unable to retrieve token : ' + opMessage;&amp;#13;
+try {&amp;#13;
+    if (!tokenReceived) {&amp;#13;
+        if (logger)&amp;#13;
+            gs.debug('AutomationEdge Integration - Synchronous Execution : Update Record If Token Issue :  Token Not Received');&amp;#13;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+        gr.get(current.sys_id);&amp;#13;
+        gr.setWorkflow(false);&amp;#13;
+        gr.notes = msgToUpdate;&amp;#13;
+        gr.staging_request_status = "Completed - Error";&amp;#13;
+        gr.update();&amp;#13;
+    }&amp;#13;
+} catch (ex) {&amp;#13;
+    gs.debug("AutomationEdge Integration - Synchronous Execution : Update Record If Token Issue : EXCEPTION RAISED : " + ex.toString());&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;54c662f1dbea14505a70fdb61d9619ad&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d4c662f1dbea14505a70fdb61d9619ad&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:28:37&lt;/sys_updated_on&gt;&lt;value&gt;var logger = true;&amp;#13;
+var tokenReceived = workflow.scratchpad.OperationStatus ? true : false;&amp;#13;
+var opMessage = workflow.scratchpad.OperationMessage;&amp;#13;
+var msgToUpdate = 'Operation Status : Unable to retrieve token : ' + opMessage;&amp;#13;
+try {&amp;#13;
+    if (!tokenReceived) {&amp;#13;
+        if (logger)&amp;#13;
+            gs.debug('AutomationEdge Integration - Synchronous Execution : Update Record If Token Issue :  Token Not Received');&amp;#13;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+        gr.get(current.sys_id);&amp;#13;
+        gr.setWorkflow(false);&amp;#13;
+        gr.notes = msgToUpdate;&amp;#13;
+        gr.staging_request_status = "Completed - Error";&amp;#13;
+        gr.update();&amp;#13;
+    }&amp;#13;
+} catch (ex) {&amp;#13;
+    gs.debug("AutomationEdge Integration - Synchronous Execution : Update Record If Token Issue : EXCEPTION RAISED : " + ex.toString());&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Update Record If Token Issue"&gt;54c662f1dbea14505a70fdb61d9619ad&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;9cc662f1dbea14505a70fdb61d9619ad&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_activity action="INSERT_OR_UPDATE"&gt;&lt;activity_definition display_value="Run Script"&gt;db8c65aec0a8016501d00259bc7203a4&lt;/activity_definition&gt;&lt;activity_definition_updated&gt;false&lt;/activity_definition_updated&gt;&lt;databus_lookup_id&gt;7&lt;/databus_lookup_id&gt;&lt;height/&gt;&lt;input&gt;{}&lt;/input&gt;&lt;is_parent&gt;false&lt;/is_parent&gt;&lt;name&gt;Update Source Record&lt;/name&gt;&lt;new_activity_definition/&gt;&lt;notes/&gt;&lt;out_of_date&gt;false&lt;/out_of_date&gt;&lt;parent/&gt;&lt;pinned&gt;false&lt;/pinned&gt;&lt;pinned_version/&gt;&lt;stage/&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;1cc622f1dbea14505a70fdb61d9619d3&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:28:56&lt;/sys_updated_on&gt;&lt;timeout&gt;1970-01-01 00:00:00&lt;/timeout&gt;&lt;vars/&gt;&lt;width/&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;x&gt;822&lt;/x&gt;&lt;y&gt;6&lt;/y&gt;&lt;/wf_activity&gt;&lt;sys_variable_value action="delete_multiple" query="document_key=1cc622f1dbea14505a70fdb61d9619d3"/&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;1cc622f1dbea14505a70fdb61d9619d3&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;10c622f1dbea14505a70fdb61d9619d4&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:28:56&lt;/sys_updated_on&gt;&lt;value&gt;var isSuccessful = workflow.scratchpad.OperationStatus?true:false;&amp;#13;
+var opMessage = workflow.scratchpad.OperationMessage;&amp;#13;
+var msgToUpdate = 'Operation Status : ' + isSuccessful + ' ; Message : ' + opMessage;&amp;#13;
+try{&amp;#13;
+var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+	gr.get(current.sys_id);&amp;#13;
+	gr.setWorkflow(false);&amp;#13;
+	gr.notes = msgToUpdate;&amp;#13;
+	gr.update();&amp;#13;
+}catch(ex){&amp;#13;
+	gs.debug('AutomationEdge Integration - Synchronous Execution : Update Source Record : EXCEPTION RAISED : ' + ex);&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;sys_variable_value action="INSERT_OR_UPDATE"&gt;&lt;document&gt;wf_activity&lt;/document&gt;&lt;document_key&gt;1cc622f1dbea14505a70fdb61d9619d3&lt;/document_key&gt;&lt;order&gt;1&lt;/order&gt;&lt;sys_class_name&gt;sys_variable_value&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;10c622f1dbea14505a70fdb61d9619d4&lt;/sys_id&gt;&lt;sys_mod_count&gt;1&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:28:56&lt;/sys_updated_on&gt;&lt;value&gt;var isSuccessful = workflow.scratchpad.OperationStatus?true:false;&amp;#13;
+var opMessage = workflow.scratchpad.OperationMessage;&amp;#13;
+var msgToUpdate = 'Operation Status : ' + isSuccessful + ' ; Message : ' + opMessage;&amp;#13;
+try{&amp;#13;
+var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
+	gr.get(current.sys_id);&amp;#13;
+	gr.setWorkflow(false);&amp;#13;
+	gr.notes = msgToUpdate;&amp;#13;
+	gr.update();&amp;#13;
+}catch(ex){&amp;#13;
+	gs.debug('AutomationEdge Integration - Synchronous Execution : Update Source Record : EXCEPTION RAISED : ' + ex);&amp;#13;
+}&lt;/value&gt;&lt;variable display_value="Script"&gt;c35ddef20a0a0ba96248a7090eccd518&lt;/variable&gt;&lt;/sys_variable_value&gt;&lt;wf_condition action="INSERT_OR_UPDATE"&gt;&lt;activity display_value="Update Source Record"&gt;1cc622f1dbea14505a70fdb61d9619d3&lt;/activity&gt;&lt;condition&gt;true&lt;/condition&gt;&lt;condition_default/&gt;&lt;condition_type&gt;standard&lt;/condition_type&gt;&lt;else_flag&gt;false&lt;/else_flag&gt;&lt;error&gt;false&lt;/error&gt;&lt;event&gt;false&lt;/event&gt;&lt;event_name/&gt;&lt;is_positive&gt;true&lt;/is_positive&gt;&lt;name&gt;Always&lt;/name&gt;&lt;order&gt;0&lt;/order&gt;&lt;short_description/&gt;&lt;skip_during_generate&gt;false&lt;/skip_during_generate&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d4c622f1dbea14505a70fdb61d9619d4&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;/wf_condition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="TokenFailed"&gt;1cc662f1dbea14505a70fdb61d9619ab&lt;/condition&gt;&lt;from display_value="GetAESessionToken"&gt;d0c662f1dbea14505a70fdb61d9619ab&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;10c662f1dbea14505a70fdb61d9619b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="Update Record If Token Issue"&gt;54c662f1dbea14505a70fdb61d9619ad&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;98c662f1dbea14505a70fdb61d9619ae&lt;/condition&gt;&lt;from display_value="Begin"&gt;14c662f1dbea14505a70fdb61d9619ae&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;14c662f1dbea14505a70fdb61d9619b1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="Set Context"&gt;54c662f1dbea14505a70fdb61d9619ac&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="AE Response Failed"&gt;1cc662f1dbea14505a70fdb61d9619aa&lt;/condition&gt;&lt;from display_value="Make AutomationEdge Call"&gt;50c662f1dbea14505a70fdb61d9619aa&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;18c662f1dbea14505a70fdb61d9619b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="Update Record If Response Fails"&gt;50c662f1dbea14505a70fdb61d9619a9&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;98c662f1dbea14505a70fdb61d9619a9&lt;/condition&gt;&lt;from display_value="Update Record If Response Fails"&gt;50c662f1dbea14505a70fdb61d9619a9&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;50c662f1dbea14505a70fdb61d9619b1&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="End"&gt;dcc622f1dbea14505a70fdb61d9619d4&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;9cc662f1dbea14505a70fdb61d9619ad&lt;/condition&gt;&lt;from display_value="Update Record If Token Issue"&gt;54c662f1dbea14505a70fdb61d9619ad&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;54c662f1dbea14505a70fdb61d9619b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="End"&gt;dcc622f1dbea14505a70fdb61d9619d4&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;d4c622f1dbea14505a70fdb61d9619d4&lt;/condition&gt;&lt;from display_value="Update Source Record"&gt;1cc622f1dbea14505a70fdb61d9619d3&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;5cc662f1dbea14505a70fdb61d9619af&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="End"&gt;dcc622f1dbea14505a70fdb61d9619d4&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="Always"&gt;9cc662f1dbea14505a70fdb61d9619ac&lt;/condition&gt;&lt;from display_value="Set Context"&gt;54c662f1dbea14505a70fdb61d9619ac&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;5cc662f1dbea14505a70fdb61d9619b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="GetAESessionToken"&gt;d0c662f1dbea14505a70fdb61d9619ab&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="TokenReceived"&gt;9cc662f1dbea14505a70fdb61d9619ab&lt;/condition&gt;&lt;from display_value="GetAESessionToken"&gt;d0c662f1dbea14505a70fdb61d9619ab&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;90c662f1dbea14505a70fdb61d9619b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="Make AutomationEdge Call"&gt;50c662f1dbea14505a70fdb61d9619aa&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_transition action="INSERT_OR_UPDATE"&gt;&lt;condition display_value="AE Response Success"&gt;98c662f1dbea14505a70fdb61d9619aa&lt;/condition&gt;&lt;from display_value="Make AutomationEdge Call"&gt;50c662f1dbea14505a70fdb61d9619aa&lt;/from&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;98c662f1dbea14505a70fdb61d9619b0&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;to display_value="Update Source Record"&gt;1cc622f1dbea14505a70fdb61d9619d3&lt;/to&gt;&lt;/wf_transition&gt;&lt;wf_estimated_runtime_config action="INSERT_OR_UPDATE"&gt;&lt;estimated_run_time/&gt;&lt;no_of_data_points&gt;1&lt;/no_of_data_points&gt;&lt;percentage_threshold_ert&gt;20&lt;/percentage_threshold_ert&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-08-11 12:24:31&lt;/sys_created_on&gt;&lt;sys_id&gt;d4c622f1dbea14505a70fdb61d9619d2&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-08-11 12:24:31&lt;/sys_updated_on&gt;&lt;workflow_version display_value="AutomationEdge Integration - Synchronous Execution"&gt;54c622f1dbea14505a70fdb61d9619d2&lt;/workflow_version&gt;&lt;/wf_estimated_runtime_config&gt;&lt;wf_workflow_version action="update_multiple" query="workflow=dc9254c7db863f00b57aff971d9619e9^sys_id!=54c622f1dbea14505a70fdb61d9619d2"&gt;&lt;published&gt;false&lt;/published&gt;&lt;/wf_workflow_version&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-74974141</payload_hash>
+        <record_name>AutomationEdge Integration - Synchronous Execution</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>current</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-20 22:17:36</sys_created_on>
+        <sys_id>4828acf61b3434d01749ed34604bcb0f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a2b8025f00000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-20 22:17:36</sys_updated_on>
+        <type>Workflow</type>
+        <update_guid>c028acf6633434d0f2659249c578910f</update_guid>
+        <update_guid_history>c028acf6633434d0f2659249c578910f:-74974141,4016ae4fb3ab60d047be62bcb4a27f10:883618841,dc63268b87ab60d05a253014e8875b15:1962490728,388d928342ab60d06130e3fb9d80cc38:-373542185,806cd60361ab60d00ca0fb3a49f3a914:-803010874,6e1a164f616b60d02668c6545b08a30f:23614821,a405d287326b60d0e324e8dc3e9c38fe:1585404595,efb396075b6b60d08f2194b37f44dcd3:1462589867,8908e635d2ea1450398887d0c87d3713:883618841,f57560ad85429c10411cdf389b75f40d:785663198,26f69c21f6429c1047463ac4f7f32b4b:-1767815134,01b8e104619d54504ec12dff9957c7dc:1687165774,4d11365eb8984010ef94153b35e81edd:0,771aef9519fb7300cef45023fac67d93:993761899,9a16a21106bb73009586c25f82158bce:1718770118,eaacfc650ca3fb0007a44b4cefe641a0:242300855,bb16f4a1f1a3fb003789d3ab33c2bc39:1979337300,5d1e6c6d1263fb00e064e209c98d6789:134596982,3f3ce82d3d63fb001a6772b8223b99e5:1864041670,29cba42d2f63fb00f9456bce5cfc0289:1323052157,3a0c4ca95f23fb00d5f6306323f856fe:-414873846,82e94469c323fb006d3256f0d87c82ee:-1242105552,f66b663b575bf7006901078447ce420e:2108119537,2f1c84c7269b770042185fb393142971:-1332301366,43f08c03f29b7700d959e0177a226fc5:-1761415940,e1868e2361636410f2bac44a38d0c17f:2062068746</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="AutomationEdge Integration - Synchronous Execution">34f1be461b493c90e4546395604bcbad</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-01 10:40:02</sys_created_on>
+        <sys_db_object display_value="" name="wf_workflow">wf_workflow</sys_db_object>
+        <sys_id>721de952c17d455abbe0a7d377d090f9</sys_id>
+        <sys_metadata>dc9254c7db863f00b57aff971d9619e9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AutomationEdge Integration - Synchronous Execution</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>wf_workflow_dc9254c7db863f00b57aff971d9619e9</sys_update_name>
+        <sys_update_version display_value="wf_workflow_dc9254c7db863f00b57aff971d9619e9">4828acf61b3434d01749ed34604bcb0f</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-01 10:40:02</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
