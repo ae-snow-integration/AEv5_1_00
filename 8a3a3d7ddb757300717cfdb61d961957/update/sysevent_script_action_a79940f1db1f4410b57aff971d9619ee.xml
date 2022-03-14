@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sysevent_script_action">
+    <sysevent_script_action action="INSERT_OR_UPDATE">
+        <active>false</active>
+        <condition_script/>
+        <description/>
+        <event_name>x_aetp_ae500.aetp.event.after.update</event_name>
+        <name>TriggerRequestAfterUpdate</name>
+        <order>600</order>
+        <script><![CDATA[createTriggers(event.parm1, event.parm2);
+
+function createTriggers(eParm1, eParm2) {
+    var tableName = eParm1;
+    var recID = eParm2;
+	gs.debug('AETP Test Event Update : ' + eParm1 + ' - ' + eParm2);
+    var map = new x_aetp_ae500.AutomationEdgeIntegrationUtils();
+    var mappingID = map.getAutomationMappingForNonCatalog(tableName, recID, 'after', 'update');
+	if(mappingID)
+		var stagingID = map.createStagingRequestForNonCatalog(mappingID, tableName, recID);
+    gs.debug('AETP Test Event Update : ' + tableName + ' - ' + recID + ' - ' + mappingID + ' - ' + stagingID);
+}]]></script>
+        <synchronous>false</synchronous>
+        <sys_class_name>sysevent_script_action</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-03-02 11:33:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a79940f1db1f4410b57aff971d9619ee</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>TriggerRequestAfterUpdate</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sysevent_script_action_a79940f1db1f4410b57aff971d9619ee</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2022-03-14 08:12:03</sys_updated_on>
+    </sysevent_script_action>
+</record_update>
