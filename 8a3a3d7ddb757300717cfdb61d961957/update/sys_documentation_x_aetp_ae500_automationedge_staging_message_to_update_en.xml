@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="message_to_update" label="Message to Update" language="en" table="x_aetp_ae500_automationedge_staging">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>message_to_update</element>
+            <help/>
+            <hint/>
+            <label>Message to Update</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_staging</name>
+            <plural>Message to Updates</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2021-06-20 22:00:54</sys_created_on>
+            <sys_id>9b4460361b3434d01749ed34604bcbac</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Message to Update</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_documentation_x_aetp_ae500_automationedge_staging_message_to_update_en</sys_update_name>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-20 22:00:54</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

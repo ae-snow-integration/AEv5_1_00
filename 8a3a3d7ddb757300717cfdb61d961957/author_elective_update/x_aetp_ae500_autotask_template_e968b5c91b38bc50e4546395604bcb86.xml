@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_aetp_ae500_autotask_template">
+    <x_aetp_ae500_autotask_template action="DELETE">
+        <active>true</active>
+        <automationedge_server display_value="VM Management">78d9b7e71b2cb8901749ed34604bcb8b</automationedge_server>
+        <catalog_item_questions/>
+        <global>false</global>
+        <group/>
+        <groups/>
+        <is_synchronous>true</is_synchronous>
+        <link_element/>
+        <mapping_details>{"virtualMachineName":"","vmUserPassword":""}</mapping_details>
+        <name>AUT000001244</name>
+        <next/>
+        <next_child/>
+        <parent_mapping display_value="AEM000100146">4e1acd491bb4bc50e4546395604bcb22</parent_mapping>
+        <payload_template>{"workflowName":"Create Virtual Machine","userId":"%%USERID%%","sourceId":"%%SOURCEID%%","source":"%%SOURCE%%","orgCode":"%%ORGCODE%%","params":[{"name":"virtualMachineName","value":""},{"name":"vmUserPassword","value":""}]}</payload_template>
+        <roles/>
+        <short_description/>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>x_aetp_ae500_autotask_template</sys_class_name>
+        <sys_created_by>dev.dhumalp</sys_created_by>
+        <sys_created_on>2021-06-15 17:39:25</sys_created_on>
+        <sys_id>e968b5c91b38bc50e4546395604bcb86</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AUT000001244</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>x_aetp_ae500_autotask_template_e968b5c91b38bc50e4546395604bcb86</sys_update_name>
+        <sys_updated_by>dev.dhumalp</sys_updated_by>
+        <sys_updated_on>2021-06-15 17:39:25</sys_updated_on>
+        <table/>
+        <table_fields/>
+        <template/>
+        <trigger_table/>
+        <user display_value="Prasad Dhumal">2296261f1be87850e4546395604bcb6c</user>
+        <view/>
+        <workflow_name>Create Virtual Machine</workflow_name>
+        <workflow_parameters>vmUserPassword</workflow_parameters>
+    </x_aetp_ae500_autotask_template>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>x_aetp_ae500_autotask_template_e968b5c91b38bc50e4546395604bcb86</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="x_aetp_ae500_autotask_template"><x_aetp_ae500_autotask_template action="INSERT_OR_UPDATE"><active>true</active><automationedge_server display_value="VM Management">78d9b7e71b2cb8901749ed34604bcb8b</automationedge_server><catalog_item_questions/><global>false</global><group/><groups/><is_synchronous>true</is_synchronous><link_element/><mapping_details>{"virtualMachineName":"","vmUserPassword":""}</mapping_details><name>AUT000001244</name><next/><next_child/><parent_mapping display_value="AEM000100146">4e1acd491bb4bc50e4546395604bcb22</parent_mapping><payload_template>{"workflowName":"Create Virtual Machine","userId":"%%USERID%%","sourceId":"%%SOURCEID%%","source":"%%SOURCE%%","orgCode":"%%ORGCODE%%","params":[{"name":"virtualMachineName","value":""},{"name":"vmUserPassword","value":""}]}</payload_template><roles/><short_description/><show_on_template_bar>true</show_on_template_bar><stand_alone>false</stand_alone><sys_class_name>x_aetp_ae500_autotask_template</sys_class_name><sys_created_by>dev.dhumalp</sys_created_by><sys_created_on>2021-06-15 17:39:25</sys_created_on><sys_id>e968b5c91b38bc50e4546395604bcb86</sys_id><sys_mod_count>0</sys_mod_count><sys_name>AUT000001244</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>x_aetp_ae500_autotask_template_e968b5c91b38bc50e4546395604bcb86</sys_update_name><sys_updated_by>dev.dhumalp</sys_updated_by><sys_updated_on>2021-06-15 17:39:25</sys_updated_on><table/><table_fields/><template/><trigger_table/><user display_value="Prasad Dhumal">2296261f1be87850e4546395604bcb6c</user><view/><workflow_name>Create Virtual Machine</workflow_name><workflow_parameters>vmUserPassword</workflow_parameters></x_aetp_ae500_autotask_template></record_update>]]></payload>
+        <payload_hash>-292254134</payload_hash>
+        <record_name>AUT000001244</record_name>
+        <reverted_from/>
+        <source>0efd2e931b2c7850e4546395604bcb14</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.dhumalp</sys_created_by>
+        <sys_created_on>2021-06-15 17:39:26</sys_created_on>
+        <sys_id>dc8839c91b38bc50e4546395604bcb2c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a10c1acb10000001</sys_recorded_at>
+        <sys_updated_by>dev.dhumalp</sys_updated_by>
+        <sys_updated_on>2021-06-15 17:39:26</sys_updated_on>
+        <type>AutomationEdge AutoTask Template</type>
+        <update_guid>188839c91838bc50adb0635ac6de4f2c</update_guid>
+        <update_guid_history>188839c91838bc50adb0635ac6de4f2c:-292254134</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="AUT000001244">cc9839c91b38bc50e4546395604bcb31</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.dhumalp</sys_created_by>
+        <sys_created_on>2021-06-15 17:39:41</sys_created_on>
+        <sys_db_object display_value="" name="x_aetp_ae500_autotask_template">x_aetp_ae500_autotask_template</sys_db_object>
+        <sys_id>01c93128753a4eb28033784ed64a48e1</sys_id>
+        <sys_metadata>e968b5c91b38bc50e4546395604bcb86</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AUT000001244</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>x_aetp_ae500_autotask_template_e968b5c91b38bc50e4546395604bcb86</sys_update_name>
+        <sys_update_version display_value="x_aetp_ae500_autotask_template_e968b5c91b38bc50e4546395604bcb86">dc8839c91b38bc50e4546395604bcb2c</sys_update_version>
+        <sys_updated_by>dev.dhumalp</sys_updated_by>
+        <sys_updated_on>2021-06-15 17:39:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

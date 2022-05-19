@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sc_task</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="sc_task">x_aetp_ae500_automated=true^x_aetp_ae500_automationedge_mappingISNOTEMPTY^state&lt;2^request_item.state=2^EQ<item endquery="false" field="x_aetp_ae500_automated" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="false" field="x_aetp_ae500_automationedge_mapping" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
+            <item display_value="Work in Progress" endquery="false" field="state" goto="false" newquery="false" operator="&lt;" or="false" value="2"/>
+            <item display_value="Work in Progress" endquery="false" field="request_item.state" goto="false" newquery="false" operator="=" or="false" value="2"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Trigger Automated Task from Catalog Task</name>
+        <order>200</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+	
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-21 07:02:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c440227e1bb834d01749ed34604bcb54</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>Trigger Automated Task from Catalog Task</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_c440227e1bb834d01749ed34604bcb54</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-23 08:53:46</sys_updated_on>
+        <template>state=2^EQ</template>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=c440227e1bb834d01749ed34604bcb54"/>
+</record_update>

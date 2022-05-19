@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number">
+    <sys_number action="DELETE">
+        <category display_value="" name="x_aetp_ae500_automation_task_template">x_aetp_ae500_automation_task_template</category>
+        <maximum_digits>9</maximum_digits>
+        <number>100000</number>
+        <prefix>AUT</prefix>
+        <sys_class_name>sys_number</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-16 12:40:02</sys_created_on>
+        <sys_id>1c9d75d51b7cfc901749ed34604bcbc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AUT</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_number_1c9d75d51b7cfc901749ed34604bcbc4</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-16 12:40:02</sys_updated_on>
+    </sys_number>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_number_1c9d75d51b7cfc901749ed34604bcbc4</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_number"><sys_number action="INSERT_OR_UPDATE"><category display_value="" name="x_aetp_ae500_automation_task_template">x_aetp_ae500_automation_task_template</category><maximum_digits>9</maximum_digits><number>100000</number><prefix>AUT</prefix><sys_class_name>sys_number</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-06-16 12:40:02</sys_created_on><sys_id>1c9d75d51b7cfc901749ed34604bcbc4</sys_id><sys_mod_count>0</sys_mod_count><sys_name>AUT</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_number_1c9d75d51b7cfc901749ed34604bcbc4</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-06-16 12:40:02</sys_updated_on></sys_number></record_update>]]></payload>
+        <payload_hash>537868553</payload_hash>
+        <record_name>AUT</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-16 12:40:02</sys_created_on>
+        <sys_id>a09d75d51b7cfc901749ed34604bcbda</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a14d5eeb40000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-16 12:40:02</sys_updated_on>
+        <type>Number</type>
+        <update_guid>e89d75d5327cfc90200ed8d43a8ae0d9</update_guid>
+        <update_guid_history>e89d75d5327cfc90200ed8d43a8ae0d9:537868553</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-21 11:11:09</sys_created_on>
+        <sys_db_object display_value="" name="sys_number">sys_number</sys_db_object>
+        <sys_id>79b63871012e4ea3a4a13d3a524f7ca9</sys_id>
+        <sys_metadata>1c9d75d51b7cfc901749ed34604bcbc4</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AUT</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="">d56d31d51b7cfc901749ed34604bcb56</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_number_1c9d75d51b7cfc901749ed34604bcbc4</sys_update_name>
+        <sys_update_version display_value="sys_number_1c9d75d51b7cfc901749ed34604bcbc4">a09d75d51b7cfc901749ed34604bcbda</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-21 11:11:09</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

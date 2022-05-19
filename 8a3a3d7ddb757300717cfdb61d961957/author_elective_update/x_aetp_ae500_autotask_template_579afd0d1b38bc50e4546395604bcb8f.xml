@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_aetp_ae500_autotask_template">
+    <x_aetp_ae500_autotask_template action="DELETE">
+        <active>true</active>
+        <automationedge_server display_value="VM Management">78d9b7e71b2cb8901749ed34604bcb8b</automationedge_server>
+        <catalog_item_questions/>
+        <global>false</global>
+        <group/>
+        <groups/>
+        <is_synchronous>true</is_synchronous>
+        <link_element/>
+        <map_to_field>false</map_to_field>
+        <mapping_details>{"virtualMachineName":""}</mapping_details>
+        <name>AUT000001250</name>
+        <next/>
+        <next_child/>
+        <parent_mapping display_value="AEM000100137">4897c9c51bb4bc50e4546395604bcbe2</parent_mapping>
+        <payload_template>{"workflowName":"Create Virtual Machine","userId":"%%USERID%%","sourceId":"%%SOURCEID%%","source":"%%SOURCE%%","orgCode":"%%ORGCODE%%","params":[{"name":"virtualMachineName","value":""}]}</payload_template>
+        <roles/>
+        <short_description/>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>x_aetp_ae500_autotask_template</sys_class_name>
+        <sys_created_by>dev.tipniss</sys_created_by>
+        <sys_created_on>2021-06-15 17:49:00</sys_created_on>
+        <sys_id>579afd0d1b38bc50e4546395604bcb8f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AUT000001250</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>x_aetp_ae500_autotask_template_579afd0d1b38bc50e4546395604bcb8f</sys_update_name>
+        <sys_updated_by>dev.tipniss</sys_updated_by>
+        <sys_updated_on>2021-06-15 17:49:00</sys_updated_on>
+        <table/>
+        <table_fields/>
+        <template/>
+        <trigger_table/>
+        <user display_value="Shubham Tipnis">2f56aa1f1be87850e4546395604bcbc2</user>
+        <view/>
+        <workflow_name>Create Virtual Machine</workflow_name>
+        <workflow_parameters>virtualMachineName</workflow_parameters>
+    </x_aetp_ae500_autotask_template>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>x_aetp_ae500_autotask_template_579afd0d1b38bc50e4546395604bcb8f</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="x_aetp_ae500_autotask_template"><x_aetp_ae500_autotask_template action="INSERT_OR_UPDATE"><active>true</active><automationedge_server display_value="VM Management">78d9b7e71b2cb8901749ed34604bcb8b</automationedge_server><catalog_item_questions/><global>false</global><group/><groups/><is_synchronous>true</is_synchronous><link_element/><map_to_field>false</map_to_field><mapping_details>{"virtualMachineName":""}</mapping_details><name>AUT000001250</name><next/><next_child/><parent_mapping display_value="AEM000100137">4897c9c51bb4bc50e4546395604bcbe2</parent_mapping><payload_template>{"workflowName":"Create Virtual Machine","userId":"%%USERID%%","sourceId":"%%SOURCEID%%","source":"%%SOURCE%%","orgCode":"%%ORGCODE%%","params":[{"name":"virtualMachineName","value":""}]}</payload_template><roles/><short_description/><show_on_template_bar>true</show_on_template_bar><stand_alone>false</stand_alone><sys_class_name>x_aetp_ae500_autotask_template</sys_class_name><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 17:49:00</sys_created_on><sys_id>579afd0d1b38bc50e4546395604bcb8f</sys_id><sys_mod_count>0</sys_mod_count><sys_name>AUT000001250</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>x_aetp_ae500_autotask_template_579afd0d1b38bc50e4546395604bcb8f</sys_update_name><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 17:49:00</sys_updated_on><table/><table_fields/><template/><trigger_table/><user display_value="Shubham Tipnis">2f56aa1f1be87850e4546395604bcbc2</user><view/><workflow_name>Create Virtual Machine</workflow_name><workflow_parameters>virtualMachineName</workflow_parameters></x_aetp_ae500_autotask_template></record_update>]]></payload>
+        <payload_hash>-1664561353</payload_hash>
+        <record_name>AUT000001250</record_name>
+        <reverted_from/>
+        <source>d43372ac1bf07c50e4546395604bcbab</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.tipniss</sys_created_by>
+        <sys_created_on>2021-06-15 17:49:00</sys_created_on>
+        <sys_id>a8baf14d1b38bc50e4546395604bcb6d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a10ca6fb50000001</sys_recorded_at>
+        <sys_updated_by>dev.tipniss</sys_updated_by>
+        <sys_updated_on>2021-06-15 17:49:00</sys_updated_on>
+        <type>AutomationEdge AutoTask Template</type>
+        <update_guid>e0baf14d6738bc500cf1177d1968ec6d</update_guid>
+        <update_guid_history>e0baf14d6738bc500cf1177d1968ec6d:-1664561353</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="AUT000001250">1ddaf14d1b38bc50e4546395604bcbf9</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.tipniss</sys_created_by>
+        <sys_created_on>2021-06-15 17:49:36</sys_created_on>
+        <sys_db_object display_value="" name="x_aetp_ae500_autotask_template">x_aetp_ae500_autotask_template</sys_db_object>
+        <sys_id>3fd8f35b5fd344dc90d98cfc25e22c10</sys_id>
+        <sys_metadata>579afd0d1b38bc50e4546395604bcb8f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AUT000001250</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>x_aetp_ae500_autotask_template_579afd0d1b38bc50e4546395604bcb8f</sys_update_name>
+        <sys_update_version display_value="x_aetp_ae500_autotask_template_579afd0d1b38bc50e4546395604bcb8f">a8baf14d1b38bc50e4546395604bcb6d</sys_update_version>
+        <sys_updated_by>dev.tipniss</sys_updated_by>
+        <sys_updated_on>2021-06-15 17:49:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

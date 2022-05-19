@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="x_aetp_ae500_autotask_template">
+    <x_aetp_ae500_autotask_template action="DELETE">
+        <active>true</active>
+        <automationedge_server display_value="VM Management">78d9b7e71b2cb8901749ed34604bcb8b</automationedge_server>
+        <catalog_item_questions>sysparm_template_shortDescription</catalog_item_questions>
+        <fixed_value/>
+        <global>false</global>
+        <group/>
+        <groups/>
+        <is_synchronous>true</is_synchronous>
+        <link_element/>
+        <map_to_field>false</map_to_field>
+        <map_to_fixed_value>false</map_to_fixed_value>
+        <mapping_details>{"virtualMachineName":""}</mapping_details>
+        <name>AUT000001252</name>
+        <next/>
+        <next_child/>
+        <parent_mapping display_value="AEM000100158">f12f73c91bb4fc901749ed34604bcb4b</parent_mapping>
+        <payload_template>{"workflowName":"Create Virtual Machine","userId":"%%USERID%%","sourceId":"%%SOURCEID%%","source":"%%SOURCE%%","orgCode":"%%ORGCODE%%","params":[{"name":"virtualMachineName","value":""}]}</payload_template>
+        <roles/>
+        <short_description/>
+        <show_on_template_bar>true</show_on_template_bar>
+        <stand_alone>false</stand_alone>
+        <sys_class_name>x_aetp_ae500_autotask_template</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-16 03:29:54</sys_created_on>
+        <sys_id>6c8ff3c91bb4fc901749ed34604bcba0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AUT000001252</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>x_aetp_ae500_autotask_template_6c8ff3c91bb4fc901749ed34604bcba0</sys_update_name>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-16 03:29:54</sys_updated_on>
+        <table/>
+        <table_fields/>
+        <template/>
+        <trigger_table/>
+        <user display_value="Akshay Punekar">13a5a21f1be87850e4546395604bcba6</user>
+        <view/>
+        <workflow_name>Create Virtual Machine</workflow_name>
+        <workflow_parameters>virtualMachineName</workflow_parameters>
+    </x_aetp_ae500_autotask_template>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>x_aetp_ae500_autotask_template_6c8ff3c91bb4fc901749ed34604bcba0</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="x_aetp_ae500_autotask_template"><x_aetp_ae500_autotask_template action="INSERT_OR_UPDATE"><active>true</active><automationedge_server display_value="VM Management">78d9b7e71b2cb8901749ed34604bcb8b</automationedge_server><catalog_item_questions>sysparm_template_shortDescription</catalog_item_questions><fixed_value/><global>false</global><group/><groups/><is_synchronous>true</is_synchronous><link_element/><map_to_field>false</map_to_field><map_to_fixed_value>false</map_to_fixed_value><mapping_details>{"virtualMachineName":""}</mapping_details><name>AUT000001252</name><next/><next_child/><parent_mapping display_value="AEM000100158">f12f73c91bb4fc901749ed34604bcb4b</parent_mapping><payload_template>{"workflowName":"Create Virtual Machine","userId":"%%USERID%%","sourceId":"%%SOURCEID%%","source":"%%SOURCE%%","orgCode":"%%ORGCODE%%","params":[{"name":"virtualMachineName","value":""}]}</payload_template><roles/><short_description/><show_on_template_bar>true</show_on_template_bar><stand_alone>false</stand_alone><sys_class_name>x_aetp_ae500_autotask_template</sys_class_name><sys_created_by>dev.punekara</sys_created_by><sys_created_on>2021-06-16 03:29:54</sys_created_on><sys_id>6c8ff3c91bb4fc901749ed34604bcba0</sys_id><sys_mod_count>0</sys_mod_count><sys_name>AUT000001252</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>x_aetp_ae500_autotask_template_6c8ff3c91bb4fc901749ed34604bcba0</sys_update_name><sys_updated_by>dev.punekara</sys_updated_by><sys_updated_on>2021-06-16 03:29:54</sys_updated_on><table/><table_fields/><template/><trigger_table/><user display_value="Akshay Punekar">13a5a21f1be87850e4546395604bcba6</user><view/><workflow_name>Create Virtual Machine</workflow_name><workflow_parameters>virtualMachineName</workflow_parameters></x_aetp_ae500_autotask_template></record_update>]]></payload>
+        <payload_hash>544760071</payload_hash>
+        <record_name>AUT000001252</record_name>
+        <reverted_from/>
+        <source>168107741bb4bc901749ed34604bcb7f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-16 03:29:54</sys_created_on>
+        <sys_id>4eaff7c91bb4fc901749ed34604bcb3b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a12de45c80000001</sys_recorded_at>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-16 03:29:54</sys_updated_on>
+        <type>AutomationEdge AutoTask Template</type>
+        <update_guid>75aff7c9ccb4fc90eefa17143d4a823b</update_guid>
+        <update_guid_history>75aff7c9ccb4fc90eefa17143d4a823b:544760071</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="AUT000001252">2df85f7e1b7c34d01749ed34604bcb41</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-21 11:10:13</sys_created_on>
+        <sys_db_object display_value="" name="x_aetp_ae500_autotask_template">x_aetp_ae500_autotask_template</sys_db_object>
+        <sys_id>6f741aef6a264dd09988738823d3c490</sys_id>
+        <sys_metadata>6c8ff3c91bb4fc901749ed34604bcba0</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AUT000001252</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>x_aetp_ae500_autotask_template_6c8ff3c91bb4fc901749ed34604bcba0</sys_update_name>
+        <sys_update_version display_value="x_aetp_ae500_autotask_template_6c8ff3c91bb4fc901749ed34604bcba0">4eaff7c91bb4fc901749ed34604bcb3b</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-21 11:10:13</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

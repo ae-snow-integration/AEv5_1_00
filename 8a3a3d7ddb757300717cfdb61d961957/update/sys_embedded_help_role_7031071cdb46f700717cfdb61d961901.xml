@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_embedded_help_role">
+    <sys_embedded_help_role action="INSERT_OR_UPDATE">
+        <order>1000</order>
+        <role display_value="x_aetp_ae500.automationedge_staging_user" name="x_aetp_ae500.automationedge_staging_user">f031c31cdb46f700717cfdb61d9619fe</role>
+        <sys_class_name>sys_embedded_help_role</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-11 09:35:28</sys_created_on>
+        <sys_id>7031071cdb46f700717cfdb61d961901</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>f031c31cdb46f700717cfdb61d9619fe</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_embedded_help_role_7031071cdb46f700717cfdb61d961901</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-06-11 09:35:28</sys_updated_on>
+    </sys_embedded_help_role>
+</record_update>

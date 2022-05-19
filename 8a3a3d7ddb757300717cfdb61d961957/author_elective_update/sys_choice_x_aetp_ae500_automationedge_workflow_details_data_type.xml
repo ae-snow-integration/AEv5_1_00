@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="data_type" table="x_aetp_ae500_automationedge_workflow_details" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>data_type</element>
+            <name>x_aetp_ae500_automationedge_workflow_details</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-07 10:35:35</sys_created_on>
+            <sys_id>aa01fe1edb984010717cfdb61d9619ce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>data_type</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_choice_x_aetp_ae500_automationedge_workflow_details_data_type</sys_update_name>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-06-07 10:35:35</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>data_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Date</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_workflow_details</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-07 10:38:15</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5719e283dbb13700b57aff971d961996</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-06-07 10:38:20</sys_updated_on>
+            <value>Date</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>data_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Integer</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_workflow_details</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-07 10:37:48</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a698e2c3dbb13700b57aff971d96195b</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-06-07 10:38:00</sys_updated_on>
+            <value>Integer</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>data_type</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>String</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_workflow_details</name>
+            <sequence/>
+            <synonyms/>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-07 10:35:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>5c98a2c3dbb13700b57aff971d9619a1</sys_id>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-06-07 10:35:41</sys_updated_on>
+            <value>String</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

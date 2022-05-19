@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>false</admin_overrides>
+        <advanced>true</advanced>
+        <condition/>
+        <description>Allow write for all fields in x_aetp_ae500_automationedge_mapping, if the ACL script returns true.</description>
+        <name>x_aetp_ae500_automationedge_mapping.*</name>
+        <operation display_value="write">write</operation>
+        <script><![CDATA[answer = checkOperation();
+
+function checkOperation(){
+	var result = false;
+	if(current.isNewRecord()){
+		result = true;
+	}
+	return result;
+}]]></script>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-14 16:18:10</sys_created_on>
+        <sys_id>905c94701bfc7c901749ed34604bcbe5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_aetp_ae500_automationedge_mapping.*</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_security_acl_905c94701bfc7c901749ed34604bcbe5</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-14 16:18:10</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+</record_update>

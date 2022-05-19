@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="server_status" label="Server Status" language="en" table="x_aetp_ae500_automationedge_workflow_metadata">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>server_status</element>
+            <help/>
+            <hint/>
+            <label>Server Status</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_workflow_metadata</name>
+            <plural>Server Status</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2021-06-15 09:48:29</sys_created_on>
+            <sys_id>31bc000d1bb8bc901749ed34604bcb8b</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Server Status</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_documentation_x_aetp_ae500_automationedge_workflow_metadata_server_status_en</sys_update_name>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-15 09:48:29</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

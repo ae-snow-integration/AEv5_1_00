@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section action="DELETE" caption="Catalog Attributes" section_id="024a14851b34bc50e4546395604bcb84" sys_domain="global" table="x_aetp_ae500_automationedge_mapping" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>service_catalog</element>
+            <position>0</position>
+            <sys_created_by>dev.tipniss</sys_created_by>
+            <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+            <sys_id>564a14851b34bc50e4546395604bcbce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section>
+            <sys_updated_by>dev.tipniss</sys_updated_by>
+            <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>category</element>
+            <position>1</position>
+            <sys_created_by>dev.tipniss</sys_created_by>
+            <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+            <sys_id>da4a14851b34bc50e4546395604bcbce</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section>
+            <sys_updated_by>dev.tipniss</sys_updated_by>
+            <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>catalog_item</element>
+            <position>2</position>
+            <sys_created_by>dev.tipniss</sys_created_by>
+            <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+            <sys_id>524a14851b34bc50e4546395604bcbcf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section>
+            <sys_updated_by>dev.tipniss</sys_updated_by>
+            <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>.split</element>
+            <position>3</position>
+            <sys_created_by>dev.tipniss</sys_created_by>
+            <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+            <sys_id>d64a14851b34bc50e4546395604bcbcf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section>
+            <sys_updated_by>dev.tipniss</sys_updated_by>
+            <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+            <sys_user/>
+            <type>.split</type>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>fulfilled_by_automtionedge</element>
+            <position>4</position>
+            <sys_created_by>dev.tipniss</sys_created_by>
+            <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+            <sys_id>5e4a14851b34bc50e4546395604bcbcf</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section>
+            <sys_updated_by>dev.tipniss</sys_updated_by>
+            <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>sequential_tasks</element>
+            <position>5</position>
+            <sys_created_by>dev.tipniss</sys_created_by>
+            <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+            <sys_id>d24a14851b34bc50e4546395604bcbd0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section>
+            <sys_updated_by>dev.tipniss</sys_updated_by>
+            <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>primary_task</element>
+            <position>6</position>
+            <sys_created_by>dev.tipniss</sys_created_by>
+            <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+            <sys_id>5a4a14851b34bc50e4546395604bcbd0</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section>
+            <sys_updated_by>dev.tipniss</sys_updated_by>
+            <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="DELETE">
+            <caption>Catalog Attributes</caption>
+            <header>false</header>
+            <name>x_aetp_ae500_automationedge_mapping</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>dev.tipniss</sys_created_by>
+            <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>024a14851b34bc50e4546395604bcb84</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_aetp_ae500_automationedge_mapping</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_ui_section_024a14851b34bc50e4546395604bcb84</sys_update_name>
+            <sys_updated_by>dev.tipniss</sys_updated_by>
+            <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_ui_section_024a14851b34bc50e4546395604bcb84</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update><sys_ui_section caption="Catalog Attributes" section_id="024a14851b34bc50e4546395604bcb84" sys_domain="global" table="x_aetp_ae500_automationedge_mapping" version="3" view=""><sys_ui_element action="INSERT_OR_UPDATE"><element>service_catalog</element><position>0</position><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 10:47:46</sys_created_on><sys_id>564a14851b34bc50e4546395604bcbce</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 10:47:46</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>category</element><position>1</position><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 10:47:46</sys_created_on><sys_id>da4a14851b34bc50e4546395604bcbce</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 10:47:46</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>catalog_item</element><position>2</position><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 10:47:46</sys_created_on><sys_id>524a14851b34bc50e4546395604bcbcf</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 10:47:46</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>.split</element><position>3</position><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 10:47:46</sys_created_on><sys_id>d64a14851b34bc50e4546395604bcbcf</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 10:47:46</sys_updated_on><sys_user/><type>.split</type></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>fulfilled_by_automtionedge</element><position>4</position><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 10:47:46</sys_created_on><sys_id>5e4a14851b34bc50e4546395604bcbcf</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 10:47:46</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>sequential_tasks</element><position>5</position><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 10:47:46</sys_created_on><sys_id>d24a14851b34bc50e4546395604bcbd0</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 10:47:46</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_element action="INSERT_OR_UPDATE"><element>primary_task</element><position>6</position><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 10:47:46</sys_created_on><sys_id>5a4a14851b34bc50e4546395604bcbd0</sys_id><sys_mod_count>0</sys_mod_count><sys_ui_formatter/><sys_ui_section caption="Catalog Attributes" display_value="Catalog Attributes" name="x_aetp_ae500_automationedge_mapping" sys_domain="global" view="Default view">024a14851b34bc50e4546395604bcb84</sys_ui_section><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 10:47:46</sys_updated_on><sys_user/><type/></sys_ui_element><sys_ui_section action="INSERT_OR_UPDATE"><caption>Catalog Attributes</caption><header>false</header><name>x_aetp_ae500_automationedge_mapping</name><roles/><sys_class_name>sys_ui_section</sys_class_name><sys_created_by>dev.tipniss</sys_created_by><sys_created_on>2021-06-15 10:47:46</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>024a14851b34bc50e4546395604bcb84</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_aetp_ae500_automationedge_mapping</sys_name><sys_overrides/><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_ui_section_024a14851b34bc50e4546395604bcb84</sys_update_name><sys_updated_by>dev.tipniss</sys_updated_by><sys_updated_on>2021-06-15 10:47:46</sys_updated_on><sys_user/><title>false</title><view display_value="Default view" name="NULL">Default view</view><view_name/></sys_ui_section></sys_ui_section></record_update>]]></payload>
+        <payload_hash>-265412120</payload_hash>
+        <record_name>AutomationEdge Mapping</record_name>
+        <reverted_from/>
+        <source>d43372ac1bf07c50e4546395604bcbab</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.tipniss</sys_created_by>
+        <sys_created_on>2021-06-15 10:47:46</sys_created_on>
+        <sys_id>9a4a14851b34bc50e4546395604bcbd2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a0f48ca4c0000001</sys_recorded_at>
+        <sys_updated_by>dev.tipniss</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:47:46</sys_updated_on>
+        <type>Form Layout</type>
+        <update_guid>164a1485fa34bc50f84d25d8065a89d2</update_guid>
+        <update_guid_history>164a1485fa34bc50f84d25d8065a89d2:-265412120</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-01 08:04:30</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_section">sys_ui_section</sys_db_object>
+        <sys_id>114029ed5a284638a81b9d96f1850129</sys_id>
+        <sys_metadata>024a14851b34bc50e4546395604bcb84</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Catalog Attributes</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="AutomationEdge Mapping">31e473e31b2cb8901749ed34604bcb3e</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_ui_section_024a14851b34bc50e4546395604bcb84</sys_update_name>
+        <sys_update_version display_value="sys_ui_section_024a14851b34bc50e4546395604bcb84">9a4a14851b34bc50e4546395604bcbd2</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-01 08:04:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

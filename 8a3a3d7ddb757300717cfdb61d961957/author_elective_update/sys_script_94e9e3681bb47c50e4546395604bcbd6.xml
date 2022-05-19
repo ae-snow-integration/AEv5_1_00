@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>false</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_aetp_ae500_autotask_template</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Test</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+
+    // Add your code here
+    var parentMapping = current.parent_mapping;
+    var gr = new GlideRecord('x_aetp_ae500_automationedge_mapping');
+    gr.addQuery('sys_id',parentMapping);
+    gr.query();
+    if (gr.next()) {
+		var table = gr.trigger_table;
+        current.trigger_table = table;
+    }
+	gs.addInfoMessage(table);
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>dev.dhumalp</sys_created_by>
+        <sys_created_on>2021-06-14 12:38:29</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>94e9e3681bb47c50e4546395604bcbd6</sys_id>
+        <sys_mod_count>9</sys_mod_count>
+        <sys_name>Test</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_94e9e3681bb47c50e4546395604bcbd6</sys_update_name>
+        <sys_updated_by>dev.dhumalp</sys_updated_by>
+        <sys_updated_on>2021-06-14 14:10:45</sys_updated_on>
+        <template/>
+        <when>before_display</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=94e9e3681bb47c50e4546395604bcbd6"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_script_94e9e3681bb47c50e4546395604bcbd6</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;false&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;false&lt;/action_update&gt;&lt;active&gt;false&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;x_aetp_ae500_autotask_template&lt;/collection&gt;&lt;condition/&gt;&lt;description/&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition/&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;Test&lt;/name&gt;&lt;order&gt;100&lt;/order&gt;&lt;priority&gt;100&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+
+    // Add your code here
+    var parentMapping = current.parent_mapping;
+    var gr = new GlideRecord('x_aetp_ae500_automationedge_mapping');
+    gr.addQuery('sys_id',parentMapping);
+    gr.query();
+    if (gr.next()) {
+		var table = gr.trigger_table;
+        current.trigger_table = table;
+    }
+	gs.addInfoMessage(table);
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;dev.dhumalp&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2021-06-14 12:38:29&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;94e9e3681bb47c50e4546395604bcbd6&lt;/sys_id&gt;&lt;sys_mod_count&gt;9&lt;/sys_mod_count&gt;&lt;sys_name&gt;Test&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_94e9e3681bb47c50e4546395604bcbd6&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;dev.dhumalp&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2021-06-14 14:10:45&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;before_display&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=94e9e3681bb47c50e4546395604bcbd6"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>1436399094</payload_hash>
+        <record_name>Test</record_name>
+        <reverted_from/>
+        <source>0efd2e931b2c7850e4546395604bcb14</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.dhumalp</sys_created_by>
+        <sys_created_on>2021-06-14 14:10:45</sys_created_on>
+        <sys_id>fd2f7f681bf47c50e4546395604bcb0f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a0adc450e0000001</sys_recorded_at>
+        <sys_updated_by>dev.dhumalp</sys_updated_by>
+        <sys_updated_on>2021-06-14 14:10:45</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>b52f7f6802f47c5058288fc0c91f8e0f</update_guid>
+        <update_guid_history>b52f7f6802f47c5058288fc0c91f8e0f:1436399094,154d632cbdb47c50448ffec29b22a58e:-962723359,469ca3e8afb47c5093deb06dec475f69:-1035738834,ab2cafa8f7b47c505dfd41f5725c63d2:824035802,a61c2ba8e7b47c50ec3548da057b03ce:783628695,8feb6fa8e5b47c50b65c621ba20c2ad4:508325943,036b67a819b47c503ce8e322461cda80:-1095680040,a45ba768fdb47c509ec0d09243090f95:-1899995242,00caeb689fb47c50d9599c73ad141d17:1867320459,5e0a2768a7b47c5003890e0893681900:231510994</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.dhumalp</sys_created_by>
+        <sys_created_on>2021-06-14 14:28:30</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>1d5285f31d834a00847fd16da83f2864</sys_id>
+        <sys_metadata>94e9e3681bb47c50e4546395604bcbd6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Test</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="AutomationEdge AutoTask Template">92fa687f1bacb8901749ed34604bcbf7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_script_94e9e3681bb47c50e4546395604bcbd6</sys_update_name>
+        <sys_update_version display_value="sys_script_94e9e3681bb47c50e4546395604bcbd6">fd2f7f681bf47c50e4546395604bcb0f</sys_update_version>
+        <sys_updated_by>dev.dhumalp</sys_updated_by>
+        <sys_updated_on>2021-06-14 14:28:30</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

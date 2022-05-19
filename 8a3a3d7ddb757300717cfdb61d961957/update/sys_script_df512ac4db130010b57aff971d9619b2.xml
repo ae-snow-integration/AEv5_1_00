@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>true</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>task</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition/>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Process NonSC Automation Events</name>
+        <order>999</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+	gs.debug('AETP Trigger AFTER Events for Mappings : Events triggered for ' + current.getRecordClassName() + '<>'+ current.sys_id);
+    if (current.operation() == 'update') {
+			gs.debug('AETP Trigger AFTER Events for Mappings : Operation Update');
+			gs.eventQueue('x_aetp_ae500.aetp.event.after.update', current, current.getRecordClassName(), current.sys_id);
+    }
+    if (current.operation() == 'insert') {
+			gs.debug('AETP Trigger AFTER Events for Mappings : Operation Insert');
+			gs.eventQueue('x_aetp_ae500.aetp.event.after.insert', current, current.getRecordClassName(), current.sys_id);
+    }
+    if (current.operation() == 'delete') {
+			gs.debug('AETP Trigger AFTER Events for Mappings : Operation Delete');
+			gs.eventQueue('x_aetp_ae500.aetp.event.after.delete', current, current.getRecordClassName(), current.sys_id);
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-02-26 12:07:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>df512ac4db130010b57aff971d9619b2</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Process NonSC Automation Events</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_df512ac4db130010b57aff971d9619b2</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 15:49:44</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=df512ac4db130010b57aff971d9619b2"/>
+</record_update>

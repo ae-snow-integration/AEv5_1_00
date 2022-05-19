@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>catalog_item</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>AETP OnChange GetCatItemVarsChoiceList</name>
+        <order>303</order>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+	if (isLoading) {
+		return;
+	}
+	if(g_form.isNewRecord()){
+		jslog('AETP OnChange GetCatItemVarsChoiceList : Loaded');
+		if(!isLoading && newValue === ''){
+			g_form.clearOptions("catalog_questions");
+			g_form.setReadOnly('catalog_questions', true);
+			return;
+		}
+		if(!isLoading && newValue !== ''){
+			g_form.clearOptions("catalog_questions");
+			g_form.setReadOnly('catalog_questions', false);
+			var ga = new GlideAjax('AutomationEdgeIntegrationUtils');
+			ga.addParam('sysparm_name', 'getCatalogItemVariablesForChoices');
+			ga.addParam('sysparm_catItemID', newValue);
+			ga.getXML(onResponse);
+			return;
+		}
+	}
+}
+function onResponse(serverResponse) {
+	var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+	choices = choices.split(',');
+	for(var key=0;key<choices.length;key++){
+		var arrVals = choices[key].split(':');
+		var choiceLabel = arrVals[0];
+		var choiceValue = arrVals[1];
+		g_form.addOption("catalog_questions", choiceLabel, choiceValue);
+	}
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-26 07:52:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>c779b781db9ab340717cfdb61d96192d</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>AETP OnChange GetCatItemVarsChoiceList</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_client_c779b781db9ab340717cfdb61d96192d</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-10-02 17:02:02</sys_updated_on>
+        <table>x_aetp_ae500_automationedge_mappings</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_script_client_c779b781db9ab340717cfdb61d96192d</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;
+    &lt;sys_script_client action="INSERT_OR_UPDATE"&gt;
+        &lt;active&gt;true&lt;/active&gt;
+        &lt;applies_extended&gt;false&lt;/applies_extended&gt;
+        &lt;condition/&gt;
+        &lt;description/&gt;
+        &lt;field&gt;catalog_item&lt;/field&gt;
+        &lt;global&gt;true&lt;/global&gt;
+        &lt;isolate_script&gt;true&lt;/isolate_script&gt;
+        &lt;messages/&gt;
+        &lt;name&gt;AETP OnChange GetCatItemVarsChoiceList&lt;/name&gt;
+        &lt;order&gt;303&lt;/order&gt;
+        &lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+	if (isLoading) {
+		return;
+	}
+	if(g_form.isNewRecord()){
+		jslog('AETP OnChange GetCatItemVarsChoiceList : Loaded');
+		if(!isLoading &amp;&amp; newValue === ''){
+			g_form.clearOptions("catalog_questions");
+			g_form.setReadOnly('catalog_questions', true);
+			return;
+		}
+		if(!isLoading &amp;&amp; newValue !== ''){
+			g_form.clearOptions("catalog_questions");
+			g_form.setReadOnly('catalog_questions', false);
+			var ga = new GlideAjax('AutomationEdgeIntegrationUtils');
+			ga.addParam('sysparm_name', 'getCatalogItemVariablesForChoices');
+			ga.addParam('sysparm_catItemID', newValue);
+			ga.getXML(onResponse);
+			return;
+		}
+	}
+}
+function onResponse(serverResponse) {
+	var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+	choices = choices.split(',');
+	for(var key=0;key&lt;choices.length;key++){
+		var arrVals = choices[key].split(':');
+		var choiceLabel = arrVals[0];
+		var choiceValue = arrVals[1];
+		g_form.addOption("catalog_questions", choiceLabel, choiceValue);
+	}
+}]]&gt;&lt;/script&gt;
+        &lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;
+        &lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2019-06-26 07:52:31&lt;/sys_created_on&gt;
+        &lt;sys_domain&gt;global&lt;/sys_domain&gt;
+        &lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;
+        &lt;sys_id&gt;c779b781db9ab340717cfdb61d96192d&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;
+        &lt;sys_name&gt;AETP OnChange GetCatItemVarsChoiceList&lt;/sys_name&gt;
+        &lt;sys_overrides/&gt;
+        &lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;
+        &lt;sys_policy/&gt;
+        &lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;
+        &lt;sys_update_name&gt;sys_script_client_c779b781db9ab340717cfdb61d96192d&lt;/sys_update_name&gt;
+        &lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2019-10-02 17:02:02&lt;/sys_updated_on&gt;
+        &lt;table&gt;x_aetp_ae500_automationedge_mappings&lt;/table&gt;
+        &lt;type&gt;onChange&lt;/type&gt;
+        &lt;ui_type&gt;10&lt;/ui_type&gt;
+        &lt;view/&gt;
+    &lt;/sys_script_client&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>99704829</payload_hash>
+        <record_name>AETP OnChange GetCatItemVarsChoiceList</record_name>
+        <reverted_from/>
+        <source>9a66ceef1b236410e4546395604bcba4</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2021-04-22 09:46:53</sys_created_on>
+        <sys_id>b7768a231b636410e4546395604bcbdb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>178f8f9a3150000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2021-04-22 09:46:53</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>77768a235a6364106fa22546530cfcdb</update_guid>
+        <update_guid_history>77768a235a6364106fa22546530cfcdb:99704829</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 07:21:32</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>886b9643dc3641c08a7700913e8d2100</sys_id>
+        <sys_metadata>c779b781db9ab340717cfdb61d96192d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AETP OnChange GetCatItemVarsChoiceList</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="">34660eef1b236410e4546395604bcb3e</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_script_client_c779b781db9ab340717cfdb61d96192d</sys_update_name>
+        <sys_update_version display_value="sys_script_client_c779b781db9ab340717cfdb61d96192d">b7768a231b636410e4546395604bcbdb</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 07:21:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

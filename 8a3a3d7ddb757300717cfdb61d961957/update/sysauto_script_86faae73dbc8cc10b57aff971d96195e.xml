@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <business_calendar/>
+        <condition><![CDATA[new AutomationEdgeIntegrationUtils().checkRecordsAvailable();
+]]></condition>
+        <conditional>true</conditional>
+        <entered_time/>
+        <name>AutomationEdge Process Synchronous Staging Requests</name>
+        <offset/>
+        <offset_type/>
+        <run_as/>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_period>1970-01-01 00:01:00</run_period>
+        <run_start>2019-09-29 15:02:39</run_start>
+        <run_time>1970-01-01 08:00:00</run_time>
+        <run_type>periodically</run_type>
+        <script><![CDATA[new AutomationEdgeIntegrationUtils().triggerSynchronousCalls();]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-09-29 15:30:42</sys_created_on>
+        <sys_id>86faae73dbc8cc10b57aff971d96195e</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>AutomationEdge Process Synchronous Staging Requests</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sysauto_script_86faae73dbc8cc10b57aff971d96195e</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 15:56:31</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

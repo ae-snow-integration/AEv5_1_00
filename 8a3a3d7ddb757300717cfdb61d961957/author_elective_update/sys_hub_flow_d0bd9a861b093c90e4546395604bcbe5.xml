@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="DELETE">
+        <access>public</access>
+        <acls/>
+        <active>false</active>
+        <annotation/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <compiler_build/>
+        <copied_from/>
+        <copied_from_name/>
+        <description/>
+        <internal_name>test</internal_name>
+        <label_cache>[]</label_cache>
+        <latest_snapshot/>
+        <master_snapshot/>
+        <name>Test</name>
+        <natlang/>
+        <outputs/>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>draft</status>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-01 09:11:31</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d0bd9a861b093c90e4546395604bcbe5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Test</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_hub_flow_d0bd9a861b093c90e4546395604bcbe5</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-01 09:11:31</sys_updated_on>
+        <type>flow</type>
+    </sys_hub_flow>
+    <sys_translated_text action="DELETE" query="documentkey=d0bd9a861b093c90e4546395604bcbe5"/>
+    <sys_variable_value action="DELETE" query="document_key=d0bd9a861b093c90e4546395604bcbe5"/>
+    <sys_flow_cat_variable_model action="DELETE" query="id=d0bd9a861b093c90e4546395604bcbe5^sys_idNOT IN1cbd9a861b093c90e4546395604bcbe7"/>
+    <sys_flow_cat_variable_model action="DELETE">
+        <id>d0bd9a861b093c90e4546395604bcbe5</id>
+        <name>Test</name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-01 09:11:31</sys_created_on>
+        <sys_id>1cbd9a861b093c90e4546395604bcbe7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-01 09:11:31</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_hub_flow_d0bd9a861b093c90e4546395604bcbe5</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow"><sys_hub_flow action="INSERT_OR_UPDATE"><access>public</access><acls/><active>false</active><annotation/><callable_by_client_api>false</callable_by_client_api><category/><compiler_build/><copied_from/><copied_from_name/><description/><internal_name>test</internal_name><label_cache>[]</label_cache><latest_snapshot/><master_snapshot/><name>Test</name><natlang/><outputs/><remote_trigger_id/><run_as>system</run_as><run_with_roles/><sc_callable>false</sc_callable><show_draft_actions>false</show_draft_actions><show_triggered_flows>false</show_triggered_flows><status>draft</status><sys_class_name>sys_hub_flow</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-07-01 09:11:31</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>d0bd9a861b093c90e4546395604bcbe5</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Test</sys_name><sys_overrides/><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_hub_flow_d0bd9a861b093c90e4546395604bcbe5</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-07-01 09:11:31</sys_updated_on><type>flow</type></sys_hub_flow><sys_translated_text action="delete_multiple" query="documentkey=d0bd9a861b093c90e4546395604bcbe5"/><sys_variable_value action="delete_multiple" query="document_key=d0bd9a861b093c90e4546395604bcbe5"/><sys_flow_cat_variable_model action="delete_multiple" query="id=d0bd9a861b093c90e4546395604bcbe5^sys_idNOT IN1cbd9a861b093c90e4546395604bcbe7"/><sys_flow_cat_variable_model action="INSERT_OR_UPDATE"><id>d0bd9a861b093c90e4546395604bcbe5</id><name>Test</name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-07-01 09:11:31</sys_created_on><sys_id>1cbd9a861b093c90e4546395604bcbe7</sys_id><sys_mod_count>0</sys_mod_count><sys_scope/><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-07-01 09:11:31</sys_updated_on></sys_flow_cat_variable_model></record_update>]]></payload>
+        <payload_hash>689692061</payload_hash>
+        <record_name>Test</record_name>
+        <reverted_from/>
+        <source>b1cd68351b09f890e4546395604bcb50</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-01 09:11:31</sys_created_on>
+        <sys_id>9cbd9a861b093c90e4546395604bcbed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a61566c5b0000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-01 09:11:31</sys_updated_on>
+        <type>Flow</type>
+        <update_guid>d4bd9a861b093c903ce0b564a196d4ed</update_guid>
+        <update_guid_history>d4bd9a861b093c903ce0b564a196d4ed:689692061</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-01 10:40:26</sys_created_on>
+        <sys_db_object display_value="" name="sys_hub_flow">sys_hub_flow</sys_db_object>
+        <sys_id>5526946d3f2a40f288620cf282ead344</sys_id>
+        <sys_metadata>d0bd9a861b093c90e4546395604bcbe5</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Test</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_hub_flow_d0bd9a861b093c90e4546395604bcbe5</sys_update_name>
+        <sys_update_version display_value="sys_hub_flow_d0bd9a861b093c90e4546395604bcbe5">9cbd9a861b093c90e4546395604bcbed</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-01 10:40:26</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

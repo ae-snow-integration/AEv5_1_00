@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>active</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>OnChange GetCatItemVarsChoiceList</name>
+        <order>303</order>
+        <script><![CDATA[function onLoad() {
+    var catItem = g_form.getReference('parent_mapping', callForValues);
+}
+
+function callForValues(catItem) {
+	var catItemID = catItem.catalog_item;
+    g_form.clearOptions("catalog_questions");
+    g_form.setReadOnly('catalog_questions', false);
+    var ga = new GlideAjax('AutomationEdgeIntegrationUtils');
+    ga.addParam('sysparm_name', 'getCatalogItemVariablesForChoices');
+    ga.addParam('sysparm_catItemID', catItemID);
+    ga.getXML(onResponse);
+}
+
+function onResponse(serverResponse) {
+    var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+    choices = choices.split(',');
+    for (var key = 0; key < choices.length; key++) {
+        var arrVals = choices[key].split(':');
+        var choiceLabel = arrVals[0];
+        var choiceValue = arrVals[1];
+		g_form.addOption("catalog_item_questions", choiceLabel, choiceValue);
+    }
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-14 16:34:55</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>25206c341bfc7c901749ed34604bcbdf</sys_id>
+        <sys_mod_count>12</sys_mod_count>
+        <sys_name>OnChange GetCatItemVarsChoiceList</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_client_25206c341bfc7c901749ed34604bcbdf</sys_update_name>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-07-09 10:19:06</sys_updated_on>
+        <table>x_aetp_ae500_autotask_template</table>
+        <type>onLoad</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+</record_update>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element label="AutomationEdge Workflow Details" max_length="40" name="x_aetp_ae500_automationedge_workflow_details" sizeclass="36" type="collection">
+        <element label="AutomationEdge Configuration" max_length="32" name="automationedge_configuration" reference="x_aetp_ae500_automationedge_workflow_metadata" type="reference"/>
+        <element label="Data Type" max_length="64" name="data_type" type="string"/>
+        <element label="Default Value" max_length="40" name="default_value" type="string"/>
+        <element label="Input Variable" max_length="128" name="input_variable" read_only="true" type="string"/>
+        <element label="Mandatory" max_length="40" name="mandatory" type="boolean"/>
+        <element choice="1" display="true" label="Parameter Type" max_length="40" name="parameter_type" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Input" sequence="1" value="input"/>
+                <element inactive_on_update="false" label="Output" sequence="2" value="output"/>
+            </choice>
+        </element>
+        <element label="Workflow Name" max_length="64" name="workflow_name" read_only="true" type="string"/>
+        <index name="index">
+            <element name="automationedge_configuration"/>
+        </index>
+    </element>
+</database>

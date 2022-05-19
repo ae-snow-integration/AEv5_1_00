@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>true</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>workflow_name</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>AETP OnChange GetWorkflowParamChoiceList</name>
+        <order>302</order>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+	if (isLoading) {
+		return;
+	}
+	if(g_form.isNewRecord()){
+		jslog('AETP OnChange GetWorkflowParamChoiceList : Loaded');
+		if(!isLoading && newValue === ''){
+			g_form.clearOptions("workflow_parameters");
+			g_form.setReadOnly('workflow_parameters', true);
+			g_form.clearOptions("workflow_output_parameters");
+			g_form.setReadOnly('workflow_output_parameters', true);
+			return;
+		}
+		if(!isLoading && newValue !== ''){
+			var ga = new GlideAjax('AutomationEdgeIntegrationUtils');
+			ga.addParam('sysparm_name', 'getWorkFlowParametersForChoices');
+			ga.addParam('sysparm_aeConfigID', g_form.getValue('automationedge_configuration'));
+			ga.addParam('sysparm_wfName', newValue);
+			ga.getXML(onResponseInput);
+			
+			var gao = new GlideAjax('AutomationEdgeIntegrationUtils');
+			gao.addParam('sysparm_name', 'getWorkFlowOutputParametersForChoices');
+			gao.addParam('sysparm_aeConfigID', g_form.getValue('automationedge_configuration'));
+			gao.addParam('sysparm_wfName', newValue);
+			gao.getXML(onResponseOutput);
+			return;
+		}
+	}
+}
+function onResponseInput(serverResponse) {
+	var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+	choices = choices.split(',');
+	g_form.clearOptions("workflow_parameters");
+	g_form.setReadOnly('workflow_parameters', false);
+	for(var key=0;key<choices.length;key++){
+		g_form.addOption("workflow_parameters", choices[key], choices[key]);
+	}
+}
+function onResponseOutput(serverResponse) {
+	var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+	if(choices){
+		choices = choices.split(',');
+		g_form.clearOptions("workflow_output_parameters");
+		g_form.setReadOnly('workflow_output_parameters', false);
+		if(choices.length > 0){
+			for(var key=0;key<choices.length;key++){
+				g_form.addOption("workflow_output_parameters", choices[key], choices[key]);
+			}
+		}
+	}else{
+		g_form.clearOptions("workflow_output_parameters");
+		g_form.setReadOnly('workflow_output_parameters', true);
+		g_form.clearOptions("output_fields");
+		g_form.setReadOnly('output_fields', true);
+	}
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-26 05:43:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>9a0cdbcddb1ab340717cfdb61d96190d</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>AETP OnChange GetWorkflowParamChoiceList</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_client_9a0cdbcddb1ab340717cfdb61d96190d</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-10-02 17:02:30</sys_updated_on>
+        <table>x_aetp_ae500_automationedge_mappings</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_script_client_9a0cdbcddb1ab340717cfdb61d96190d</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;
+    &lt;sys_script_client action="INSERT_OR_UPDATE"&gt;
+        &lt;active&gt;true&lt;/active&gt;
+        &lt;applies_extended&gt;false&lt;/applies_extended&gt;
+        &lt;condition/&gt;
+        &lt;description/&gt;
+        &lt;field&gt;workflow_name&lt;/field&gt;
+        &lt;global&gt;true&lt;/global&gt;
+        &lt;isolate_script&gt;true&lt;/isolate_script&gt;
+        &lt;messages/&gt;
+        &lt;name&gt;AETP OnChange GetWorkflowParamChoiceList&lt;/name&gt;
+        &lt;order&gt;302&lt;/order&gt;
+        &lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+	if (isLoading) {
+		return;
+	}
+	if(g_form.isNewRecord()){
+		jslog('AETP OnChange GetWorkflowParamChoiceList : Loaded');
+		if(!isLoading &amp;&amp; newValue === ''){
+			g_form.clearOptions("workflow_parameters");
+			g_form.setReadOnly('workflow_parameters', true);
+			g_form.clearOptions("workflow_output_parameters");
+			g_form.setReadOnly('workflow_output_parameters', true);
+			return;
+		}
+		if(!isLoading &amp;&amp; newValue !== ''){
+			var ga = new GlideAjax('AutomationEdgeIntegrationUtils');
+			ga.addParam('sysparm_name', 'getWorkFlowParametersForChoices');
+			ga.addParam('sysparm_aeConfigID', g_form.getValue('automationedge_configuration'));
+			ga.addParam('sysparm_wfName', newValue);
+			ga.getXML(onResponseInput);
+			
+			var gao = new GlideAjax('AutomationEdgeIntegrationUtils');
+			gao.addParam('sysparm_name', 'getWorkFlowOutputParametersForChoices');
+			gao.addParam('sysparm_aeConfigID', g_form.getValue('automationedge_configuration'));
+			gao.addParam('sysparm_wfName', newValue);
+			gao.getXML(onResponseOutput);
+			return;
+		}
+	}
+}
+function onResponseInput(serverResponse) {
+	var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+	choices = choices.split(',');
+	g_form.clearOptions("workflow_parameters");
+	g_form.setReadOnly('workflow_parameters', false);
+	for(var key=0;key&lt;choices.length;key++){
+		g_form.addOption("workflow_parameters", choices[key], choices[key]);
+	}
+}
+function onResponseOutput(serverResponse) {
+	var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+	if(choices){
+		choices = choices.split(',');
+		g_form.clearOptions("workflow_output_parameters");
+		g_form.setReadOnly('workflow_output_parameters', false);
+		if(choices.length &gt; 0){
+			for(var key=0;key&lt;choices.length;key++){
+				g_form.addOption("workflow_output_parameters", choices[key], choices[key]);
+			}
+		}
+	}else{
+		g_form.clearOptions("workflow_output_parameters");
+		g_form.setReadOnly('workflow_output_parameters', true);
+		g_form.clearOptions("output_fields");
+		g_form.setReadOnly('output_fields', true);
+	}
+}]]&gt;&lt;/script&gt;
+        &lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;
+        &lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2019-06-26 05:43:51&lt;/sys_created_on&gt;
+        &lt;sys_domain&gt;global&lt;/sys_domain&gt;
+        &lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;
+        &lt;sys_id&gt;9a0cdbcddb1ab340717cfdb61d96190d&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;18&lt;/sys_mod_count&gt;
+        &lt;sys_name&gt;AETP OnChange GetWorkflowParamChoiceList&lt;/sys_name&gt;
+        &lt;sys_overrides/&gt;
+        &lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;
+        &lt;sys_policy/&gt;
+        &lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;
+        &lt;sys_update_name&gt;sys_script_client_9a0cdbcddb1ab340717cfdb61d96190d&lt;/sys_update_name&gt;
+        &lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2019-10-02 17:02:30&lt;/sys_updated_on&gt;
+        &lt;table&gt;x_aetp_ae500_automationedge_mappings&lt;/table&gt;
+        &lt;type&gt;onChange&lt;/type&gt;
+        &lt;ui_type&gt;10&lt;/ui_type&gt;
+        &lt;view/&gt;
+    &lt;/sys_script_client&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>1506963341</payload_hash>
+        <record_name>AETP OnChange GetWorkflowParamChoiceList</record_name>
+        <reverted_from/>
+        <source>9a66ceef1b236410e4546395604bcba4</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2021-04-22 09:46:53</sys_created_on>
+        <sys_id>37768a231b636410e4546395604bcbd5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>178f8f9a2c30000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2021-04-22 09:46:53</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>f3768a232063641034021a7349f2dbd5</update_guid>
+        <update_guid_history>f3768a232063641034021a7349f2dbd5:1506963341</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 07:21:32</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>55bca94cb748478dbf35293d4bc58b19</sys_id>
+        <sys_metadata>9a0cdbcddb1ab340717cfdb61d96190d</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AETP OnChange GetWorkflowParamChoiceList</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="">34660eef1b236410e4546395604bcb3e</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_script_client_9a0cdbcddb1ab340717cfdb61d96190d</sys_update_name>
+        <sys_update_version display_value="sys_script_client_9a0cdbcddb1ab340717cfdb61d96190d">37768a231b636410e4546395604bcbd5</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 07:21:32</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

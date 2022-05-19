@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="is_automation_task" label="is Automation Task" language="en" table="x_aetp_ae500_autotask_template">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>is_automation_task</element>
+            <help/>
+            <hint/>
+            <label>is Automation Task</label>
+            <language>en</language>
+            <name>x_aetp_ae500_autotask_template</name>
+            <plural>is Automation Tasks</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2021-06-17 17:13:55</sys_created_on>
+            <sys_id>96d580bd1b3070d01749ed34604bcb8f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>is Automation Task</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_documentation_x_aetp_ae500_autotask_template_is_automation_task_en</sys_update_name>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-17 17:13:55</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

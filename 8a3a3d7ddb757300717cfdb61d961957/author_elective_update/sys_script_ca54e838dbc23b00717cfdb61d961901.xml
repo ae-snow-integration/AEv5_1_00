@@ -1,0 +1,198 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sc_req_item</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="sc_req_item">x_aetp_ae500_sequential=true^state=3^EQ<item endquery="false" field="x_aetp_ae500_sequential" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item display_value="Closed Complete" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="3"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>AETP Get Next Requested Item in Sequence</name>
+        <order>201</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+	var seq = "";
+	var ritmID = "";
+	var gr = new GlideRecord('x_aetp_ae500_automationedge_auxiliary_data');
+	gr.addQuery('service_request',current.request);
+	gr.addQuery('resolved', false);
+	gr.orderBy('sequence');
+	gr.query();
+	if (gr.next()){
+		ritmID = gr.requested_item;
+		seq = gr.sequence;
+		var gr1=new GlideRecord('sc_task');
+		gr1.addQuery('request_item', ritmID);
+		gr1.query();
+		if(gr1.next()){
+			gr1.state=2;
+			var gr2= new GlideRecord('sc_req_item');
+			if(gr2.get(ritmID)){
+				gr2.state=2;
+				gr2.update();
+			}
+		}
+		gr1.update();
+	}
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-12 11:59:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ca54e838dbc23b00717cfdb61d961901</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>AETP Get Next Requested Item in Sequence</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_ca54e838dbc23b00717cfdb61d961901</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-10-04 05:38:03</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=ca54e838dbc23b00717cfdb61d961901"/>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_script_ca54e838dbc23b00717cfdb61d961901</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;
+    &lt;sys_script action="INSERT_OR_UPDATE"&gt;
+        &lt;abort_action&gt;false&lt;/abort_action&gt;
+        &lt;access&gt;package_private&lt;/access&gt;
+        &lt;action_delete&gt;false&lt;/action_delete&gt;
+        &lt;action_insert&gt;false&lt;/action_insert&gt;
+        &lt;action_query&gt;false&lt;/action_query&gt;
+        &lt;action_update&gt;true&lt;/action_update&gt;
+        &lt;active&gt;true&lt;/active&gt;
+        &lt;add_message&gt;false&lt;/add_message&gt;
+        &lt;advanced&gt;true&lt;/advanced&gt;
+        &lt;change_fields&gt;false&lt;/change_fields&gt;
+        &lt;client_callable&gt;false&lt;/client_callable&gt;
+        &lt;collection&gt;sc_req_item&lt;/collection&gt;
+        &lt;condition/&gt;
+        &lt;description/&gt;
+        &lt;execute_function&gt;false&lt;/execute_function&gt;
+        &lt;filter_condition table="sc_req_item"&gt;x_aetp_ae500_sequential=true^state=3^EQ&lt;item endquery="false" field="x_aetp_ae500_sequential" goto="false" newquery="false" operator="=" or="false" value="true"/&gt;
+            &lt;item display_value="Closed Complete" endquery="false" field="state" goto="false" newquery="false" operator="=" or="false" value="3"/&gt;
+            &lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;
+        &lt;/filter_condition&gt;
+        &lt;is_rest&gt;false&lt;/is_rest&gt;
+        &lt;message/&gt;
+        &lt;name&gt;AETP Get Next Requested Item in Sequence&lt;/name&gt;
+        &lt;order&gt;201&lt;/order&gt;
+        &lt;priority&gt;100&lt;/priority&gt;
+        &lt;rest_method/&gt;
+        &lt;rest_method_text/&gt;
+        &lt;rest_service/&gt;
+        &lt;rest_service_text/&gt;
+        &lt;rest_variables/&gt;
+        &lt;role_conditions/&gt;
+        &lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+	var seq = "";
+	var ritmID = "";
+	var gr = new GlideRecord('x_aetp_ae500_automationedge_auxiliary_data');
+	gr.addQuery('service_request',current.request);
+	gr.addQuery('resolved', false);
+	gr.orderBy('sequence');
+	gr.query();
+	if (gr.next()){
+		ritmID = gr.requested_item;
+		seq = gr.sequence;
+		var gr1=new GlideRecord('sc_task');
+		gr1.addQuery('request_item', ritmID);
+		gr1.query();
+		if(gr1.next()){
+			gr1.state=2;
+			var gr2= new GlideRecord('sc_req_item');
+			if(gr2.get(ritmID)){
+				gr2.state=2;
+				gr2.update();
+			}
+		}
+		gr1.update();
+	}
+})(current, previous);]]&gt;&lt;/script&gt;
+        &lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;
+        &lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;
+        &lt;sys_created_on&gt;2019-06-12 11:59:09&lt;/sys_created_on&gt;
+        &lt;sys_domain&gt;global&lt;/sys_domain&gt;
+        &lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;
+        &lt;sys_id&gt;ca54e838dbc23b00717cfdb61d961901&lt;/sys_id&gt;
+        &lt;sys_mod_count&gt;3&lt;/sys_mod_count&gt;
+        &lt;sys_name&gt;AETP Get Next Requested Item in Sequence&lt;/sys_name&gt;
+        &lt;sys_overrides/&gt;
+        &lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;
+        &lt;sys_policy/&gt;
+        &lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;
+        &lt;sys_update_name&gt;sys_script_ca54e838dbc23b00717cfdb61d961901&lt;/sys_update_name&gt;
+        &lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;
+        &lt;sys_updated_on&gt;2019-10-04 05:38:03&lt;/sys_updated_on&gt;
+        &lt;template/&gt;
+        &lt;when&gt;after&lt;/when&gt;
+    &lt;/sys_script&gt;
+    &lt;sys_translated_text action="delete_multiple" query="documentkey=ca54e838dbc23b00717cfdb61d961901"/&gt;
+&lt;/record_update&gt;</payload>
+        <payload_hash>-769348304</payload_hash>
+        <record_name>AETP Get Next Requested Item in Sequence</record_name>
+        <reverted_from/>
+        <source>9a66ceef1b236410e4546395604bcba4</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2021-04-22 09:46:52</sys_created_on>
+        <sys_id>f7768a231b636410e4546395604bcbbe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>178f8f9a24d0000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2021-04-22 09:46:52</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>b7768a23c6636410aaefb3403e9c47be</update_guid>
+        <update_guid_history>b7768a23c6636410aaefb3403e9c47be:-769348304</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 13:17:46</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>72b4a44d0e164f839389d3a860beaa01</sys_id>
+        <sys_metadata>ca54e838dbc23b00717cfdb61d961901</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AETP Get Next Requested Item in Sequence</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="Sc Req Item">67aef9991be32010e4546395604bcbc4</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_script_ca54e838dbc23b00717cfdb61d961901</sys_update_name>
+        <sys_update_version display_value="sys_script_ca54e838dbc23b00717cfdb61d961901">f7768a231b636410e4546395604bcbbe</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 13:17:46</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

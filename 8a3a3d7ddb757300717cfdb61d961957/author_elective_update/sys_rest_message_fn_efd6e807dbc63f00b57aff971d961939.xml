@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="DELETE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content>{ &#13;
+"trg_table" : "%%TRG_TABLE%%",&#13;
+"trg_qual" : "%%TRG_QUAL%%",&#13;
+"trg_id" : "%%TRG_NUMBER%%"&#13;
+}</content>
+        <function_name>CreateTrigger</function_name>
+        <http_method>post</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>CreateTriggers [ CreateTrigger ]</qualified_name>
+        <rest_endpoint>api/aetp/automationedgetriggers</rest_endpoint>
+        <rest_message display_value="CreateTriggers">d7766c07dbc63f00b57aff971d9619c9</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-19 11:24:29</sys_created_on>
+        <sys_id>efd6e807dbc63f00b57aff971d961939</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>CreateTrigger</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_rest_message_fn_efd6e807dbc63f00b57aff971d961939</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-07-31 12:32:29</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>481056a5db7b3ac8cbf6d5b0cf961922</instance_id>
+        <instance_name>ven02110</instance_name>
+        <name>sys_rest_message_fn_efd6e807dbc63f00b57aff971d961939</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_rest_message_fn">
+    <sys_rest_message_fn action="INSERT_OR_UPDATE">
+        <authentication_type>inherit_from_parent</authentication_type>
+        <basic_auth_password/>
+        <basic_auth_profile/>
+        <basic_auth_user/>
+        <content>{ &#13;
+"trg_table" : "%%TRG_TABLE%%",&#13;
+"trg_qual" : "%%TRG_QUAL%%",&#13;
+"trg_id" : "%%TRG_NUMBER%%"&#13;
+}</content>
+        <function_name>CreateTrigger</function_name>
+        <http_method>post</http_method>
+        <lock>false</lock>
+        <oauth2_profile/>
+        <protocol_name/>
+        <qualified_name>CreateTriggers [ CreateTrigger ]</qualified_name>
+        <rest_endpoint>api/aetp/automationedgetriggers</rest_endpoint>
+        <rest_message display_value="CreateTriggers">d7766c07dbc63f00b57aff971d9619c9</rest_message>
+        <sys_class_name>sys_rest_message_fn</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-19 11:24:29</sys_created_on>
+        <sys_id>efd6e807dbc63f00b57aff971d961939</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name>CreateTrigger</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_rest_message_fn_efd6e807dbc63f00b57aff971d961939</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-07-31 12:32:29</sys_updated_on>
+        <use_basic_auth>false</use_basic_auth>
+        <use_mid_server/>
+        <use_mutual_auth>false</use_mutual_auth>
+    </sys_rest_message_fn>
+</record_update>]]></payload>
+        <payload_hash>534203793</payload_hash>
+        <record_name>CreateTrigger</record_name>
+        <reverted_from/>
+        <source>a9f03a1edb984010717cfdb61d961914</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2019-10-07 09:54:00</sys_created_on>
+        <sys_id>4301325edb984010717cfdb61d961983</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>16da5a3d50e0000001</sys_recorded_at>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2019-10-07 09:54:00</sys_updated_on>
+        <type>HTTP Method</type>
+        <update_guid>cf01325e90984010498481f1dbae1982</update_guid>
+        <update_guid_history>cf01325e90984010498481f1dbae1982:0,34e0b21e1f984010ac797863c46f5782:1897034196,99390de0da07fb00d5cacdd3253e6681:846624009,cd860d603607fb00c10df9baad1cea99:-927151716,e1c1b0cb52c63f002c5e26348fd65d8e:-1934084102,f697ac07bac63f005c8f04af938b16af:-1533693696,f387e8071fc63f00d03f8a529ced423f:250723867,23d6e80757c63f009a0ccef26873af3b:817719678</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-07-02 13:34:44</sys_created_on>
+        <sys_db_object display_value="" name="sys_rest_message_fn">sys_rest_message_fn</sys_db_object>
+        <sys_id>874f8a61da0c471a9e8b02aff54bf3f1</sys_id>
+        <sys_metadata>efd6e807dbc63f00b57aff971d961939</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>CreateTrigger</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_rest_message_fn_efd6e807dbc63f00b57aff971d961939</sys_update_name>
+        <sys_update_version display_value="sys_rest_message_fn_efd6e807dbc63f00b57aff971d961939">4301325edb984010717cfdb61d961983</sys_update_version>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-07-02 13:34:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

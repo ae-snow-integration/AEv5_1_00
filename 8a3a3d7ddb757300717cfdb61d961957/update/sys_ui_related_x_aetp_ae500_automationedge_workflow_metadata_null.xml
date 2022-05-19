@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_related sys_domain="global" table="x_aetp_ae500_automationedge_workflow_metadata" version="2" view="">
+        <sys_ui_related_list_entry action="INSERT_OR_UPDATE">
+            <filter/>
+            <list_id display_value="AutomationEdge Workflow Metadata - Default view" name="x_aetp_ae500_automationedge_workflow_metadata" related_list="NULL" sys_domain="global" view="Default view">73c0723fdb5bf700b57aff971d961951</list_id>
+            <order_by/>
+            <position>0</position>
+            <related_list>x_aetp_ae500_automationedge_workflow_details.automationedge_configuration</related_list>
+            <sys_class_name>sys_ui_related_list_entry</sys_class_name>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-08-23 08:41:05</sys_created_on>
+            <sys_id>c0d0723fdb5bf700b57aff971d961952</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-08-23 08:41:05</sys_updated_on>
+        </sys_ui_related_list_entry>
+        <sys_ui_related_list action="INSERT_OR_UPDATE">
+            <calculated_name>AutomationEdge Workflow Metadata - Default view</calculated_name>
+            <filter/>
+            <name>x_aetp_ae500_automationedge_workflow_metadata</name>
+            <order_by/>
+            <position/>
+            <related_list/>
+            <sys_class_name>sys_ui_related_list</sys_class_name>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-08-23 08:41:04</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>73c0723fdb5bf700b57aff971d961951</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>AutomationEdge Workflow Metadata - Default view</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_ui_related_x_aetp_ae500_automationedge_workflow_metadata_null</sys_update_name>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-08-23 08:41:04</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_related_list>
+    </sys_ui_related>
+</record_update>

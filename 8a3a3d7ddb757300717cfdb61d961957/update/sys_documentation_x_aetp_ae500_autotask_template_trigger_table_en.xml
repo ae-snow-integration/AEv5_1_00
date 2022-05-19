@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="trigger_table" label="Trigger Table" language="en" table="x_aetp_ae500_autotask_template">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>trigger_table</element>
+            <help/>
+            <hint/>
+            <label>Trigger Table</label>
+            <language>en</language>
+            <name>x_aetp_ae500_autotask_template</name>
+            <plural>Trigger Tables</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2021-06-14 05:45:47</sys_created_on>
+            <sys_id>749b42ac1bf47c901749ed34604bcb34</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Trigger Table</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_documentation_x_aetp_ae500_autotask_template_trigger_table_en</sys_update_name>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-14 05:45:47</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

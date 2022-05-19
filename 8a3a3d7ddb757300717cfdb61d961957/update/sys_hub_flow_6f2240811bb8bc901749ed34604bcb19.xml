@@ -1,0 +1,2414 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category display_value="AutomationEdge">e4c8f3781b78bc901749ed34604bcbca</category>
+        <compiler_build>glide-rome-06-23-2021__patch4-11-17-2021_12-08-2021_0100.zip</compiler_build>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Generate Fulfilment Catalog Task for the main Catalog Automation Flow.</description>
+        <internal_name>generate_fulfilment_task</internal_name>
+        <label_cache>[{"name":"subflow.parent_ritm","label":"Input➛Parent Requested Item","reference":"","reference_display":"","type":"GUID","base_type":"GUID","column_name":"","attributes":{"uiType":"GUID","uiTypeLabel":"Sys ID (GUID)","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"1f084d59-33dd-4ea9-9ac0-d894ac30c67c","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.mapping_id","label":"Input➛Mapping ID","reference":"","reference_display":"","type":"GUID","base_type":"GUID","column_name":"","attributes":{"uiType":"GUID","uiTypeLabel":"Sys ID (GUID)","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"4667fe0c-4684-4ca7-b343-8bb9d4df59a6","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"c32096f5-d778-4e8a-8ffb-a0901f2ab8a1.result","label":"1➛Result","reference_display":"Result","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"b66c8700-df08-4689-b552-b97c180a9770"}},{"name":"c32096f5-d778-4e8a-8ffb-a0901f2ab8a1.status","label":"1➛Status","reference_display":"Status","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"bcf737aa-edc5-488b-8b15-7f69a749770c"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record","label":"3➛AutomationEdge AutoTask Template Record","reference":"x_aetp_ae500_autotask_template","reference_display":"AutomationEdge AutoTask Template","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Table","label":"3➛AutomationEdge AutoTask Template Table","reference":"x_aetp_ae500_autotask_template","reference_display":"AutomationEdge AutoTask Template","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.status","label":"3➛Status","reference_display":"Status","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"5e478657-3a84-4a60-a92b-d3e80005ad34"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.error_message","label":"3➛Error Message","reference_display":"Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"87687532-9e3d-4497-a88e-90f45bfb9adb"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.next","label":"3➛AutomationEdge AutoTask Template Record➛Next Related Template","reference":"sys_template","reference_display":"Template","type":"reference","base_type":"reference","parent_table_name":"x_aetp_ae500_autotask_template","column_name":"next"},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.next.sys_id","label":"3➛AutomationEdge AutoTask Template Record➛Next Related Template➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_template","column_name":"sys_id"},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.sys_id","label":"3➛AutomationEdge AutoTask Template Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_aetp_ae500_autotask_template","column_name":"sys_id"},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.next_template","label":"3➛AutomationEdge AutoTask Template Record➛Next Template","reference":"x_aetp_ae500_automation_task_template","reference_display":"Automation Task Template","type":"reference","base_type":"reference","parent_table_name":"x_aetp_ae500_automation_task_template","column_name":"next_template"},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.next_template.sys_id","label":"3➛AutomationEdge AutoTask Template Record➛Next Template➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_aetp_ae500_automation_task_template","column_name":"sys_id"}]</label_cache>
+        <master_snapshot>525f888d1bb8bc901749ed34604bcbac</master_snapshot>
+        <name>Generate Fulfilment Task</name>
+        <natlang/>
+        <outputs/>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:02:28</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>6f2240811bb8bc901749ed34604bcb19</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_name>Generate Fulfilment Task</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_hub_flow_6f2240811bb8bc901749ed34604bcb19</sys_update_name>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <type>subflow</type>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=6f2240811bb8bc901749ed34604bcb19"/>
+    <sys_variable_value action="delete_multiple" query="document_key=6f2240811bb8bc901749ed34604bcb19"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=6f2240811bb8bc901749ed34604bcb19"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=6f2240811bb8bc901749ed34604bcb19^sys_idNOT INaf2240811bb8bc901749ed34604bcb1b"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>6f2240811bb8bc901749ed34604bcb19</id>
+        <name>Generate Fulfilment Task</name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:02:28</sys_created_on>
+        <sys_id>af2240811bb8bc901749ed34604bcb1b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:02:28</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_hub_flow_input action="delete_multiple" query="model=6f2240811bb8bc901749ed34604bcb19^sys_idNOT IN1e63c8811bb8bc901749ed34604bcb4a,566340c11bb8bc901749ed34604bcbdf,5663c8811bb8bc901749ed34604bcb44"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=GUID,uiTypeLabel=Sys ID (GUID),uiUniqueId=1f084d59-33dd-4ea9-9ac0-d894ac30c67c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>parent_ritm</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">GUID</internal_type>
+        <label>Parent Requested Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</model>
+        <model_id>6f2240811bb8bc901749ed34604bcb19</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6f2240811bb8bc901749ed34604bcb19</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:49</sys_created_on>
+        <sys_id>1e63c8811bb8bc901749ed34604bcb4a</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=6d18079c-3930-4927-aeb7-e613931792fc</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>false</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>return_next</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Return Next</label>
+        <mandatory>true</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</model>
+        <model_id>6f2240811bb8bc901749ed34604bcb19</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6f2240811bb8bc901749ed34604bcb19</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:49</sys_created_on>
+        <sys_id>566340c11bb8bc901749ed34604bcbdf</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=GUID,uiTypeLabel=Sys ID (GUID),uiUniqueId=4667fe0c-4684-4ca7-b343-8bb9d4df59a6</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>mapping_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">GUID</internal_type>
+        <label>Mapping ID</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</model>
+        <model_id>6f2240811bb8bc901749ed34604bcb19</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_6f2240811bb8bc901749ed34604bcb19</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:49</sys_created_on>
+        <sys_id>5663c8811bb8bc901749ed34604bcb44</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_flow_output action="delete_multiple" query="model=6f2240811bb8bc901749ed34604bcb19^sys_idNOT IN425b10891bf8bc901749ed34604bcbf2,5e6380c11bb8bc901749ed34604bcb00,9e6340c11bb8bc901749ed34604bcbf6"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=3af199e4-0a0d-44d6-b69c-8462f0354730</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice>3</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>next_task</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Next Task</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</model>
+        <model_id>6f2240811bb8bc901749ed34604bcb19</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:52:24</sys_created_on>
+        <sys_id>425b10891bf8bc901749ed34604bcbf2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:52:25</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=487deaa0-993f-4372-b745-c2edeb0e7622</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice>3</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>task_available</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Next Task Available</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</model>
+        <model_id>6f2240811bb8bc901749ed34604bcb19</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:50</sys_created_on>
+        <sys_id>5e6380c11bb8bc901749ed34604bcb00</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=9f6f129b-1e55-476c-84da-2ad9ee8d18c5</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice>3</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Execution Status</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</model>
+        <model_id>6f2240811bb8bc901749ed34604bcb19</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:50</sys_created_on>
+        <sys_id>9e6340c11bb8bc901749ed34604bcbf6</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:50</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_instance action="delete_multiple" query="flow=6f2240811bb8bc901749ed34604bcb19^sys_idNOT IN754fc48d1bb8bc901749ed34604bcbdc,e44788c51bb8bc901749ed34604bcb28"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent/>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <order>3</order>
+        <parent_ui_id>e40e0421-875c-45de-89ac-e037f116f21e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>754fc48d1bb8bc901749ed34604bcbdc</sys_id>
+        <sys_mod_count>48</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2021-12-14 10:31:48</sys_updated_on>
+        <ui_id>0ed85748-330d-493d-b60c-814f7fedc38d</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=754fc48d1bb8bc901749ed34604bcbdc"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>754fc48d1bb8bc901749ed34604bcbdc</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>3d4fc48d1bb8bc901749ed34604bcbde</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:14:32</sys_updated_on>
+        <value>x_aetp_ae500_autotask_template</value>
+        <variable display_value="Table">d909f99587003300663ca1bb36cb0ba4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=754fc48d1bb8bc901749ed34604bcbdc"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>754fc48d1bb8bc901749ed34604bcbdc</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>f54fc48d1bb8bc901749ed34604bcbde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:41</sys_updated_on>
+        <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
+        <value>sys_id={{subflow.mapping_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table</field>
+        <id>754fc48d1bb8bc901749ed34604bcbdc</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>b94fc48d1bb8bc901749ed34604bcbde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:41</sys_updated_on>
+        <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Automation Task">d86580451bb8bc901749ed34604bcb8a</action_type>
+        <action_type_parent/>
+        <comment/>
+        <compiled_snapshot>d86580451bb8bc901749ed34604bcb8a</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:24:39</sys_created_on>
+        <sys_id>e44788c51bb8bc901749ed34604bcb28</sys_id>
+        <sys_mod_count>50</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2021-12-14 10:31:48</sys_updated_on>
+        <ui_id>c32096f5-d778-4e8a-8ffb-a0901f2ab8a1</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=e44788c51bb8bc901749ed34604bcb28"/>
+    <sys_element_mapping action="delete_multiple" query="id=e44788c51bb8bc901749ed34604bcb28"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ae_catalog_task</field>
+        <id>e44788c51bb8bc901749ed34604bcb28</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:24:39</sys_created_on>
+        <sys_id>784788c51bb8bc901749ed34604bcb2a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:24:39</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d86580451bb8bc901749ed34604bcb8a</table>
+        <value>{{subflow.mapping_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>requested_item</field>
+        <id>e44788c51bb8bc901749ed34604bcb28</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:24:39</sys_created_on>
+        <sys_id>3c4788c51bb8bc901749ed34604bcb2a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:24:39</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d86580451bb8bc901749ed34604bcb8a</table>
+        <value>{{subflow.parent_ritm}}</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=6f2240811bb8bc901749ed34604bcb19^sys_idNOT IN314fc48d1bb8bc901749ed34604bcbeb,354fc48d1bb8bc901749ed34604bcbe3,354fc48d1bb8bc901749ed34604bcbf1,354fc48d1bb8bc901749ed34604bcbfa,714fc48d1bb8bc901749ed34604bcbf4,7d4fc48d1bb8bc901749ed34604bcbd0,b14fc48d1bb8bc901749ed34604bcbe8,bd4fc48d1bb8bc901749ed34604bcbdf,bd4fc48d1bb8bc901749ed34604bcbed,bd4fc48d1bb8bc901749ed34604bcbf6"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">794fc48d1bb8bc901749ed34604bcbea</block>
+        <comment/>
+        <connected_to>c4215f13-2c72-48c1-ade0-c274ae5e9159</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>e40e0421-875c-45de-89ac-e037f116f21e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>314fc48d1bb8bc901749ed34604bcbeb</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>31ac4486-0263-4511-959a-d5b4cbd30c60</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=314fc48d1bb8bc901749ed34604bcbeb"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=314fc48d1bb8bc901749ed34604bcbeb"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">7d4fc48d1bb8bc901749ed34604bcbe2</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>5</order>
+        <outputs_assigned>status,task_available,next_task</outputs_assigned>
+        <outputs_to_assign/>
+        <outputs_to_assign/>
+        <parent_ui_id>c4215f13-2c72-48c1-ade0-c274ae5e9159</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>354fc48d1bb8bc901749ed34604bcbe3</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>23407d24-af98-4846-ab62-b1c15c8ba28e</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=354fc48d1bb8bc901749ed34604bcbe3"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>354fc48d1bb8bc901749ed34604bcbe3</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>754fc48d1bb8bc901749ed34604bcbe7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:41</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Execution Status">9e6340c11bb8bc901749ed34604bcbf6</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>354fc48d1bb8bc901749ed34604bcbe3</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>b14fc48d1bb8bc901749ed34604bcbe7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:41</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Next Task Available">5e6380c11bb8bc901749ed34604bcb00</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=354fc48d1bb8bc901749ed34604bcbe3"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>next_task</field>
+        <id>354fc48d1bb8bc901749ed34604bcbe3</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>7d4fc48d1bb8bc901749ed34604bcbe6</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:14:32</sys_updated_on>
+        <table>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</table>
+        <value>{{0ed85748-330d-493d-b60c-814f7fedc38d.Record.next.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>354fc48d1bb8bc901749ed34604bcbe3</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>314fc48d1bb8bc901749ed34604bcbe7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:41</sys_updated_on>
+        <table>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_available</field>
+        <id>354fc48d1bb8bc901749ed34604bcbe3</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>b94fc48d1bb8bc901749ed34604bcbe6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:41</sys_updated_on>
+        <table>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">7d4fc48d1bb8bc901749ed34604bcbf0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>31ac4486-0263-4511-959a-d5b4cbd30c60</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>354fc48d1bb8bc901749ed34604bcbf1</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>480557af-2ff6-40bd-a905-d25b68d32342</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=354fc48d1bb8bc901749ed34604bcbf1"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=354fc48d1bb8bc901749ed34604bcbf1"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">7d4fc48d1bb8bc901749ed34604bcbf9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>bad862e8-d2de-4e39-a88a-6e7213245e0e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>354fc48d1bb8bc901749ed34604bcbfa</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>c5017378-cbec-495b-915e-eef29058475d</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=354fc48d1bb8bc901749ed34604bcbfa"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=354fc48d1bb8bc901749ed34604bcbfa"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">b94fc48d1bb8bc901749ed34604bcbf3</block>
+        <comment/>
+        <connected_to>e40e0421-875c-45de-89ac-e037f116f21e</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>714fc48d1bb8bc901749ed34604bcbf4</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>bad862e8-d2de-4e39-a88a-6e7213245e0e</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=714fc48d1bb8bc901749ed34604bcbf4"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=714fc48d1bb8bc901749ed34604bcbf4"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">314fc48d1bb8bc901749ed34604bcbd0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:40</sys_created_on>
+        <sys_id>7d4fc48d1bb8bc901749ed34604bcbd0</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>e40e0421-875c-45de-89ac-e037f116f21e</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=7d4fc48d1bb8bc901749ed34604bcbd0"/>
+    <sys_element_mapping action="delete_multiple" query="id=7d4fc48d1bb8bc901749ed34604bcbd0"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>7d4fc48d1bb8bc901749ed34604bcbd0</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>f14fc48d1bb8bc901749ed34604bcbd5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:41</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{c32096f5-d778-4e8a-8ffb-a0901f2ab8a1.status}}=true</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=7d4fc48d1bb8bc901749ed34604bcbd0"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">f94fc48d1bb8bc901749ed34604bcbe7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>c4215f13-2c72-48c1-ade0-c274ae5e9159</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>b14fc48d1bb8bc901749ed34604bcbe8</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>85ba605d-18a3-45e3-9275-7313826f649d</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=b14fc48d1bb8bc901749ed34604bcbe8"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=b14fc48d1bb8bc901749ed34604bcbe8"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">f54fc48d1bb8bc901749ed34604bcbdf</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>e40e0421-875c-45de-89ac-e037f116f21e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>bd4fc48d1bb8bc901749ed34604bcbdf</sys_id>
+        <sys_mod_count>15</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>c4215f13-2c72-48c1-ade0-c274ae5e9159</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=bd4fc48d1bb8bc901749ed34604bcbdf"/>
+    <sys_element_mapping action="delete_multiple" query="id=bd4fc48d1bb8bc901749ed34604bcbdf"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>bd4fc48d1bb8bc901749ed34604bcbdf</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>b94fc48d1bb8bc901749ed34604bcbe2</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:15:56</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{0ed85748-330d-493d-b60c-814f7fedc38d.status}}=0^{{0ed85748-330d-493d-b60c-814f7fedc38d.Record.next}}!= </value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=bd4fc48d1bb8bc901749ed34604bcbdf"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">f54fc48d1bb8bc901749ed34604bcbed</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>8</order>
+        <outputs_assigned>status,task_available,next_task</outputs_assigned>
+        <outputs_to_assign/>
+        <parent_ui_id>31ac4486-0263-4511-959a-d5b4cbd30c60</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>bd4fc48d1bb8bc901749ed34604bcbed</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>cdcfce6f-ff07-4cac-89bb-ee688a524a29</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=bd4fc48d1bb8bc901749ed34604bcbed"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=bd4fc48d1bb8bc901749ed34604bcbed"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">f54fc48d1bb8bc901749ed34604bcbf6</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>11</order>
+        <outputs_assigned>status,task_available,next_task</outputs_assigned>
+        <outputs_to_assign/>
+        <parent_ui_id>bad862e8-d2de-4e39-a88a-6e7213245e0e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:41</sys_created_on>
+        <sys_id>bd4fc48d1bb8bc901749ed34604bcbf6</sys_id>
+        <sys_mod_count>17</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:15</sys_updated_on>
+        <ui_id>2f6c9e5b-345a-4cfa-a347-a5dca42262a2</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=bd4fc48d1bb8bc901749ed34604bcbf6"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^id=bd4fc48d1bb8bc901749ed34604bcbf6"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_6f2240811bb8bc901749ed34604bcb19^sys_idNOT IN5663c8811bb8bc901749ed34604bcb49,9e6340c11bb8bc901749ed34604bcbdd,de6340c11bb8bc901749ed34604bcbe6"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>mapping_id</element>
+        <help/>
+        <hint/>
+        <label>Mapping ID</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6f2240811bb8bc901749ed34604bcb19</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:49</sys_created_on>
+        <sys_id>5663c8811bb8bc901749ed34604bcb49</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:49</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>parent_ritm</element>
+        <help/>
+        <hint/>
+        <label>Parent Requested Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6f2240811bb8bc901749ed34604bcb19</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:49</sys_created_on>
+        <sys_id>9e6340c11bb8bc901749ed34604bcbdd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:49</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>return_next</element>
+        <help/>
+        <hint/>
+        <label>Return Next</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_6f2240811bb8bc901749ed34604bcb19</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:50</sys_created_on>
+        <sys_id>de6340c11bb8bc901749ed34604bcbe6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19^sys_idNOT IN1a6380c11bb8bc901749ed34604bcb14,8e5b10891bf8bc901749ed34604bcbf9,966340c11bb8bc901749ed34604bcbff"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>task_available</element>
+        <help/>
+        <hint/>
+        <label>Next Task Available</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:50</sys_created_on>
+        <sys_id>1a6380c11bb8bc901749ed34604bcb14</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>next_task</element>
+        <help/>
+        <hint/>
+        <label>Next Task</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:52:24</sys_created_on>
+        <sys_id>8e5b10891bf8bc901749ed34604bcbf9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:52:24</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>status</element>
+        <help/>
+        <hint/>
+        <label>Execution Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_6f2240811bb8bc901749ed34604bcb19</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:07:50</sys_created_on>
+        <sys_id>966340c11bb8bc901749ed34604bcbff</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:07:50</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=6f2240811bb8bc901749ed34604bcb19^sys_idNOT IN0f5f0c8d1bb8bc901749ed34604bcb3b"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_subflow_plan","id":"0f5f0c8d1bb8bc901749ed34604bcb3b","name":"plan","plan_signature":null}}</plan>
+        <plan_id display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</plan_id>
+        <snapshot>22f7256f1b944110e4546395604bcbb7</snapshot>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:02</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>0f5f0c8d1bb8bc901749ed34604bcb3b</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:14</sys_updated_on>
+    </sys_flow_subflow_plan>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <acls/>
+        <active>true</active>
+        <annotation/>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category display_value="AutomationEdge">e4c8f3781b78bc901749ed34604bcbca</category>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Generate Fulfilment Catalog Task for the main Catalog Automation Flow.</description>
+        <internal_name>generate_fulfilment_task</internal_name>
+        <label_cache>[{"name":"subflow.parent_ritm","label":"Input➛Parent Requested Item","reference":"","reference_display":"","type":"GUID","base_type":"GUID","column_name":"","attributes":{"uiType":"GUID","uiTypeLabel":"Sys ID (GUID)","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"1f084d59-33dd-4ea9-9ac0-d894ac30c67c","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.mapping_id","label":"Input➛Mapping ID","reference":"","reference_display":"","type":"GUID","base_type":"GUID","column_name":"","attributes":{"uiType":"GUID","uiTypeLabel":"Sys ID (GUID)","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"4667fe0c-4684-4ca7-b343-8bb9d4df59a6","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"c32096f5-d778-4e8a-8ffb-a0901f2ab8a1.result","label":"1➛Result","reference_display":"Result","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"b66c8700-df08-4689-b552-b97c180a9770"}},{"name":"c32096f5-d778-4e8a-8ffb-a0901f2ab8a1.status","label":"1➛Status","reference_display":"Status","type":"boolean","base_type":"boolean","attributes":{"uiType":"boolean","uiTypeLabel":"True/False","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"bcf737aa-edc5-488b-8b15-7f69a749770c"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record","label":"3➛AutomationEdge AutoTask Template Record","reference":"x_aetp_ae500_autotask_template","reference_display":"AutomationEdge AutoTask Template","type":"reference","base_type":"reference","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Table","label":"3➛AutomationEdge AutoTask Template Table","reference":"x_aetp_ae500_autotask_template","reference_display":"AutomationEdge AutoTask Template","type":"table_name","base_type":"table_name","attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.status","label":"3➛Status","reference_display":"Status","type":"choice","base_type":"choice","attributes":{"uiType":"choice","uiTypeLabel":"Choice","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"5e478657-3a84-4a60-a92b-d3e80005ad34"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.error_message","label":"3➛Error Message","reference_display":"Error Message","type":"string","base_type":"string","attributes":{"uiType":"string","uiTypeLabel":"String","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","pwd2droppable":"true","uiUniqueId":"87687532-9e3d-4497-a88e-90f45bfb9adb"}},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.next","label":"3➛AutomationEdge AutoTask Template Record➛Next Related Template","reference":"sys_template","reference_display":"Template","type":"reference","base_type":"reference","parent_table_name":"x_aetp_ae500_autotask_template","column_name":"next"},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.next.sys_id","label":"3➛AutomationEdge AutoTask Template Record➛Next Related Template➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"sys_template","column_name":"sys_id"},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.sys_id","label":"3➛AutomationEdge AutoTask Template Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_aetp_ae500_autotask_template","column_name":"sys_id"},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.next_template","label":"3➛AutomationEdge AutoTask Template Record➛Next Template","reference":"x_aetp_ae500_automation_task_template","reference_display":"Automation Task Template","type":"reference","base_type":"reference","parent_table_name":"x_aetp_ae500_automation_task_template","column_name":"next_template"},{"name":"0ed85748-330d-493d-b60c-814f7fedc38d.Record.next_template.sys_id","label":"3➛AutomationEdge AutoTask Template Record➛Next Template➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_aetp_ae500_automation_task_template","column_name":"sys_id"}]</label_cache>
+        <master>true</master>
+        <name>Generate Fulfilment Task</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Generate Fulfilment Task">6f2240811bb8bc901749ed34604bcb19</parent_flow>
+        <remote_trigger_id/>
+        <run_as>user</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:59</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>525f888d1bb8bc901749ed34604bcbac</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <type>subflow</type>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=525f888d1bb8bc901749ed34604bcbac"/>
+    <sys_variable_value action="delete_multiple" query="document_key=525f888d1bb8bc901749ed34604bcbac"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=525f888d1bb8bc901749ed34604bcbac"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=525f888d1bb8bc901749ed34604bcbac^sys_idNOT IN925f888d1bb8bc901749ed34604bcbad"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>525f888d1bb8bc901749ed34604bcbac</id>
+        <name>Generate Fulfilment Task</name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:59</sys_created_on>
+        <sys_id>925f888d1bb8bc901749ed34604bcbad</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:59</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_hub_flow_input action="delete_multiple" query="model=525f888d1bb8bc901749ed34604bcbac^sys_idNOT IN9a5f888d1bb8bc901749ed34604bcbae,da5f888d1bb8bc901749ed34604bcbc8,da5f888d1bb8bc901749ed34604bcbd2"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=GUID,uiTypeLabel=Sys ID (GUID),uiUniqueId=4667fe0c-4684-4ca7-b343-8bb9d4df59a6</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>mapping_id</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">GUID</internal_type>
+        <label>Mapping ID</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</model>
+        <model_id>525f888d1bb8bc901749ed34604bcbac</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:59</sys_created_on>
+        <sys_id>9a5f888d1bb8bc901749ed34604bcbae</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:53:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=GUID,uiTypeLabel=Sys ID (GUID),uiUniqueId=1f084d59-33dd-4ea9-9ac0-d894ac30c67c</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>parent_ritm</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">GUID</internal_type>
+        <label>Parent Requested Item</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</model>
+        <model_id>525f888d1bb8bc901749ed34604bcbac</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:59</sys_created_on>
+        <sys_id>da5f888d1bb8bc901749ed34604bcbc8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:53:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=6d18079c-3930-4927-aeb7-e613931792fc</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>false</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>return_next</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Return Next</label>
+        <mandatory>true</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</model>
+        <model_id>525f888d1bb8bc901749ed34604bcbac</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:59</sys_created_on>
+        <sys_id>da5f888d1bb8bc901749ed34604bcbd2</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:53:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_flow_output action="delete_multiple" query="model=525f888d1bb8bc901749ed34604bcbac^sys_idNOT IN165f888d1bb8bc901749ed34604bcbe4,225fc88d1bb8bc901749ed34604bcb03,a25f888d1bb8bc901749ed34604bcbf4"/>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=9f6f129b-1e55-476c-84da-2ad9ee8d18c5</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice>3</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>status</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Execution Status</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</model>
+        <model_id>525f888d1bb8bc901749ed34604bcbac</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>165f888d1bb8bc901749ed34604bcbe4</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:53:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=3af199e4-0a0d-44d6-b69c-8462f0354730</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice>3</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>next_task</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Next Task</label>
+        <mandatory>false</mandatory>
+        <max_length>8000</max_length>
+        <model display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</model>
+        <model_id>525f888d1bb8bc901749ed34604bcbac</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>225fc88d1bb8bc901749ed34604bcb03</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:53:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_flow_output action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=487deaa0-993f-4372-b745-c2edeb0e7622</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice>3</choice>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>task_available</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Next Task Available</label>
+        <mandatory>false</mandatory>
+        <max_length>40</max_length>
+        <model display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</model>
+        <model_id>525f888d1bb8bc901749ed34604bcbac</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_output</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>a25f888d1bb8bc901749ed34604bcbf4</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:53:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_output>
+    <sys_hub_action_instance action="delete_multiple" query="flow=525f888d1bb8bc901749ed34604bcbac^sys_idNOT IN725fc88d1bb8bc901749ed34604bcbde,f65fc88d1bb8bc901749ed34604bcbd3"/>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
+        <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
+        <comment/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <order>3</order>
+        <parent_ui_id>e40e0421-875c-45de-89ac-e037f116f21e</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>725fc88d1bb8bc901749ed34604bcbde</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>0ed85748-330d-493d-b60c-814f7fedc38d</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=725fc88d1bb8bc901749ed34604bcbde"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_action_instance</document>
+        <document_key>725fc88d1bb8bc901749ed34604bcbde</document_key>
+        <order>0</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>7e5fc88d1bb8bc901749ed34604bcbdf</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:11</sys_updated_on>
+        <value>x_aetp_ae500_autotask_template</value>
+        <variable display_value="Table">d909f99587003300663ca1bb36cb0ba4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=725fc88d1bb8bc901749ed34604bcbde"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>conditions</field>
+        <id>725fc88d1bb8bc901749ed34604bcbde</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>3a5fc88d1bb8bc901749ed34604bcbdf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:01</sys_updated_on>
+        <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
+        <value>sys_id={{subflow.mapping_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>table</field>
+        <id>725fc88d1bb8bc901749ed34604bcbde</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>fa5fc88d1bb8bc901749ed34604bcbdf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:01</sys_updated_on>
+        <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_action_instance action="INSERT_OR_UPDATE">
+        <action_inputs/>
+        <action_inputs/>
+        <action_type display_value="Create Automation Task">d86580451bb8bc901749ed34604bcb8a</action_type>
+        <action_type_parent display_value="Create Automation Task">21d8b3b81b78bc901749ed34604bcb45</action_type_parent>
+        <comment/>
+        <compiled_snapshot>d86580451bb8bc901749ed34604bcb8a</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>f65fc88d1bb8bc901749ed34604bcbd3</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:12</sys_updated_on>
+        <ui_id>c32096f5-d778-4e8a-8ffb-a0901f2ab8a1</ui_id>
+    </sys_hub_action_instance>
+    <sys_variable_value action="delete_multiple" query="document_key=f65fc88d1bb8bc901749ed34604bcbd3"/>
+    <sys_element_mapping action="delete_multiple" query="id=f65fc88d1bb8bc901749ed34604bcbd3"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>ae_catalog_task</field>
+        <id>f65fc88d1bb8bc901749ed34604bcbd3</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>ba5fc88d1bb8bc901749ed34604bcbd4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:01</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d86580451bb8bc901749ed34604bcb8a</table>
+        <value>{{subflow.mapping_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>requested_item</field>
+        <id>f65fc88d1bb8bc901749ed34604bcbd3</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>7e5fc88d1bb8bc901749ed34604bcbd4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:01</sys_updated_on>
+        <table>var__m_sys_hub_action_input_d86580451bb8bc901749ed34604bcb8a</table>
+        <value>{{subflow.parent_ritm}}</value>
+    </sys_element_mapping>
+    <sys_hub_flow_logic action="delete_multiple" query="flow=525f888d1bb8bc901749ed34604bcbac^sys_idNOT IN2a5fc88d1bb8bc901749ed34604bcb63,2a5fc88d1bb8bc901749ed34604bcbb9,2e5fc88d1bb8bc901749ed34604bcb9d,2e5fc88d1bb8bc901749ed34604bcbb3,665fc88d1bb8bc901749ed34604bcb5f,6e5fc88d1bb8bc901749ed34604bcba0,aa5fc88d1bb8bc901749ed34604bcbb6,ae5fc88d1bb8bc901749ed34604bcba3,ee5fc88d1bb8bc901749ed34604bcb66,fe5fc88d1bb8bc901749ed34604bcbbc"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">f54fc48d1bb8bc901749ed34604bcbdf</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>4</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>e40e0421-875c-45de-89ac-e037f116f21e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>2a5fc88d1bb8bc901749ed34604bcb63</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>c4215f13-2c72-48c1-ade0-c274ae5e9159</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=2a5fc88d1bb8bc901749ed34604bcb63"/>
+    <sys_element_mapping action="delete_multiple" query="id=2a5fc88d1bb8bc901749ed34604bcb63"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>2a5fc88d1bb8bc901749ed34604bcb63</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>265fc88d1bb8bc901749ed34604bcb66</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:12</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{0ed85748-330d-493d-b60c-814f7fedc38d.status}}=0^{{0ed85748-330d-493d-b60c-814f7fedc38d.Record.next}}!= </value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=2a5fc88d1bb8bc901749ed34604bcb63"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">f54fc48d1bb8bc901749ed34604bcbf6</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>11</order>
+        <outputs_assigned>status,task_available,next_task</outputs_assigned>
+        <outputs_to_assign/>
+        <parent_ui_id>bad862e8-d2de-4e39-a88a-6e7213245e0e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>2a5fc88d1bb8bc901749ed34604bcbb9</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>2f6c9e5b-345a-4cfa-a347-a5dca42262a2</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=2a5fc88d1bb8bc901749ed34604bcbb9"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=2a5fc88d1bb8bc901749ed34604bcbb9"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">f94fc48d1bb8bc901749ed34604bcbe7</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>6</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>c4215f13-2c72-48c1-ade0-c274ae5e9159</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>2e5fc88d1bb8bc901749ed34604bcb9d</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>85ba605d-18a3-45e3-9275-7313826f649d</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=2e5fc88d1bb8bc901749ed34604bcb9d"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=2e5fc88d1bb8bc901749ed34604bcb9d"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">7d4fc48d1bb8bc901749ed34604bcbf0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>9</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>31ac4486-0263-4511-959a-d5b4cbd30c60</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>2e5fc88d1bb8bc901749ed34604bcbb3</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>480557af-2ff6-40bd-a905-d25b68d32342</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=2e5fc88d1bb8bc901749ed34604bcbb3"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=2e5fc88d1bb8bc901749ed34604bcbb3"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">314fc48d1bb8bc901749ed34604bcbd0</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <inputs/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>2</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>665fc88d1bb8bc901749ed34604bcb5f</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:12</sys_updated_on>
+        <ui_id>e40e0421-875c-45de-89ac-e037f116f21e</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=665fc88d1bb8bc901749ed34604bcb5f"/>
+    <sys_element_mapping action="delete_multiple" query="id=665fc88d1bb8bc901749ed34604bcb5f"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>condition</field>
+        <id>665fc88d1bb8bc901749ed34604bcb5f</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>6e5fc88d1bb8bc901749ed34604bcb62</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
+        <value>{{c32096f5-d778-4e8a-8ffb-a0901f2ab8a1.status}}=true</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=665fc88d1bb8bc901749ed34604bcb5f"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">794fc48d1bb8bc901749ed34604bcbea</block>
+        <comment/>
+        <connected_to>c4215f13-2c72-48c1-ade0-c274ae5e9159</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>7</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>e40e0421-875c-45de-89ac-e037f116f21e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>6e5fc88d1bb8bc901749ed34604bcba0</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>31ac4486-0263-4511-959a-d5b4cbd30c60</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=6e5fc88d1bb8bc901749ed34604bcba0"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=6e5fc88d1bb8bc901749ed34604bcba0"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">b94fc48d1bb8bc901749ed34604bcbf3</block>
+        <comment/>
+        <connected_to>e40e0421-875c-45de-89ac-e037f116f21e</connected_to>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Else">1f781bf3c32232002841b63b12d3aee6</logic_definition>
+        <order>10</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>aa5fc88d1bb8bc901749ed34604bcbb6</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>bad862e8-d2de-4e39-a88a-6e7213245e0e</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=aa5fc88d1bb8bc901749ed34604bcbb6"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=aa5fc88d1bb8bc901749ed34604bcbb6"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">f54fc48d1bb8bc901749ed34604bcbed</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>8</order>
+        <outputs_assigned>status,task_available,next_task</outputs_assigned>
+        <outputs_to_assign/>
+        <parent_ui_id>31ac4486-0263-4511-959a-d5b4cbd30c60</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>ae5fc88d1bb8bc901749ed34604bcba3</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>cdcfce6f-ff07-4cac-89bb-ee688a524a29</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=ae5fc88d1bb8bc901749ed34604bcba3"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=ae5fc88d1bb8bc901749ed34604bcba3"/>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">7d4fc48d1bb8bc901749ed34604bcbe2</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="Assign Subflow Outputs">df4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>5</order>
+        <outputs_assigned>status,task_available,next_task</outputs_assigned>
+        <outputs_to_assign/>
+        <outputs_to_assign/>
+        <parent_ui_id>c4215f13-2c72-48c1-ade0-c274ae5e9159</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>ee5fc88d1bb8bc901749ed34604bcb66</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>23407d24-af98-4846-ab62-b1c15c8ba28e</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=ee5fc88d1bb8bc901749ed34604bcb66"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>ee5fc88d1bb8bc901749ed34604bcb66</document_key>
+        <order>1</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>ae5fc88d1bb8bc901749ed34604bcb9c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Execution Status">165f888d1bb8bc901749ed34604bcbe4</variable>
+    </sys_variable_value>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_hub_flow_logic</document>
+        <document_key>ee5fc88d1bb8bc901749ed34604bcb66</document_key>
+        <order>2</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>ea5fc88d1bb8bc901749ed34604bcb9c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <value>1</value>
+        <variable display_value="Next Task Available">a25f888d1bb8bc901749ed34604bcbf4</variable>
+    </sys_variable_value>
+    <sys_element_mapping action="delete_multiple" query="id=ee5fc88d1bb8bc901749ed34604bcb66"/>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>next_task</field>
+        <id>ee5fc88d1bb8bc901749ed34604bcb66</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>a65fc88d1bb8bc901749ed34604bcb9c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:12</sys_updated_on>
+        <table>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</table>
+        <value>{{0ed85748-330d-493d-b60c-814f7fedc38d.Record.next.sys_id}}</value>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>status</field>
+        <id>ee5fc88d1bb8bc901749ed34604bcb66</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>6a5fc88d1bb8bc901749ed34604bcb9c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <table>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_element_mapping action="INSERT_OR_UPDATE">
+        <field>task_available</field>
+        <id>ee5fc88d1bb8bc901749ed34604bcb66</id>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>e25fc88d1bb8bc901749ed34604bcb9c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <table>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</table>
+        <value/>
+    </sys_element_mapping>
+    <sys_hub_flow_logic action="INSERT_OR_UPDATE">
+        <block display_value="">7d4fc48d1bb8bc901749ed34604bcbf9</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <decision_table_inputs/>
+        <display_text/>
+        <extended_inputs/>
+        <flow display_value="Generate Fulfilment Task">525f888d1bb8bc901749ed34604bcbac</flow>
+        <flow_variable/>
+        <flow_variables_assigned/>
+        <inputs/>
+        <logic_definition display_value="End">d176605ea76103004f27b0d2187901c7</logic_definition>
+        <order>12</order>
+        <outputs_assigned/>
+        <outputs_to_assign/>
+        <parent_ui_id>bad862e8-d2de-4e39-a88a-6e7213245e0e</parent_ui_id>
+        <sys_class_name>sys_hub_flow_logic</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:01</sys_created_on>
+        <sys_id>fe5fc88d1bb8bc901749ed34604bcbbc</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 11:16:13</sys_updated_on>
+        <ui_id>c5017378-cbec-495b-915e-eef29058475d</ui_id>
+        <workflow_inputs/>
+        <workflow_reference/>
+    </sys_hub_flow_logic>
+    <sys_variable_value action="delete_multiple" query="document_key=fe5fc88d1bb8bc901749ed34604bcbbc"/>
+    <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^id=fe5fc88d1bb8bc901749ed34604bcbbc"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac^sys_idNOT IN9a5f888d1bb8bc901749ed34604bcbc4,9a5f888d1bb8bc901749ed34604bcbce,d25f888d1bb8bc901749ed34604bcbde"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>mapping_id</element>
+        <help/>
+        <hint/>
+        <label>Mapping ID</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:59</sys_created_on>
+        <sys_id>9a5f888d1bb8bc901749ed34604bcbc4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>parent_ritm</element>
+        <help/>
+        <hint/>
+        <label>Parent Requested Item</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 09:59:59</sys_created_on>
+        <sys_id>9a5f888d1bb8bc901749ed34604bcbce</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 09:59:59</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>return_next</element>
+        <help/>
+        <hint/>
+        <label>Return Next</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>d25f888d1bb8bc901749ed34604bcbde</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac^sys_idNOT IN265fc88d1bb8bc901749ed34604bcb33,625f888d1bb8bc901749ed34604bcbf0,ee5f888d1bb8bc901749ed34604bcbfe"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>next_task</element>
+        <help/>
+        <hint/>
+        <label>Next Task</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>265fc88d1bb8bc901749ed34604bcb33</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>status</element>
+        <help/>
+        <hint/>
+        <label>Execution Status</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>625f888d1bb8bc901749ed34604bcbf0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>task_available</element>
+        <help/>
+        <hint/>
+        <label>Next Task Available</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_output_525f888d1bb8bc901749ed34604bcbac</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-15 10:00:00</sys_created_on>
+        <sys_id>ee5f888d1bb8bc901749ed34604bcbfe</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-15 10:00:00</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_hub_flow action="update">
+        <sys_id>6f2240811bb8bc901749ed34604bcb19</sys_id>
+        <latest_snapshot>525f888d1bb8bc901749ed34604bcbac</latest_snapshot>
+    </sys_hub_flow>
+</record_update>

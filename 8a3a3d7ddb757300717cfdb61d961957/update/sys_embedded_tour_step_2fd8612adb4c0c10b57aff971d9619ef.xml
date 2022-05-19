@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_embedded_tour_step">
+    <sys_embedded_tour_step action="INSERT_OR_UPDATE">
+        <action>false</action>
+        <action_event>next</action_event>
+        <action_target/>
+        <action_target_ref display_value="x_aetp_ae500_automationedge_mappings.inp">9fd86d2adb4c0c10b57aff971d9619fc</action_target_ref>
+        <active>true</active>
+        <content><![CDATA[Input Fields will list the parameters as follows:
+
+- Fields of the table, if the record to create is not catalog automation. Select the field of the table selected earlier, the value of which will be sent for the parameter selected.
+
+- Variables of the Catalog item, if the record to create is catalog automation. Select the variable associated with the catalog item selected earlier, the value of which will be sent for the parameter selected.]]></content>
+        <guide display_value="AutomationEdge Mappings">c1145026db880c10b57aff971d9619e2</guide>
+        <implicit>false</implicit>
+        <link/>
+        <name>Step 8</name>
+        <options>{"step_view":""}</options>
+        <order>8</order>
+        <placement>right</placement>
+        <skippable>false</skippable>
+        <step_type>step</step_type>
+        <sys_class_name>sys_embedded_tour_step</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-09-25 13:01:27</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2fd8612adb4c0c10b57aff971d9619ef</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>Step 8</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_embedded_tour_step_2fd8612adb4c0c10b57aff971d9619ef</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-09-26 07:07:57</sys_updated_on>
+        <target/>
+        <target_ref display_value="x_aetp_ae500_automationedge_mappings.inp">9fd86d2adb4c0c10b57aff971d9619fc</target_ref>
+        <title><![CDATA[Step 8]]></title>
+        <ui_version>dynamic</ui_version>
+        <view/>
+        <window>x_aetp_ae500_automationedge_mappings.do</window>
+    </sys_embedded_tour_step>
+    <sys_translated_text action="delete_multiple" query="documentkey=2fd8612adb4c0c10b57aff971d9619ef"/>
+</record_update>

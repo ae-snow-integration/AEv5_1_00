@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element label="AutomationEdge Workflow Metadata" max_length="40" name="x_aetp_ae500_automationedge_workflow_metadata" sizeclass="1" type="collection">
+        <element display="true" label="AutomationEdge MetaData Code" mandatory="true" max_length="40" name="automationedge_metadata_code" type="string"/>
+        <element label="Organization Code" mandatory="true" max_length="40" name="organization_code" type="string"/>
+        <element attributes="is_legacy_password2=true" label="password" mandatory="true" max_length="255" name="password" type="password2"/>
+        <element choice="3" default="-1" label="Server Status" max_length="40" name="server_status" read_only="true" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Status Not Verified" sequence="5" value="Status Not Verified"/>
+                <element inactive_on_update="false" label="Available" sequence="10" value="Available"/>
+                <element inactive_on_update="false" label="Checking Status" sequence="20" value="Checking Status"/>
+                <element inactive_on_update="false" label="Unavailable" sequence="30" value="Unavailable"/>
+            </choice>
+        </element>
+        <element label="Server URL" mandatory="true" max_length="512" name="server_url" type="string"/>
+        <element label="Source" mandatory="true" max_length="40" name="source" type="string"/>
+        <element label="Username" mandatory="true" max_length="64" name="username" type="string"/>
+        <element label="Server Fail - Recipient" max_length="32" name="u_fail_group" reference="sys_user_group" type="reference"/>
+        <element label="Workflow Metadata" mandatory="true" max_length="8192" name="workflow_metadata" type="string"/>
+        <index name="index">
+            <element name="u_fail_group"/>
+        </index>
+    </element>
+</database>

@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="DELETE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>false</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>incident</collection>
+        <condition/>
+        <description>Automation trigger for AutomationEdge Integration Call on incident - AEMAP1000008</description>
+        <execute_function>false</execute_function>
+        <filter_condition table="incident">category=software^subcategory=antivirus^EQ<item display_value="Software" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="software"/>
+            <item display_value="Antivirus" endquery="false" field="subcategory" goto="false" newquery="false" operator="=" or="false" value="antivirus"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>AEWF Trigger incident_AEMAP1000008</name>
+        <order>999</order>
+        <priority>999</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/) {
+	var mapID = '7f8767acdb138010b57aff971d96193f';
+	var logPrefix = 'AEWF Trigger incident_AEMAP1000008';
+	createStagingRequest(mapID, logPrefix);
+	function createStagingRequest(mapID, logPrefix){
+		try{
+			var logger = gs.getProperty('x_aetp_ae500.logger.enable');
+			var gr = new GlideRecord('x_aetp_ae500_automationedge_mappings');
+			gr.get(mapID);
+			if(logger)
+				gs.info(logPrefix + ' : Mapping Queried for ID as ' + mapID);
+			if(gr.isValidRecord()){
+				if(logger)
+					gs.info(logPrefix + ' : Mapping retrieved as ' + gr.sys_id);
+				var payload = JSON.parse(gr.getValue('automationedge_payload').toString());
+				if(logger)
+					gs.info(logPrefix + ' : Payload retrieved as ' + JSON.stringify(payload));
+				var params = payload.params;
+				params.forEach(function(a){
+				var fieldName = a.value.toString();
+					a.value= current.getValue(fieldName);
+					if(logger)
+						gs.info(logPrefix + ' : Value for Variable ' + a.name + ' set as ' + a.value);
+				});
+				payload.params = params;
+				if(logger)
+					gs.info(logPrefix + ' : Payload generated as ' + JSON.stringify(payload));
+				if(logger)
+					gs.info(logPrefix + ' : Initiating Staging Request Creation');
+				var stg = new GlideRecord('x_aetp_ae500_automationedge_staging');
+				stg.initialize();
+				stg.source_table = current.getTableName();
+				stg.source_request = current.sys_id;
+				stg.automationedge_mapping = mapID;
+				stg.automationedge_call_payload = JSON.stringify(payload);
+				var stgID = stg.insert();
+				if(logger)
+					gs.info(logPrefix + ' : Initiating Staging Request Creation successful with ' + stgID);
+			}
+		}catch(ex){
+			gs.info(logPrefix + ' : EXCEPTION RAISED : ' + ex);
+		}
+	}
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-02-28 06:42:57</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>584aab24db538010b57aff971d96192b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AEWF Trigger incident_AEMAP1000008</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_584aab24db538010b57aff971d96192b</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-02-28 06:42:57</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="DELETE" query="documentkey=584aab24db538010b57aff971d96192b"/>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>481056a5db7b3ac8cbf6d5b0cf961922</instance_id>
+        <instance_name>ven02110</instance_name>
+        <name>sys_script_584aab24db538010b57aff971d96192b</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script"&gt;&lt;sys_script action="INSERT_OR_UPDATE"&gt;&lt;abort_action&gt;false&lt;/abort_action&gt;&lt;access&gt;package_private&lt;/access&gt;&lt;action_delete&gt;false&lt;/action_delete&gt;&lt;action_insert&gt;true&lt;/action_insert&gt;&lt;action_query&gt;false&lt;/action_query&gt;&lt;action_update&gt;false&lt;/action_update&gt;&lt;active&gt;true&lt;/active&gt;&lt;add_message&gt;false&lt;/add_message&gt;&lt;advanced&gt;true&lt;/advanced&gt;&lt;change_fields&gt;false&lt;/change_fields&gt;&lt;client_callable&gt;false&lt;/client_callable&gt;&lt;collection&gt;incident&lt;/collection&gt;&lt;condition/&gt;&lt;description&gt;Automation trigger for AutomationEdge Integration Call on incident - AEMAP1000008&lt;/description&gt;&lt;execute_function&gt;false&lt;/execute_function&gt;&lt;filter_condition table="incident"&gt;category=software^subcategory=antivirus^EQ&lt;item display_value="Software" endquery="false" field="category" goto="false" newquery="false" operator="=" or="false" value="software"/&gt;&lt;item display_value="Antivirus" endquery="false" field="subcategory" goto="false" newquery="false" operator="=" or="false" value="antivirus"/&gt;&lt;item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/&gt;&lt;/filter_condition&gt;&lt;is_rest&gt;false&lt;/is_rest&gt;&lt;message/&gt;&lt;name&gt;AEWF Trigger incident_AEMAP1000008&lt;/name&gt;&lt;order&gt;999&lt;/order&gt;&lt;priority&gt;999&lt;/priority&gt;&lt;rest_method/&gt;&lt;rest_method_text/&gt;&lt;rest_service/&gt;&lt;rest_service_text/&gt;&lt;rest_variables/&gt;&lt;role_conditions/&gt;&lt;script&gt;&lt;![CDATA[(function executeRule(current, previous /*null when async*/) {
+	var mapID = '7f8767acdb138010b57aff971d96193f';
+	var logPrefix = 'AEWF Trigger incident_AEMAP1000008';
+	createStagingRequest(mapID, logPrefix);
+	function createStagingRequest(mapID, logPrefix){
+		try{
+			var logger = gs.getProperty('x_aetp_ae500.logger.enable');
+			var gr = new GlideRecord('x_aetp_ae500_automationedge_mappings');
+			gr.get(mapID);
+			if(logger)
+				gs.info(logPrefix + ' : Mapping Queried for ID as ' + mapID);
+			if(gr.isValidRecord()){
+				if(logger)
+					gs.info(logPrefix + ' : Mapping retrieved as ' + gr.sys_id);
+				var payload = JSON.parse(gr.getValue('automationedge_payload').toString());
+				if(logger)
+					gs.info(logPrefix + ' : Payload retrieved as ' + JSON.stringify(payload));
+				var params = payload.params;
+				params.forEach(function(a){
+				var fieldName = a.value.toString();
+					a.value= current.getValue(fieldName);
+					if(logger)
+						gs.info(logPrefix + ' : Value for Variable ' + a.name + ' set as ' + a.value);
+				});
+				payload.params = params;
+				if(logger)
+					gs.info(logPrefix + ' : Payload generated as ' + JSON.stringify(payload));
+				if(logger)
+					gs.info(logPrefix + ' : Initiating Staging Request Creation');
+				var stg = new GlideRecord('x_aetp_ae500_automationedge_staging');
+				stg.initialize();
+				stg.source_table = current.getTableName();
+				stg.source_request = current.sys_id;
+				stg.automationedge_mapping = mapID;
+				stg.automationedge_call_payload = JSON.stringify(payload);
+				var stgID = stg.insert();
+				if(logger)
+					gs.info(logPrefix + ' : Initiating Staging Request Creation successful with ' + stgID);
+			}
+		}catch(ex){
+			gs.info(logPrefix + ' : EXCEPTION RAISED : ' + ex);
+		}
+	}
+})(current, previous);]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script&lt;/sys_class_name&gt;&lt;sys_created_by&gt;adarsh.sharma&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2020-02-28 06:42:57&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;584aab24db538010b57aff971d96192b&lt;/sys_id&gt;&lt;sys_mod_count&gt;0&lt;/sys_mod_count&gt;&lt;sys_name&gt;AEWF Trigger incident_AEMAP1000008&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_584aab24db538010b57aff971d96192b&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;adarsh.sharma&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2020-02-28 06:42:57&lt;/sys_updated_on&gt;&lt;template/&gt;&lt;when&gt;after&lt;/when&gt;&lt;/sys_script&gt;&lt;sys_translated_text action="delete_multiple" query="documentkey=584aab24db538010b57aff971d96192b"/&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>299117807</payload_hash>
+        <record_name>AEWF Trigger incident_AEMAP1000008</record_name>
+        <reverted_from/>
+        <source>0412729edb984010717cfdb61d961906</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-02-28 06:42:57</sys_created_on>
+        <sys_id>9c4aab24db538010b57aff971d961931</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1708a88ab910000001</sys_recorded_at>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-02-28 06:42:57</sys_updated_on>
+        <type>Business Rule</type>
+        <update_guid>944aab241553801086f814bd4b76ff31</update_guid>
+        <update_guid_history>944aab241553801086f814bd4b76ff31:299117807</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-03-05 10:34:39</sys_created_on>
+        <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
+        <sys_id>9e17d173438244b2b656de882db86ee4</sys_id>
+        <sys_metadata>584aab24db538010b57aff971d96192b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AEWF Trigger incident_AEMAP1000008</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="">85667790dba32300717cfdb61d9619b8</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_script_584aab24db538010b57aff971d96192b</sys_update_name>
+        <sys_update_version display_value="sys_script_584aab24db538010b57aff971d96192b">9c4aab24db538010b57aff971d961931</sys_update_version>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-03-05 10:34:39</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

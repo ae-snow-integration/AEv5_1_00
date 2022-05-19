@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_query_parameter_map">
+    <sys_ws_query_parameter_map action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_ws_query_parameter_map</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-09-25 09:34:16</sys_created_on>
+        <sys_id>411930e6dbc80c10b57aff971d9619bf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>7719f02adbc80c10b57aff971d9619cf</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ws_query_parameter_map_411930e6dbc80c10b57aff971d9619bf</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-09-25 09:34:16</sys_updated_on>
+        <web_service_operation display_value="GetNewRequests">d6f07b6adb0efb00b57aff971d961934</web_service_operation>
+        <web_service_query_parameter display_value="orgCodes">7719f02adbc80c10b57aff971d9619cf</web_service_query_parameter>
+    </sys_ws_query_parameter_map>
+</record_update>

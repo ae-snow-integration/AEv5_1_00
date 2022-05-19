@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary_override">
+    <sys_dictionary_override action="DELETE">
+        <attributes/>
+        <attributes_override>false</attributes_override>
+        <base_table>sys_template</base_table>
+        <calculation/>
+        <calculation_override>false</calculation_override>
+        <default_value/>
+        <default_value_override>true</default_value_override>
+        <dependent/>
+        <dependent_override>false</dependent_override>
+        <display_override>false</display_override>
+        <element>user</element>
+        <mandatory>false</mandatory>
+        <mandatory_override>false</mandatory_override>
+        <name>x_aetp_ae500_autotask_template</name>
+        <read_only>false</read_only>
+        <read_only_override>false</read_only_override>
+        <reference_qual/>
+        <reference_qual_override>false</reference_qual_override>
+        <sys_class_name>sys_dictionary_override</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-20 17:34:00</sys_created_on>
+        <sys_id>08376fa21b7034d01749ed34604bcb82</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>user</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_dictionary_override_08376fa21b7034d01749ed34604bcb82</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-20 17:34:00</sys_updated_on>
+    </sys_dictionary_override>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_dictionary_override_08376fa21b7034d01749ed34604bcb82</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_dictionary_override"><sys_dictionary_override action="INSERT_OR_UPDATE"><attributes/><attributes_override>false</attributes_override><base_table>sys_template</base_table><calculation/><calculation_override>false</calculation_override><default_value/><default_value_override>true</default_value_override><dependent/><dependent_override>false</dependent_override><display_override>false</display_override><element>user</element><mandatory>false</mandatory><mandatory_override>false</mandatory_override><name>x_aetp_ae500_autotask_template</name><read_only>false</read_only><read_only_override>false</read_only_override><reference_qual/><reference_qual_override>false</reference_qual_override><sys_class_name>sys_dictionary_override</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-06-20 17:34:00</sys_created_on><sys_id>08376fa21b7034d01749ed34604bcb82</sys_id><sys_mod_count>0</sys_mod_count><sys_name>user</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_dictionary_override_08376fa21b7034d01749ed34604bcb82</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-06-20 17:34:00</sys_updated_on></sys_dictionary_override></record_update>]]></payload>
+        <payload_hash>-225316109</payload_hash>
+        <record_name>user</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-20 17:34:00</sys_created_on>
+        <sys_id>f5376fa21b7034d01749ed34604bcb04</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a2a7c82ee0000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-20 17:34:00</sys_updated_on>
+        <type>Dictionary Entry Override</type>
+        <update_guid>31376fa2fc7034d0e93a2ddfca078e04</update_guid>
+        <update_guid_history>31376fa2fc7034d0e93a2ddfca078e04:-225316109</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-20 19:06:56</sys_created_on>
+        <sys_db_object display_value="" name="sys_dictionary_override">sys_dictionary_override</sys_db_object>
+        <sys_id>00148d1abaae40808000cb3c633cb5e4</sys_id>
+        <sys_metadata>08376fa21b7034d01749ed34604bcb82</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>user</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="x_aetp_ae500_autotask_template">482be87f1bacb8901749ed34604bcbd9</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_dictionary_override_08376fa21b7034d01749ed34604bcb82</sys_update_name>
+        <sys_update_version display_value="sys_dictionary_override_08376fa21b7034d01749ed34604bcb82">f5376fa21b7034d01749ed34604bcb04</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-20 19:06:56</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

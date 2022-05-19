@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description/>
+        <ignore_cache>true</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_aetp_ae500.glide.script.block.client.globals</name>
+        <read_roles/>
+        <suffix>glide.script.block.client.globals</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-30 16:58:14</sys_created_on>
+        <sys_id>c1ce727d1b41bcd01749ed34604bcbbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_aetp_ae500.glide.script.block.client.globals</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_properties_c1ce727d1b41bcd01749ed34604bcbbf</sys_update_name>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-30 16:58:14</sys_updated_on>
+        <type>boolean</type>
+        <value>false</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=c1ce727d1b41bcd01749ed34604bcbbf"/>
+</record_update>

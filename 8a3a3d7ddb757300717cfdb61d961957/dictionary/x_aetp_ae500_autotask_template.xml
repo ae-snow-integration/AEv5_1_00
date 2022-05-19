@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element attributes="update_synch=true" extends="sys_template" label="AutomationEdge AutoTask Template" max_length="40" name="x_aetp_ae500_autotask_template" sizeclass="11" type="collection">
+        <element label="Assignment Group - Failure" max_length="32" name="assignment_group_failure" reference="sys_user_group" reference_qual="active=true^EQ" reference_qual_condition="active=true^EQ" type="reference"/>
+        <element choice="1" label="AutomationEdge Server" max_length="32" name="automationedge_server" reference="x_aetp_ae500_automationedge_workflow_metadata" type="reference">
+            <choice/>
+        </element>
+        <element choice="1" label="Catalog Item Questions" max_length="40" name="catalog_item_questions" type="choice">
+            <choice/>
+        </element>
+        <element label="Fixed Value" max_length="128" name="fixed_value" type="string"/>
+        <element label="is Automation Task" max_length="40" name="is_automation_task" type="boolean"/>
+        <element default="true" label="Is Synchronous" max_length="40" name="is_synchronous" type="boolean"/>
+        <element label="Mapping Details" max_length="4000" name="mapping_details" type="simple_name_values"/>
+        <element label="Map to Field" max_length="40" name="map_to_field" type="boolean"/>
+        <element label="Map to Fixed Value" max_length="40" name="map_to_fixed_value" type="boolean"/>
+        <element label="Parent Mapping" max_length="32" name="parent_mapping" read_only="true" reference="x_aetp_ae500_automationedge_mapping" type="reference"/>
+        <element attributes="json_view=true" label="Payload Template" max_length="4000" name="payload_template" type="json"/>
+        <element dependent="trigger_table" dependent_on_field="trigger_table" label="Table Fields" max_length="80" name="table_fields" type="field_name" use_dependent_field="true"/>
+        <element attributes="includeNone=true,base_start=true,tableChoicesScript=AutomationEdgeGetTables,edge_encryption_enabled=true" label="Trigger Table" max_length="80" name="trigger_table" type="table_name"/>
+        <element label="Update Request with Response" max_length="40" name="update_request" type="boolean"/>
+        <element label="Update Request with Notes" max_length="40" name="update_request_with_notes" type="boolean"/>
+        <element choice="1" label="Workflow Name" max_length="40" name="workflow_name" type="choice">
+            <choice/>
+        </element>
+        <element choice="1" label="Workflow Parameters" max_length="40" name="workflow_parameters" type="choice">
+            <choice/>
+        </element>
+        <index name="index">
+            <element name="automationedge_server"/>
+        </index>
+        <index name="index2">
+            <element name="parent_mapping"/>
+        </index>
+        <index name="index3">
+            <element name="assignment_group_failure"/>
+        </index>
+    </element>
+</database>

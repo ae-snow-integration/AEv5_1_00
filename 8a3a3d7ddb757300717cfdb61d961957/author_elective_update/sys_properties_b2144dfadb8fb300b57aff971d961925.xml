@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="DELETE">
+        <choices/>
+        <description>Enable Exhaustive logging for AutomationEdge Integration Application (affects performance, not recommended on Production Instances)</description>
+        <ignore_cache>false</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_aetp_ae500.logger.enable</name>
+        <read_roles/>
+        <suffix>logger.enable</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-08-07 11:57:49</sys_created_on>
+        <sys_id>b2144dfadb8fb300b57aff971d961925</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_aetp_ae500.logger.enable</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_properties_b2144dfadb8fb300b57aff971d961925</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-09-15 20:06:47</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="DELETE" query="documentkey=b2144dfadb8fb300b57aff971d961925"/>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>481056a5db7b3ac8cbf6d5b0cf961922</instance_id>
+        <instance_name>ven02110</instance_name>
+        <name>sys_properties_b2144dfadb8fb300b57aff971d961925</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_properties">
+    <sys_properties action="INSERT_OR_UPDATE">
+        <choices/>
+        <description>Enable Exhaustive logging for AutomationEdge Integration Application (affects performance, not recommended on Production Instances)</description>
+        <ignore_cache>false</ignore_cache>
+        <is_private>false</is_private>
+        <name>x_aetp_ae500.logger.enable</name>
+        <read_roles/>
+        <suffix>logger.enable</suffix>
+        <sys_class_name>sys_properties</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-08-07 11:57:49</sys_created_on>
+        <sys_id>b2144dfadb8fb300b57aff971d961925</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>x_aetp_ae500.logger.enable</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_properties_b2144dfadb8fb300b57aff971d961925</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-09-15 20:06:47</sys_updated_on>
+        <type>boolean</type>
+        <value>true</value>
+        <write_roles/>
+    </sys_properties>
+    <sys_translated_text action="delete_multiple" query="documentkey=b2144dfadb8fb300b57aff971d961925"/>
+</record_update>]]></payload>
+        <payload_hash>1657458210</payload_hash>
+        <record_name>x_aetp_ae500.logger.enable</record_name>
+        <reverted_from/>
+        <source>a9f03a1edb984010717cfdb61d961914</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2019-10-07 09:54:00</sys_created_on>
+        <sys_id>ba01325edb984010717cfdb61d961952</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>16da5a3d3960000001</sys_recorded_at>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2019-10-07 09:54:00</sys_updated_on>
+        <type>System Property</type>
+        <update_guid>3a01325e73984010327a925678576352</update_guid>
+        <update_guid_history>3a01325e73984010327a925678576352:0,3fd0721ebc984010b20f04058b66268e:988551000,a45aeb5f8633b70010bf33d3a38a746b:862371812,0e64053e2f8fb3004bf137d52b5c5af9:-1613523541</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-07-03 15:58:05</sys_created_on>
+        <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
+        <sys_id>4113a2b9a59541c59911666d65f56b81</sys_id>
+        <sys_metadata>b2144dfadb8fb300b57aff971d961925</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_aetp_ae500.logger.enable</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_properties_b2144dfadb8fb300b57aff971d961925</sys_update_name>
+        <sys_update_version display_value="sys_properties_b2144dfadb8fb300b57aff971d961925">ba01325edb984010717cfdb61d961952</sys_update_version>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-07-03 15:58:05</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

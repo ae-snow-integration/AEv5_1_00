@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>active</field>
+        <global>true</global>
+        <isolate_script>true</isolate_script>
+        <messages/>
+        <name>ShowCatalogQuestionsOrTableFields</name>
+        <order/>
+        <script><![CDATA[function onLoad() {
+   //Type appropriate comment here, and begin script below
+	var parent_mapping = g_form.getValue('parent_mapping');
+	var ga = new GlideAjax('ReturnIsCatalogAutomation');
+	ga.addParam('sysparm_name', 'getIsCatalogAutomation');
+	ga.addParam('sysparm_id', parent_mapping);
+	
+	ga.getXML(callback);
+	
+	function callback(response)
+	{
+		var answer = response.responseXML.documentElement.getAttribute('answer');
+	//	g_form.addInfoMessage("answer:" + answer);
+		var result = answer;
+	
+		if(result == "checked") {
+				//g_form.addInfoMessage("here:" + answer);
+				g_form.setDisplay('table_fields', false);
+				g_form.setDisplay('catalog_item_questions', true);
+			}
+		else {
+			//g_form.addInfoMessage("elsehere:" + answer);
+			g_form.setDisplay('catalog_item_questions', false);
+			g_form.setDisplay('table_fields', true);
+		}
+	}
+   
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>dev.tipniss</sys_created_by>
+        <sys_created_on>2021-06-14 15:20:58</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>d86b0c341b387c50e4546395604bcb63</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>ShowCatalogQuestionsOrTableFields</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_client_d86b0c341b387c50e4546395604bcb63</sys_update_name>
+        <sys_updated_by>dev.dhumalp</sys_updated_by>
+        <sys_updated_on>2021-06-14 16:03:25</sys_updated_on>
+        <table>x_aetp_ae500_autotask_template</table>
+        <type>onLoad</type>
+        <ui_type>0</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_script_client_d86b0c341b387c50e4546395604bcb63</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;active&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;true&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;ShowCatalogQuestionsOrTableFields&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onLoad() {
+   //Type appropriate comment here, and begin script below
+	var parent_mapping = g_form.getValue('parent_mapping');
+	var ga = new GlideAjax('ReturnIsCatalogAutomation');
+	ga.addParam('sysparm_name', 'getIsCatalogAutomation');
+	ga.addParam('sysparm_id', parent_mapping);
+	
+	ga.getXML(callback);
+	
+	function callback(response)
+	{
+		var answer = response.responseXML.documentElement.getAttribute('answer');
+	//	g_form.addInfoMessage("answer:" + answer);
+		var result = answer;
+	
+		if(result == "checked") {
+				//g_form.addInfoMessage("here:" + answer);
+				g_form.setDisplay('table_fields', false);
+				g_form.setDisplay('catalog_item_questions', true);
+			}
+		else {
+			//g_form.addInfoMessage("elsehere:" + answer);
+			g_form.setDisplay('catalog_item_questions', false);
+			g_form.setDisplay('table_fields', true);
+		}
+	}
+   
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;dev.tipniss&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2021-06-14 15:20:58&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;d86b0c341b387c50e4546395604bcb63&lt;/sys_id&gt;&lt;sys_mod_count&gt;14&lt;/sys_mod_count&gt;&lt;sys_name&gt;ShowCatalogQuestionsOrTableFields&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_d86b0c341b387c50e4546395604bcb63&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;dev.dhumalp&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2021-06-14 16:03:25&lt;/sys_updated_on&gt;&lt;table&gt;x_aetp_ae500_autotask_template&lt;/table&gt;&lt;type&gt;onLoad&lt;/type&gt;&lt;ui_type&gt;0&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>288789833</payload_hash>
+        <record_name>ShowCatalogQuestionsOrTableFields</record_name>
+        <reverted_from/>
+        <source>d43372ac1bf07c50e4546395604bcbab</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.dhumalp</sys_created_by>
+        <sys_created_on>2021-06-14 16:03:25</sys_created_on>
+        <sys_id>00f85cfc1b387c50e4546395604bcb65</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a0b43696e0000001</sys_recorded_at>
+        <sys_updated_by>dev.dhumalp</sys_updated_by>
+        <sys_updated_on>2021-06-14 16:03:25</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>c4f85cfce4387c5063e2a127ebc89b64</update_guid>
+        <update_guid_history>c4f85cfce4387c5063e2a127ebc89b64:288789833,95d5183c0e387c5069c804257971b5c2:-1651860298,83a394f823387c5049db8ddafa016ae5:165553494,562318b885387c504cd7331aa63fb619:-983301345,80d298b892387c5011cb54adbd2b31ca:-96899883,3792d4b8bb387c50fff526e3ee338197:-1294288596,ed02dc78ca387c50beeb98da8ad9c245:1266988699,50a118785a387c50eadca79c2b7e4fd5:-727472009,d43150787a387c506d99ace55b1eb289:-880076418,a7f0143806387c500b49f63f973e5370:1746648345,eea01c3838387c50de14f8741ab12ff6:194645238,90705838db387c50dd2d0c902b9e75f2:589143475,2540d43857387c500a0225d952b69d53:-496383877,a9cf00382b387c50b0d880f703194e91:1725464120,623f04f47c387c50f9351b37a0fa9901:925232935</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 16:29:49</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>4d55ec13de05451c92b8710add4ea7a9</sys_id>
+        <sys_metadata>d86b0c341b387c50e4546395604bcb63</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ShowCatalogQuestionsOrTableFields</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="AutomationEdge AutoTask Template">92fa687f1bacb8901749ed34604bcbf7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_script_client_d86b0c341b387c50e4546395604bcb63</sys_update_name>
+        <sys_update_version display_value="sys_script_client_d86b0c341b387c50e4546395604bcb63">00f85cfc1b387c50e4546395604bcb65</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 16:29:49</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

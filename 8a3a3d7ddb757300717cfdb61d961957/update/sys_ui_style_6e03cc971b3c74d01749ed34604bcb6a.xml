@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_style">
+    <sys_ui_style action="INSERT_OR_UPDATE">
+        <alt/>
+        <element>server_status</element>
+        <name>x_aetp_ae500_automationedge_workflow_metadata</name>
+        <style>background-color:grey;</style>
+        <sys_class_name>sys_ui_style</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-22 08:52:33</sys_created_on>
+        <sys_id>6e03cc971b3c74d01749ed34604bcb6a</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_aetp_ae500_automationedge_workflow_metadata</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ui_style_6e03cc971b3c74d01749ed34604bcb6a</sys_update_name>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-22 08:52:33</sys_updated_on>
+        <value>javascript: current.server_status== "Status Not Verified"</value>
+    </sys_ui_style>
+    <sys_translated_text action="delete_multiple" query="documentkey=6e03cc971b3c74d01749ed34604bcb6a"/>
+</record_update>

@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>false</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>x_aetp_ae500_automationedge_staging</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="x_aetp_ae500_automationedge_staging">staging_request_status=Completed - Success^ORstaging_request_status=Completed - Failed^source_tableSTARTSWITHsc_task^EQ<item display_value="Completed - Success" endquery="false" field="staging_request_status" goto="false" newquery="false" operator="=" or="false" value="Completed - Success"/>
+            <item display_value="Completed - Failed" endquery="false" field="staging_request_status" goto="false" newquery="false" operator="=" or="true" value="Completed - Failed"/>
+            <item endquery="false" field="source_table" goto="false" newquery="false" operator="STARTSWITH" or="false" value="sc_task"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Update Parent Task on Staging Update</name>
+        <order>100</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+    var logPrefix = 'AETP Update Task on Staging Update : ' + current.source_parent_request_id + ':' + current.source_request.number + ' : ';
+    try {
+        gs.debug(logPrefix + 'Execution Started...');
+        var stg_status = current.staging_request_status.toString();
+        var success = (stg_status == "Completed - Success") ? true : false;
+        var failure_group;
+        var tsk = new GlideRecord('sc_task');
+        if (tsk.get(current.source_request)) {
+            if (tsk.isValidRecord()) {
+                gs.debug(logPrefix + 'Staging Request Status : ' + stg_status + ' : ' + success);
+                if (success) {
+                    tsk.state = 3;
+					tsk.active = false;
+                    gs.debug(logPrefix + 'Closing Task as Successfully Completed');
+                }
+                if (!success) {
+                    tsk.x_aetp_ae500_automated = false;
+                    tsk.state = 1;
+                    gs.debug(logPrefix + 'Updating Task as Failed and Assigning to to the Configured Group');
+                    var grpDefault = current.automation_task_template.assignment_group_failure;
+                    if (grpDefault)
+                        tsk.assignment_group.setValue(grpDefault);
+//                     else
+//                         tsk.assignment_group.setDefaultValue('');
+                }
+                tsk.update();
+            }
+        }
+    } catch (e) {
+        gs.error('EXCEPTION RAISED : ' + logPrefix + e);
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-18 12:43:51</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>861c1faedbcafb00b57aff971d961933</sys_id>
+        <sys_mod_count>24</sys_mod_count>
+        <sys_name>Update Parent Task on Staging Update</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_861c1faedbcafb00b57aff971d961933</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-28 16:41:44</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=861c1faedbcafb00b57aff971d961933"/>
+</record_update>

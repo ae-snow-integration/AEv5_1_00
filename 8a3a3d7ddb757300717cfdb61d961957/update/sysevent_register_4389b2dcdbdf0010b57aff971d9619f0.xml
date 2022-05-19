@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysevent_register">
+    <sysevent_register action="INSERT_OR_UPDATE">
+        <caller_access>1</caller_access>
+        <description>Processing the existing Mappings for automation use-cases fulfilled through AutomationEdge</description>
+        <event_name>x_aetp_ae500.aetp.event.after.insert</event_name>
+        <fired_by>AE Event Trigger</fired_by>
+        <queue>ae_events</queue>
+        <suffix>aetp.event.after.insert</suffix>
+        <sys_class_name>sysevent_register</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-02-27 08:31:40</sys_created_on>
+        <sys_id>4389b2dcdbdf0010b57aff971d9619f0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_aetp_ae500.aetp.event.after.insert</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sysevent_register_4389b2dcdbdf0010b57aff971d9619f0</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-02-27 08:31:40</sys_updated_on>
+        <table/>
+    </sysevent_register>
+</record_update>

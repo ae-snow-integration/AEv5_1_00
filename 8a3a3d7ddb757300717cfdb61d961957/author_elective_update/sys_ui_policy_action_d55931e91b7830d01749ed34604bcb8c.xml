@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>catalog_item_questions</field>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-17 07:00:18</sys_created_on>
+        <sys_id>d55931e91b7830d01749ed34604bcb8c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>catalog_item_questions</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ui_policy_action_d55931e91b7830d01749ed34604bcb8c</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-17 07:00:18</sys_updated_on>
+        <table>x_aetp_ae500_automation_task_template</table>
+        <ui_policy display_value="Enable Mapping Fields - Show or Hide Catalog Questions">4e7c18511b38fc901749ed34604bcba8</ui_policy>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_ui_policy_action_d55931e91b7830d01749ed34604bcb8c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>catalog_item_questions</field><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-06-17 07:00:18</sys_created_on><sys_id>d55931e91b7830d01749ed34604bcb8c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>catalog_item_questions</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_ui_policy_action_d55931e91b7830d01749ed34604bcb8c</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-06-17 07:00:18</sys_updated_on><table>x_aetp_ae500_automation_task_template</table><ui_policy display_value="Enable Mapping Fields - Show or Hide Catalog Questions">4e7c18511b38fc901749ed34604bcba8</ui_policy><visible>true</visible></sys_ui_policy_action></record_update>]]></payload>
+        <payload_hash>-1980075005</payload_hash>
+        <record_name>catalog_item_questions</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-17 07:00:18</sys_created_on>
+        <sys_id>bd69b5e91b7830d01749ed34604bcb28</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a18c543070000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-17 07:00:18</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>f569b5e9007830d0a6c9992439e2a628</update_guid>
+        <update_guid_history>f569b5e9007830d0a6c9992439e2a628:-1980075005</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-17 15:32:21</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>221cec62adc64df4bc2e6ce686a3b7e4</sys_id>
+        <sys_metadata>d55931e91b7830d01749ed34604bcb8c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>catalog_item_questions</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="Enable Mapping Fields - Show or Hide Catalog Questions">4e7c18511b38fc901749ed34604bcba8</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_d55931e91b7830d01749ed34604bcb8c</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_d55931e91b7830d01749ed34604bcb8c">bd69b5e91b7830d01749ed34604bcb28</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-17 15:32:21</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,140 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="staging_request_status" table="x_aetp_ae500_automationedge_staging" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>staging_request_status</element>
+            <name>x_aetp_ae500_automationedge_staging</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-11 10:27:56</sys_created_on>
+            <sys_id>5d664eef1b236410e4546395604bcb58</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>staging_request_status</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_choice_x_aetp_ae500_automationedge_staging_staging_request_status</sys_update_name>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-06-11 10:27:56</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staging_request_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>New</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_staging</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-11 10:27:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>bf1d8358db86f700717cfdb61d961907</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-06-11 10:28:53</sys_updated_on>
+            <value>New</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staging_request_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Request In Dispatch</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_staging</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2021-06-28 07:16:10</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d176e2051b0d7890e4546395604bcb32</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-28 07:16:45</sys_updated_on>
+            <value>Request In Dispatch</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staging_request_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>In Progress</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_staging</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-11 10:29:01</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>b13dcbd4db86f700717cfdb61d9619df</sys_id>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-28 07:16:42</sys_updated_on>
+            <value>In Progress</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staging_request_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Completed - Success</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_staging</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-11 10:30:03</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>257d0f58db86f700717cfdb61d961956</sys_id>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-28 07:16:37</sys_updated_on>
+            <value>Completed - Success</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staging_request_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Completed - Failed</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_staging</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-11 10:30:33</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>a4bdcbd4db86f700717cfdb61d9619e1</sys_id>
+            <sys_mod_count>3</sys_mod_count>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-28 07:16:33</sys_updated_on>
+            <value>Completed - Failed</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>staging_request_status</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Completed - Error</label>
+            <language>en</language>
+            <name>x_aetp_ae500_automationedge_staging</name>
+            <sequence>6</sequence>
+            <synonyms/>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2020-06-04 17:09:28</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>48db5508db5d545054bcfd831d9619df</sys_id>
+            <sys_mod_count>2</sys_mod_count>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-28 07:16:29</sys_updated_on>
+            <value>Completed - Error</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

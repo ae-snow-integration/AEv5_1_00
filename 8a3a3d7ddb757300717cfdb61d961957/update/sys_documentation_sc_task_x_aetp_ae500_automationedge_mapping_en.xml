@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="x_aetp_ae500_automationedge_mapping" label="AutomationEdge Mapping" language="en" table="sc_task">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>x_aetp_ae500_automationedge_mapping</element>
+            <help/>
+            <hint/>
+            <label>AutomationEdge Mapping</label>
+            <language>en</language>
+            <name>sc_task</name>
+            <plural>AutomationEdge Mappings</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>adarsh.sharma</sys_created_by>
+            <sys_created_on>2019-06-12 07:02:04</sys_created_on>
+            <sys_id>25668eef1b236410e4546395604bcb09</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>AutomationEdge Mapping</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_documentation_sc_task_x_aetp_ae500_automationedge_mapping_en</sys_update_name>
+            <sys_updated_by>adarsh.sharma</sys_updated_by>
+            <sys_updated_on>2019-06-12 07:02:04</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

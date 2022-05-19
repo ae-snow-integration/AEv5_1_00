@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sysauto_script">
+    <sysauto_script action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <business_calendar/>
+        <condition/>
+        <conditional>false</conditional>
+        <entered_time>1970-01-01 00:00:00</entered_time>
+        <name>AutomationEdge Check Retry Request</name>
+        <offset/>
+        <offset_type/>
+        <run_as/>
+        <run_as_tz/>
+        <run_dayofmonth>1</run_dayofmonth>
+        <run_dayofweek>1</run_dayofweek>
+        <run_period>1970-01-01 00:02:00</run_period>
+        <run_start>2021-06-28 06:35:02</run_start>
+        <run_time>1970-01-01 08:00:00</run_time>
+        <run_type>periodically</run_type>
+        <script><![CDATA[var grRetry = new GlideRecord('x_aetp_ae500_automationedge_staging');
+grRetry.addEncodedQuery('retry=true^is_synchronous=true^automationedge_server.server_status=Available');
+grRetry.query();
+while(grRetry.next())
+{
+	grRetry.setValue('retry',false);
+	grRetry.setValue('staging_request_status','New');
+	grRetry.update();
+}
+
+
+]]></script>
+        <sys_class_name>sysauto_script</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-28 06:36:19</sys_created_on>
+        <sys_id>ba1d5ac91b89f8d01749ed34604bcb70</sys_id>
+        <sys_mod_count>4</sys_mod_count>
+        <sys_name>AutomationEdge Check Retry Request</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sysauto_script_ba1d5ac91b89f8d01749ed34604bcb70</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2022-04-05 02:56:43</sys_updated_on>
+        <time_zone/>
+        <upgrade_safe>false</upgrade_safe>
+    </sysauto_script>
+</record_update>

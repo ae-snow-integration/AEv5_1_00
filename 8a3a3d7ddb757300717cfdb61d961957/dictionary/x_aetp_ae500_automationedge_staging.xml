@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?><database>
+    <element audit="true" label="AutomationEdge Staging" max_length="40" name="x_aetp_ae500_automationedge_staging" sizeclass="1" type="collection">
+        <element label="AutomationEdge Call Payload" max_length="4096" name="automationedge_call_payload" read_only="true" type="string_full_utf8"/>
+        <element label="AutomationEdge Mapping" max_length="32" name="automationedge_mapping" read_only="true" reference="x_aetp_ae500_automationedge_mapping" type="reference"/>
+        <element label="AutomationEdge Request ID" max_length="40" name="automationedge_request_id" read_only="true" type="string"/>
+        <element label="AutomationEdge Response" max_length="1024" name="automationedge_response" type="string_full_utf8"/>
+        <element label="AutomationEdge Server" max_length="32" name="automationedge_server" read_only="true" reference="x_aetp_ae500_automationedge_workflow_metadata" type="reference"/>
+        <element attributes="is_multi_text=false" label="AutomationEdge Server URL" max_length="512" name="automationedge_server_url" read_only="true" type="string"/>
+        <element label="AutomationEdge Workflow Name" max_length="128" name="automationedge_workflow_name" read_only="true" type="string"/>
+        <element label="Automation Task Template" max_length="32" name="automation_task_template" read_only="true" reference="x_aetp_ae500_autotask_template" type="reference"/>
+        <element label="Context" max_length="32" name="context" read_only="true" reference="wf_context" type="reference"/>
+        <element label="is Synchronous" max_length="40" name="is_synchronous" read_only="true" type="boolean"/>
+        <element label="Message to Update" max_length="512" name="message_to_update" type="string"/>
+        <element label="Notes" max_length="4000" name="notes" type="journal_input"/>
+        <element label="Notes to Update" max_length="255" name="notes_to_update" type="string_full_utf8"/>
+        <element label="Organization Code" max_length="48" name="organization_code" read_only="true" type="string"/>
+        <element label="Retry" max_length="40" name="retry" read_only="true" type="boolean"/>
+        <element label="Source Parent Request ID" max_length="40" name="source_parent_request_id" read_only="true" type="string"/>
+        <element dependent="source_table" dependent_on_field="source_table" display="true" label="Source Request" max_length="32" name="source_request" read_only="true" type="document_id" use_dependent_field="true"/>
+        <element choice="1" label="Source Table" max_length="80" name="source_table" read_only="true" type="table_name">
+            <choice/>
+        </element>
+        <element choice="1" label="Staging Request Status" max_length="40" name="staging_request_status" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="New" sequence="1" value="New"/>
+                <element inactive_on_update="false" label="Request In Dispatch" sequence="2" value="Request In Dispatch"/>
+                <element inactive_on_update="false" label="In Progress" sequence="3" value="In Progress"/>
+                <element inactive_on_update="false" label="Completed - Success" sequence="4" value="Completed - Success"/>
+                <element inactive_on_update="false" label="Completed - Failed" sequence="5" value="Completed - Failed"/>
+                <element inactive_on_update="false" label="Completed - Error" sequence="6" value="Completed - Error"/>
+            </choice>
+        </element>
+        <element label="Update Fields" max_length="40" name="update_fields" type="boolean"/>
+        <index name="index">
+            <element name="automationedge_server"/>
+        </index>
+        <index name="index2">
+            <element name="automation_task_template"/>
+        </index>
+        <index name="index3">
+            <element name="automationedge_mapping"/>
+        </index>
+        <index name="index4">
+            <element name="source_request"/>
+        </index>
+        <index name="index5">
+            <element name="context"/>
+        </index>
+    </element>
+</database>

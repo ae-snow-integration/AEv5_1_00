@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action_role">
+    <sys_ui_action_role action="DELETE">
+        <sys_class_name>sys_ui_action_role</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-10-01 12:45:54</sys_created_on>
+        <sys_id>9bce18e8db904050b57aff971d961956</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create AutomationEdge Output Mapping.x_aetp_ae500.automationedge_admin</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_ui_action display_value="Create AutomationEdge Output Mapping">4ee38b04db540050b57aff971d9619e2</sys_ui_action>
+        <sys_update_name>sys_ui_action_role_9bce18e8db904050b57aff971d961956</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-10-01 12:45:54</sys_updated_on>
+        <sys_user_role display_value="x_aetp_ae500.automationedge_admin" name="x_aetp_ae500.automationedge_admin">8aa5e4b8dbb33300717cfdb61d96197b</sys_user_role>
+    </sys_ui_action_role>
+<sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_ui_action_role_9bce18e8db904050b57aff971d961956</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_action_role">
+    <sys_ui_action_role action="INSERT_OR_UPDATE">
+        <sys_class_name>sys_ui_action_role</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-10-01 12:45:54</sys_created_on>
+        <sys_id>9bce18e8db904050b57aff971d961956</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create AutomationEdge Output Mapping.x_aetp_ae500.automationedge_admin</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_ui_action display_value="Create AutomationEdge Output Mapping">4ee38b04db540050b57aff971d9619e2</sys_ui_action>
+        <sys_update_name>sys_ui_action_role_9bce18e8db904050b57aff971d961956</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-10-01 12:45:54</sys_updated_on>
+        <sys_user_role display_value="x_aetp_ae500.automationedge_admin" name="x_aetp_ae500.automationedge_admin">8aa5e4b8dbb33300717cfdb61d96197b</sys_user_role>
+    </sys_ui_action_role>
+</record_update>]]></payload>
+        <payload_hash>-1692666522</payload_hash>
+        <record_name>Create AutomationEdge Output Mapping.x_aetp_ae500.automationedge_admin</record_name>
+        <reverted_from/>
+        <source>9a66ceef1b236410e4546395604bcba4</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2021-04-22 09:46:55</sys_created_on>
+        <sys_id>d886ca231b636410e4546395604bcbeb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>178f8f9ac240000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2021-04-22 09:46:55</sys_updated_on>
+        <type>UI Action Role</type>
+        <update_guid>9886ca23176364103a44be2c6de809eb</update_guid>
+        <update_guid_history>9886ca23176364103a44be2c6de809eb:-1692666522</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 15:54:43</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_action_role">sys_ui_action_role</sys_db_object>
+        <sys_id>61caa42eb0994ac08de59c17e57ae900</sys_id>
+        <sys_metadata>9bce18e8db904050b57aff971d961956</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Create AutomationEdge Output Mapping.x_aetp_ae500.automationedge_admin</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_ui_action_role_9bce18e8db904050b57aff971d961956</sys_update_name>
+        <sys_update_version display_value="sys_ui_action_role_9bce18e8db904050b57aff971d961956">d886ca231b636410e4546395604bcbeb</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 15:54:43</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

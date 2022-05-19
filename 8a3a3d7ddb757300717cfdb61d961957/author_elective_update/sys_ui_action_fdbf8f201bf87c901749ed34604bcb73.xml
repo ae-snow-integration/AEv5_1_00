@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_action">
+    <sys_ui_action action="DELETE">
+        <action_name/>
+        <active>true</active>
+        <client>false</client>
+        <client_script_v2><![CDATA[function onClick(g_form) {
+
+}]]></client_script_v2>
+        <comments/>
+        <condition>gs.hasRole('template_scheduler') &amp;&amp; GlidePluginManager.isRegistered('com.snc.automation') &amp;&amp; (true===false)</condition>
+        <form_action>true</form_action>
+        <form_button>true</form_button>
+        <form_button_v2>false</form_button_v2>
+        <form_context_menu>false</form_context_menu>
+        <form_link>false</form_link>
+        <form_menu_button_v2>false</form_menu_button_v2>
+        <form_style/>
+        <hint/>
+        <isolate_script>false</isolate_script>
+        <list_action>false</list_action>
+        <list_banner_button>false</list_banner_button>
+        <list_button>false</list_button>
+        <list_choice>false</list_choice>
+        <list_context_menu>false</list_context_menu>
+        <list_link>false</list_link>
+        <list_save_with_form_button>false</list_save_with_form_button>
+        <list_style/>
+        <messages/>
+        <name>Schedule</name>
+        <onclick/>
+        <order>90</order>
+        <script><![CDATA[var name = "Scheduled Generation based on " + current.name.toString();
+name = Packages.java.net.URLEncoder.encode(name);
+var query = "template=" + current.sys_id + "^name=" + name;
+var redirect = "sysauto_template.do?sys_id=-1&sysparm_query=" + query;
+action.setRedirectURL(redirect);]]></script>
+        <show_insert>false</show_insert>
+        <show_multiple_update>false</show_multiple_update>
+        <show_query>false</show_query>
+        <show_update>false</show_update>
+        <sys_class_name>sys_ui_action</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-14 10:45:38</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>fdbf8f201bf87c901749ed34604bcb73</sys_id>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_name>Schedule</sys_name>
+        <sys_overrides display_value="Schedule">63fe45f80a0a0a65006f305eebb6b1e9</sys_overrides>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ui_action_fdbf8f201bf87c901749ed34604bcb73</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-14 16:01:45</sys_updated_on>
+        <table>x_aetp_ae500_autotask_template</table>
+        <ui11_compatible>true</ui11_compatible>
+        <ui16_compatible>false</ui16_compatible>
+    </sys_ui_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_ui_action_fdbf8f201bf87c901749ed34604bcb73</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_ui_action"&gt;&lt;sys_ui_action action="INSERT_OR_UPDATE"&gt;&lt;action_name/&gt;&lt;active&gt;true&lt;/active&gt;&lt;client&gt;false&lt;/client&gt;&lt;client_script_v2&gt;&lt;![CDATA[function onClick(g_form) {
+
+}]]&gt;&lt;/client_script_v2&gt;&lt;comments/&gt;&lt;condition&gt;gs.hasRole('template_scheduler') &amp;amp;&amp;amp; GlidePluginManager.isRegistered('com.snc.automation') &amp;amp;&amp;amp; (true===false)&lt;/condition&gt;&lt;form_action&gt;true&lt;/form_action&gt;&lt;form_button&gt;true&lt;/form_button&gt;&lt;form_button_v2&gt;false&lt;/form_button_v2&gt;&lt;form_context_menu&gt;false&lt;/form_context_menu&gt;&lt;form_link&gt;false&lt;/form_link&gt;&lt;form_menu_button_v2&gt;false&lt;/form_menu_button_v2&gt;&lt;form_style/&gt;&lt;hint/&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;list_action&gt;false&lt;/list_action&gt;&lt;list_banner_button&gt;false&lt;/list_banner_button&gt;&lt;list_button&gt;false&lt;/list_button&gt;&lt;list_choice&gt;false&lt;/list_choice&gt;&lt;list_context_menu&gt;false&lt;/list_context_menu&gt;&lt;list_link&gt;false&lt;/list_link&gt;&lt;list_save_with_form_button&gt;false&lt;/list_save_with_form_button&gt;&lt;list_style/&gt;&lt;messages/&gt;&lt;name&gt;Schedule&lt;/name&gt;&lt;onclick/&gt;&lt;order&gt;90&lt;/order&gt;&lt;script&gt;&lt;![CDATA[var name = "Scheduled Generation based on " + current.name.toString();
+name = Packages.java.net.URLEncoder.encode(name);
+var query = "template=" + current.sys_id + "^name=" + name;
+var redirect = "sysauto_template.do?sys_id=-1&amp;sysparm_query=" + query;
+action.setRedirectURL(redirect);]]&gt;&lt;/script&gt;&lt;show_insert&gt;false&lt;/show_insert&gt;&lt;show_multiple_update&gt;false&lt;/show_multiple_update&gt;&lt;show_query&gt;false&lt;/show_query&gt;&lt;show_update&gt;false&lt;/show_update&gt;&lt;sys_class_name&gt;sys_ui_action&lt;/sys_class_name&gt;&lt;sys_created_by&gt;dev.sharmaa&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2021-06-14 10:45:38&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;fdbf8f201bf87c901749ed34604bcb73&lt;/sys_id&gt;&lt;sys_mod_count&gt;8&lt;/sys_mod_count&gt;&lt;sys_name&gt;Schedule&lt;/sys_name&gt;&lt;sys_overrides display_value="Schedule"&gt;63fe45f80a0a0a65006f305eebb6b1e9&lt;/sys_overrides&gt;&lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_ui_action_fdbf8f201bf87c901749ed34604bcb73&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;dev.sharmaa&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2021-06-14 16:01:45&lt;/sys_updated_on&gt;&lt;table&gt;x_aetp_ae500_autotask_template&lt;/table&gt;&lt;ui11_compatible&gt;true&lt;/ui11_compatible&gt;&lt;ui16_compatible&gt;false&lt;/ui16_compatible&gt;&lt;/sys_ui_action&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>146052266</payload_hash>
+        <record_name>Schedule</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-14 16:01:45</sys_created_on>
+        <sys_id>b78890bc1bbc7c901749ed34604bcba5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a0b41e4060000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-14 16:01:45</sys_updated_on>
+        <type>UI Action</type>
+        <update_guid>b78810bccbbc7c9013347e3f98a2b75c</update_guid>
+        <update_guid_history>b78810bccbbc7c9013347e3f98a2b75c:146052266,0258dc7c94bc7c902f512e3c72aae726:-676116458,11185cf813bc7c9060df98037bbd24db:1924671729,6108d47c34bc7c9069664cd1bff01d87:2064471070,98d45cb8ffbc7c90c9b499d9b15c8afd:-894840036,93d3172886f87c90e268ffd910e420c4:782466025,3ca3dfe4d6f87c90233a0d80acc89133:2083396584,33739fe42ff87c90db17f137cec9c4a6:1718382908,9d309b2462f87c9098676472b5909333:1714999591</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-17 07:30:36</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_action">sys_ui_action</sys_db_object>
+        <sys_id>90cc9c65ca5144128a80c472c189ea64</sys_id>
+        <sys_metadata>fdbf8f201bf87c901749ed34604bcb73</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Schedule</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="AutomationEdge AutoTask Template">92fa687f1bacb8901749ed34604bcbf7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_ui_action_fdbf8f201bf87c901749ed34604bcb73</sys_update_name>
+        <sys_update_version display_value="sys_ui_action_fdbf8f201bf87c901749ed34604bcb73">b78890bc1bbc7c901749ed34604bcba5</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-17 07:30:36</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

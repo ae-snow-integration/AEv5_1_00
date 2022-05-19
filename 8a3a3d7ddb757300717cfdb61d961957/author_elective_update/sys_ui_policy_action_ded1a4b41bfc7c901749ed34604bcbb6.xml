@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="DELETE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>next</field>
+        <mandatory>ignore</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-14 16:42:45</sys_created_on>
+        <sys_id>ded1a4b41bfc7c901749ed34604bcbb6</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>next</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ui_policy_action_ded1a4b41bfc7c901749ed34604bcbb6</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-14 16:43:43</sys_updated_on>
+        <table>x_aetp_ae500_autotask_template</table>
+        <ui_policy display_value="Show Related Template Field if Sequential Mapping">3781a0b41bfc7c901749ed34604bcb4c</ui_policy>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_ui_policy_action_ded1a4b41bfc7c901749ed34604bcbb6</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action"><sys_ui_policy_action action="INSERT_OR_UPDATE"><cleared>false</cleared><disabled>ignore</disabled><field>next</field><mandatory>ignore</mandatory><sys_class_name>sys_ui_policy_action</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-06-14 16:42:45</sys_created_on><sys_id>ded1a4b41bfc7c901749ed34604bcbb6</sys_id><sys_mod_count>1</sys_mod_count><sys_name>next</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_ui_policy_action_ded1a4b41bfc7c901749ed34604bcbb6</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-06-14 16:43:43</sys_updated_on><table>x_aetp_ae500_autotask_template</table><ui_policy display_value="Show Related Template Field if Sequential Mapping">3781a0b41bfc7c901749ed34604bcb4c</ui_policy><visible>true</visible></sys_ui_policy_action></record_update>]]></payload>
+        <payload_hash>116351708</payload_hash>
+        <record_name>next</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-14 16:43:43</sys_created_on>
+        <sys_id>222268b41bfc7c901749ed34604bcbd6</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a0b68504f0000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-14 16:43:43</sys_updated_on>
+        <type>UI Policy Action</type>
+        <update_guid>6a2268b4f0fc7c90b61a4ed5f93e1dd5</update_guid>
+        <update_guid_history>6a2268b4f0fc7c90b61a4ed5f93e1dd5:116351708,1cf1e47498fc7c90affefeda750901d3:-478785077</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-17 07:10:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
+        <sys_id>5c99fb68b0b54df1ab4ba86a5a1be3e1</sys_id>
+        <sys_metadata>ded1a4b41bfc7c901749ed34604bcbb6</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>next</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="Show Related Template Field if Sequential Mapping">3781a0b41bfc7c901749ed34604bcb4c</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_ui_policy_action_ded1a4b41bfc7c901749ed34604bcbb6</sys_update_name>
+        <sys_update_version display_value="sys_ui_policy_action_ded1a4b41bfc7c901749ed34604bcbb6">222268b41bfc7c901749ed34604bcbd6</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-17 07:10:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

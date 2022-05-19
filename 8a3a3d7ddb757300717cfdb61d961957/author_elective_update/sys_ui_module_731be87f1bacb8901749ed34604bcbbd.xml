@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="DELETE">
+        <active>true</active>
+        <application display_value="AutomationEdge Integration">f905f3e31b2cb8901749ed34604bcb29</application>
+        <filter/>
+        <name>AutoTask Templates</name>
+        <order/>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles>x_aetp_ae500.autotask_template_user</roles>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-11 14:48:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>731be87f1bacb8901749ed34604bcbbd</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AutoTask Templates</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ui_module_731be87f1bacb8901749ed34604bcbbd</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-11 14:48:56</sys_updated_on>
+        <table>x_aetp_ae500_autotask_template</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_ui_module_731be87f1bacb8901749ed34604bcbbd</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module"><sys_ui_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="AutomationEdge Integration">f905f3e31b2cb8901749ed34604bcb29</application><filter/><name>AutoTask Templates</name><order/><path/><path_relative_to_root>false</path_relative_to_root><roles>x_aetp_ae500.autotask_template_user</roles><sys_class_name>sys_ui_module</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-06-11 14:48:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>731be87f1bacb8901749ed34604bcbbd</sys_id><sys_mod_count>0</sys_mod_count><sys_name>AutoTask Templates</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_ui_module_731be87f1bacb8901749ed34604bcbbd</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-06-11 14:48:56</sys_updated_on><table>x_aetp_ae500_autotask_template</table><uncancelable>false</uncancelable><view_name/></sys_ui_module></record_update>]]></payload>
+        <payload_hash>1264393886</payload_hash>
+        <record_name>AutoTask Templates</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-11 14:48:56</sys_created_on>
+        <sys_id>bb1be87f1bacb8901749ed34604bcbbf</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>179fb8c25300000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-11 14:48:56</sys_updated_on>
+        <type>Module</type>
+        <update_guid>f31be87f64acb890137364d46aa3cebf</update_guid>
+        <update_guid_history>f31be87f64acb890137364d46aa3cebf:1264393886</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 16:14:57</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_module">sys_ui_module</sys_db_object>
+        <sys_id>d645bd90efc1448f89796c0135261799</sys_id>
+        <sys_metadata>731be87f1bacb8901749ed34604bcbbd</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AutoTask Templates</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_ui_module_731be87f1bacb8901749ed34604bcbbd</sys_update_name>
+        <sys_update_version display_value="sys_ui_module_731be87f1bacb8901749ed34604bcbbd">bb1be87f1bacb8901749ed34604bcbbf</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 16:14:57</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="wf_element_activity">
+    <wf_element_activity action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <attributes/>
+        <base_provider display_value="">d0c7fe11eb013100fc5e8a7af106fee0</base_provider>
+        <category>AutomationEdge</category>
+        <checked_out_by/>
+        <default_height/>
+        <default_width/>
+        <description>AutomationEdge Single Task Automation</description>
+        <image>images/icons/service_offerings.gif</image>
+        <input_meta>{"name":"Input","type":"DATA_OBJECT","properties":[{"name":"sta_mapping_keyword","type":"STRING","mandatory":true},{"name":"parent_ritm_id","type":"STRING","mandatory":true},{"name":"set_assignment_on_failure","type":"BOOLEAN","mandatory":false,"defaultValue":"true"}]}</input_meta>
+        <input_process_script/>
+        <input_transform/>
+        <local_variables/>
+        <name>AutomationEdge Single Task Automation</name>
+        <output_meta>{"name":"Output","type":"DATA_OBJECT","properties":[{"name":"wf_context","type":"STRING"}]}</output_meta>
+        <output_process_script/>
+        <output_transform/>
+        <processing_script><![CDATA[var wf = new global.Workflow();
+var wfId = wf.getWorkflowFromName("AutomationEdge Integration - Single Task Automation");
+var vars = {};
+vars['sta_mapping_name'] = activityInput.sta_mapping_keyword;
+vars['parent_ritm_id'] = activityInput.parent_ritm_id;
+vars['assignment_flag'] = activityInput.set_assignment_on_failure?'yes':'no';
+var context = wf.startFlow(wfId, current, current.operation, vars);
+activityOutput.wf_context = context;]]></processing_script>
+        <sample_payloads>{}</sample_payloads>
+        <short_description>AutomationEdge Single Task Automation</short_description>
+        <style/>
+        <sys_class_name>wf_element_activity</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-03-12 11:48:07</sys_created_on>
+        <sys_id>59cc2f38db238410b57aff971d961926</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>AutomationEdge Single Task Automation</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>wf_element_activity_59cc2f38db238410b57aff971d961926</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-03-12 11:54:43</sys_updated_on>
+        <version_container_id>de6312a8dbab0410717cfdb61d9619fe</version_container_id>
+    </wf_element_activity>
+    <sys_translated_text action="delete_multiple" query="documentkey=59cc2f38db238410b57aff971d961926"/>
+    <wf_versionable action="INSERT_OR_UPDATE">
+        <checked_out/>
+        <checked_out_by/>
+        <published>true</published>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-03-12 11:48:07</sys_created_on>
+        <sys_id>19cc2f38db238410b57aff971d961927</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-03-12 11:54:43</sys_updated_on>
+        <valid_from>2020-03-12 11:54:43</valid_from>
+        <valid_to/>
+        <version>2</version>
+        <version_container_id>de6312a8dbab0410717cfdb61d9619fe</version_container_id>
+        <wf_element_definition display_value="AutomationEdge Single Task Automation">59cc2f38db238410b57aff971d961926</wf_element_definition>
+    </wf_versionable>
+    <wf_condition_default action="INSERT_OR_UPDATE">
+        <activity_definition display_value="AutomationEdge Single Task Automation">59cc2f38db238410b57aff971d961926</activity_definition>
+        <condition>activityOutput.wf_context == null</condition>
+        <derived_definition>cd4862e8dbeb0410717cfdb61d96193f</derived_definition>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <name>failed</name>
+        <order>2</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-03-12 11:48:08</sys_created_on>
+        <sys_id>91cc2f38db238410b57aff971d961928</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-03-12 11:48:08</sys_updated_on>
+    </wf_condition_default>
+    <wf_condition_default action="INSERT_OR_UPDATE">
+        <activity_definition display_value="AutomationEdge Single Task Automation">59cc2f38db238410b57aff971d961926</activity_definition>
+        <condition>activityOutput.wf_context != null</condition>
+        <derived_definition>ff6396a8dbab0410717cfdb61d9619db</derived_definition>
+        <else_flag>false</else_flag>
+        <error>false</error>
+        <event>false</event>
+        <event_name/>
+        <name>success</name>
+        <order>1</order>
+        <short_description/>
+        <skip_during_generate>false</skip_during_generate>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2020-03-12 11:48:08</sys_created_on>
+        <sys_id>d9cc2f38db238410b57aff971d961928</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-03-12 11:48:08</sys_updated_on>
+    </wf_condition_default>
+    <wf_versionable action="update_multiple" query="version_container_id=de6312a8dbab0410717cfdb61d9619fe^sys_id!=19cc2f38db238410b57aff971d961927^version&lt;2">
+        <published>false</published>
+    </wf_versionable>
+    <wf_activity action="update_multiple" is_dot_walk_query="true" query="workflow_version.published=true^activity_definition.version_container_id=de6312a8dbab0410717cfdb61d9619fe">
+        <new_activity_definition>59cc2f38db238410b57aff971d961926</new_activity_definition>
+        <out_of_date>true</out_of_date>
+        <notes>There is a newer version of this activity.
+
+To update the activity, check out the workflow, select the activity, right click
+and select 'Update activity' to use the latest version, then publish the workflow</notes>
+    </wf_activity>
+</record_update>

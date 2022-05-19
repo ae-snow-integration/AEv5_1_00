@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_embedded_tour_step">
+    <sys_embedded_tour_step action="INSERT_OR_UPDATE">
+        <action>false</action>
+        <action_event>next</action_event>
+        <action_target/>
+        <action_target_ref display_value="">d8d59c22db880c10b57aff971d9619df</action_target_ref>
+        <active>true</active>
+        <content><![CDATA[Select the AutomationEdge Server Configuration, The one which has the workflow provisioned on, to create the mapping. This will list the associated workflow list under the &#39;Workflow Name&#39; field.]]></content>
+        <guide display_value="AutomationEdge Mappings">c1145026db880c10b57aff971d9619e2</guide>
+        <implicit>false</implicit>
+        <link/>
+        <name>Step 0</name>
+        <options>{"step_view":""}</options>
+        <order>0</order>
+        <placement>right</placement>
+        <skippable>false</skippable>
+        <step_type>step</step_type>
+        <sys_class_name>sys_embedded_tour_step</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-09-25 06:58:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>2cd5dc62db880c10b57aff971d961954</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Step 0</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_embedded_tour_step_2cd5dc62db880c10b57aff971d961954</sys_update_name>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2019-09-25 08:02:45</sys_updated_on>
+        <target/>
+        <target_ref display_value="">d8d59c22db880c10b57aff971d9619df</target_ref>
+        <title><![CDATA[Step 0]]></title>
+        <ui_version>dynamic</ui_version>
+        <view/>
+        <window>x_aetp_ae500_automationedge_mappings.do</window>
+    </sys_embedded_tour_step>
+    <sys_translated_text action="delete_multiple" query="documentkey=2cd5dc62db880c10b57aff971d961954"/>
+</record_update>

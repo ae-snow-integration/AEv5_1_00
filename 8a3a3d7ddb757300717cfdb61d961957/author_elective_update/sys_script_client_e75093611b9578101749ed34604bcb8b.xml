@@ -1,0 +1,127 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script_client">
+    <sys_script_client action="DELETE">
+        <active>false</active>
+        <applies_extended>false</applies_extended>
+        <condition/>
+        <description/>
+        <field>is_automation_task</field>
+        <global>true</global>
+        <isolate_script>false</isolate_script>
+        <messages/>
+        <name>Hide Mapping Attributes</name>
+        <order/>
+        <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+	/*if (isLoading || newValue === '') {
+		return;
+	}*/
+
+	if(newValue == "false")
+	{
+		var items1 = $$('BUTTON').each(function(items1){
+			if(items1.innerHTML.indexOf('Map Attributes') > -1){
+				items1.hide();  
+			}
+		});
+	}
+	else
+	{
+		var items2 = $$('BUTTON').each(function(items2){
+			if(items2.innerHTML.indexOf('Map Attributes') > -1){
+				items2.show();  
+			}
+		});
+	}
+
+	//Type appropriate comment here, and begin script below
+
+}]]></script>
+        <sys_class_name>sys_script_client</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-07-12 09:53:16</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>e75093611b9578101749ed34604bcb8b</sys_id>
+        <sys_mod_count>7</sys_mod_count>
+        <sys_name>Hide Mapping Attributes</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_client_e75093611b9578101749ed34604bcb8b</sys_update_name>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-07-12 10:08:59</sys_updated_on>
+        <table>x_aetp_ae500_autotask_template</table>
+        <type>onChange</type>
+        <ui_type>10</ui_type>
+        <view/>
+    </sys_script_client>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_script_client_e75093611b9578101749ed34604bcb8b</name>
+        <payload>&lt;?xml version="1.0" encoding="UTF-8"?&gt;&lt;record_update sys_domain="global" table="sys_script_client"&gt;&lt;sys_script_client action="INSERT_OR_UPDATE"&gt;&lt;active&gt;false&lt;/active&gt;&lt;applies_extended&gt;false&lt;/applies_extended&gt;&lt;condition/&gt;&lt;description/&gt;&lt;field&gt;is_automation_task&lt;/field&gt;&lt;global&gt;true&lt;/global&gt;&lt;isolate_script&gt;false&lt;/isolate_script&gt;&lt;messages/&gt;&lt;name&gt;Hide Mapping Attributes&lt;/name&gt;&lt;order/&gt;&lt;script&gt;&lt;![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
+	/*if (isLoading || newValue === '') {
+		return;
+	}*/
+
+	if(newValue == "false")
+	{
+		var items1 = $$('BUTTON').each(function(items1){
+			if(items1.innerHTML.indexOf('Map Attributes') &gt; -1){
+				items1.hide();  
+			}
+		});
+	}
+	else
+	{
+		var items2 = $$('BUTTON').each(function(items2){
+			if(items2.innerHTML.indexOf('Map Attributes') &gt; -1){
+				items2.show();  
+			}
+		});
+	}
+
+	//Type appropriate comment here, and begin script below
+
+}]]&gt;&lt;/script&gt;&lt;sys_class_name&gt;sys_script_client&lt;/sys_class_name&gt;&lt;sys_created_by&gt;dev.punekara&lt;/sys_created_by&gt;&lt;sys_created_on&gt;2021-07-12 09:53:16&lt;/sys_created_on&gt;&lt;sys_domain&gt;global&lt;/sys_domain&gt;&lt;sys_domain_path&gt;/&lt;/sys_domain_path&gt;&lt;sys_id&gt;e75093611b9578101749ed34604bcb8b&lt;/sys_id&gt;&lt;sys_mod_count&gt;7&lt;/sys_mod_count&gt;&lt;sys_name&gt;Hide Mapping Attributes&lt;/sys_name&gt;&lt;sys_overrides/&gt;&lt;sys_package display_value="AutomationEdge" source="x_aetp_ae500"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_package&gt;&lt;sys_policy/&gt;&lt;sys_scope display_value="AutomationEdge"&gt;8a3a3d7ddb757300717cfdb61d961957&lt;/sys_scope&gt;&lt;sys_update_name&gt;sys_script_client_e75093611b9578101749ed34604bcb8b&lt;/sys_update_name&gt;&lt;sys_updated_by&gt;dev.punekara&lt;/sys_updated_by&gt;&lt;sys_updated_on&gt;2021-07-12 10:08:59&lt;/sys_updated_on&gt;&lt;table&gt;x_aetp_ae500_autotask_template&lt;/table&gt;&lt;type&gt;onChange&lt;/type&gt;&lt;ui_type&gt;10&lt;/ui_type&gt;&lt;view/&gt;&lt;/sys_script_client&gt;&lt;/record_update&gt;</payload>
+        <payload_hash>-1221036187</payload_hash>
+        <record_name>Hide Mapping Attributes</record_name>
+        <reverted_from/>
+        <source>58e96e3d1b01bcd01749ed34604bcbc4</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-07-12 10:08:59</sys_created_on>
+        <sys_id>e95413251b9578101749ed34604bcb21</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a9a30fdaf0000001</sys_recorded_at>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-07-12 10:08:59</sys_updated_on>
+        <type>Client Script</type>
+        <update_guid>25541325b3957810ecdffda9d172d421</update_guid>
+        <update_guid_history>25541325b3957810ecdffda9d172d421:-1221036187,6f12d325bf95781063e151997d890e72:1679982232,dbf15325f9957810ef4343996c75384e:-575434685,a8e157e150957810d1995bb79d25316d:2078812752,43d19fa1ed957810f50c72a38cda0023:-677979453,2aa197e1fa95781062a7fd8485f36ced:-1555289832,8a5197e1ab9578101538068f31f9da34:-251145811,9fb013a1c4957810ee963f3a9c3e7fbd:-1655398688</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-07-12 10:13:41</sys_created_on>
+        <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
+        <sys_id>270cf084eac44154ba6958c4ca389b64</sys_id>
+        <sys_metadata>e75093611b9578101749ed34604bcb8b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Hide Mapping Attributes</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="AutomationEdge AutoTask Template">92fa687f1bacb8901749ed34604bcbf7</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_script_client_e75093611b9578101749ed34604bcb8b</sys_update_name>
+        <sys_update_version display_value="sys_script_client_e75093611b9578101749ed34604bcb8b">e95413251b9578101749ed34604bcb21</sys_update_version>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-07-12 10:13:41</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="parent_mapping" label="Parent Mapping" language="en" table="x_aetp_ae500_autotask_template">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>parent_mapping</element>
+            <help/>
+            <hint/>
+            <label>Parent Mapping</label>
+            <language>en</language>
+            <name>x_aetp_ae500_autotask_template</name>
+            <plural>Parent Mappings</plural>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2021-06-11 15:15:24</sys_created_on>
+            <sys_id>6b213cb31becb8901749ed34604bcb8d</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>Parent Mapping</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_documentation_x_aetp_ae500_autotask_template_parent_mapping_en</sys_update_name>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2021-06-11 15:15:24</sys_updated_on>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains">
+    <sys_user_role_contains action="DELETE">
+        <contains display_value="itil" name="itil">282bf1fac6112285017366cb5f867469</contains>
+        <role display_value="x_aetp_ae500.automationedge_admin" name="x_aetp_ae500.automationedge_admin">8aa5e4b8dbb33300717cfdb61d96197b</role>
+        <sys_class_name>sys_user_role_contains</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-17 09:31:10</sys_created_on>
+        <sys_id>b7ebde2d1b303090e4546395604bcbd2</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>itil.x_aetp_ae500.automationedge_admin</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_user_role_contains_b7ebde2d1b303090e4546395604bcbd2</sys_update_name>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 09:31:10</sys_updated_on>
+    </sys_user_role_contains>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_user_role_contains_b7ebde2d1b303090e4546395604bcbd2</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_user_role_contains"><sys_user_role_contains action="INSERT_OR_UPDATE"><contains display_value="itil" name="itil">282bf1fac6112285017366cb5f867469</contains><role display_value="x_aetp_ae500.automationedge_admin" name="x_aetp_ae500.automationedge_admin">8aa5e4b8dbb33300717cfdb61d96197b</role><sys_class_name>sys_user_role_contains</sys_class_name><sys_created_by>dev.punekara</sys_created_by><sys_created_on>2021-06-17 09:31:10</sys_created_on><sys_id>b7ebde2d1b303090e4546395604bcbd2</sys_id><sys_mod_count>0</sys_mod_count><sys_name>itil.x_aetp_ae500.automationedge_admin</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_user_role_contains_b7ebde2d1b303090e4546395604bcbd2</sys_update_name><sys_updated_by>dev.punekara</sys_updated_by><sys_updated_on>2021-06-17 09:31:10</sys_updated_on></sys_user_role_contains></record_update>]]></payload>
+        <payload_hash>1588418774</payload_hash>
+        <record_name>itil.x_aetp_ae500.automationedge_admin</record_name>
+        <reverted_from/>
+        <source>168107741bb4bc901749ed34604bcb7f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-17 09:31:11</sys_created_on>
+        <sys_id>f7eb126d1b303090e4546395604bcbea</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a194f658b0000001</sys_recorded_at>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 09:31:11</sys_updated_on>
+        <type>Contained Role</type>
+        <update_guid>33eb126d5b3030906114e439a43a59ea</update_guid>
+        <update_guid_history>33eb126d5b3030906114e439a43a59ea:1588418774</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.punekara</sys_created_by>
+        <sys_created_on>2021-06-17 09:52:17</sys_created_on>
+        <sys_db_object display_value="" name="sys_user_role_contains">sys_user_role_contains</sys_db_object>
+        <sys_id>87f589efd228436898e9f4885b6a7f10</sys_id>
+        <sys_metadata>b7ebde2d1b303090e4546395604bcbd2</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>itil.x_aetp_ae500.automationedge_admin</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_user_role_contains_b7ebde2d1b303090e4546395604bcbd2</sys_update_name>
+        <sys_update_version display_value="sys_user_role_contains_b7ebde2d1b303090e4546395604bcbd2">f7eb126d1b303090e4546395604bcbea</sys_update_version>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-06-17 09:52:17</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

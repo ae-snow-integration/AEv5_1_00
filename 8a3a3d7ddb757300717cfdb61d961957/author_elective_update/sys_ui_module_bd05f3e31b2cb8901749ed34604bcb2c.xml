@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module">
+    <sys_ui_module action="DELETE">
+        <active>true</active>
+        <application display_value="AutomationEdge Integration">f905f3e31b2cb8901749ed34604bcb29</application>
+        <filter/>
+        <name>AutomationEdge Mappings</name>
+        <order/>
+        <path/>
+        <path_relative_to_root>false</path_relative_to_root>
+        <roles>x_aetp_ae500.automationedge_mapping_user</roles>
+        <sys_class_name>sys_ui_module</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-11 10:52:36</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>bd05f3e31b2cb8901749ed34604bcb2c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AutomationEdge Mappings</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ui_module_bd05f3e31b2cb8901749ed34604bcb2c</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-11 10:52:36</sys_updated_on>
+        <table>x_aetp_ae500_automationedge_mapping</table>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+    </sys_ui_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_ui_module_bd05f3e31b2cb8901749ed34604bcb2c</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_ui_module"><sys_ui_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="AutomationEdge Integration">f905f3e31b2cb8901749ed34604bcb29</application><filter/><name>AutomationEdge Mappings</name><order/><path/><path_relative_to_root>false</path_relative_to_root><roles>x_aetp_ae500.automationedge_mapping_user</roles><sys_class_name>sys_ui_module</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-06-11 10:52:36</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>bd05f3e31b2cb8901749ed34604bcb2c</sys_id><sys_mod_count>0</sys_mod_count><sys_name>AutomationEdge Mappings</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_ui_module_bd05f3e31b2cb8901749ed34604bcb2c</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-06-11 10:52:36</sys_updated_on><table>x_aetp_ae500_automationedge_mapping</table><uncancelable>false</uncancelable><view_name/></sys_ui_module></record_update>]]></payload>
+        <payload_hash>-791332500</payload_hash>
+        <record_name>AutomationEdge Mappings</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-11 10:52:36</sys_created_on>
+        <sys_id>7d05f3e31b2cb8901749ed34604bcb2f</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>179fab3c5ad0000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-11 10:52:36</sys_updated_on>
+        <type>Module</type>
+        <update_guid>b505f3e37a2cb890fedec7300219c92f</update_guid>
+        <update_guid_history>b505f3e37a2cb890fedec7300219c92f:-791332500</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 16:14:47</sys_created_on>
+        <sys_db_object display_value="" name="sys_ui_module">sys_ui_module</sys_db_object>
+        <sys_id>095f93e227b442c4861e974aa9445890</sys_id>
+        <sys_metadata>bd05f3e31b2cb8901749ed34604bcb2c</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AutomationEdge Mappings</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_ui_module_bd05f3e31b2cb8901749ed34604bcb2c</sys_update_name>
+        <sys_update_version display_value="sys_ui_module_bd05f3e31b2cb8901749ed34604bcb2c">7d05f3e31b2cb8901749ed34604bcb2f</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 16:14:47</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="AutomationEdge Integration">167d78bedb75f300b57aff971d9619d7</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title>AutoTask Templates</mobile_title>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>x_aetp_ae500_autotask_template</name>
+        <order/>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <roles>x_aetp_ae500.autotask_template_user</roles>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-11 14:48:56</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>371be87f1bacb8901749ed34604bcbb9</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>AutomationEdge AutoTask Templates</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_app_module_371be87f1bacb8901749ed34604bcbb9</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-14 04:50:30</sys_updated_on>
+        <timeline_page/>
+        <title>AutomationEdge AutoTask Templates</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_app_module_371be87f1bacb8901749ed34604bcbb9</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="AutomationEdge Integration">167d78bedb75f300b57aff971d9619d7</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title>AutoTask Templates</mobile_title><mobile_view_name>Mobile</mobile_view_name><name>x_aetp_ae500_autotask_template</name><order/><override_menu_roles>false</override_menu_roles><query/><report/><roles>x_aetp_ae500.autotask_template_user</roles><sys_class_name>sys_app_module</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-06-11 14:48:56</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>371be87f1bacb8901749ed34604bcbb9</sys_id><sys_mod_count>1</sys_mod_count><sys_name>AutomationEdge AutoTask Templates</sys_name><sys_overrides/><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_app_module_371be87f1bacb8901749ed34604bcbb9</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-06-14 04:50:30</sys_updated_on><timeline_page/><title>AutomationEdge AutoTask Templates</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>748006110</payload_hash>
+        <record_name>AutomationEdge AutoTask Templates</record_name>
+        <reverted_from/>
+        <source>ff3f82eb1b636410e4546395604bcb83</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-14 04:50:30</sys_created_on>
+        <sys_id>87ee39e01bf47c901749ed34604bcb91</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>17a08db59a20000001</sys_recorded_at>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-14 04:50:30</sys_updated_on>
+        <type>Module</type>
+        <update_guid>cfee39e0ccf47c90d48ab85db6eaaa90</update_guid>
+        <update_guid_history>cfee39e0ccf47c90d48ab85db6eaaa90:748006110,ff1be87f8cacb890a585fe5b01d1d2bb:-2015641448</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="AutomationEdge AutoTask Templates">ab0432751b8df890e4546395604bcb16</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 16:10:44</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>7a94791b25bf4dd4b1f9972251a33109</sys_id>
+        <sys_metadata>371be87f1bacb8901749ed34604bcbb9</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>AutomationEdge AutoTask Templates</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_app_module_371be87f1bacb8901749ed34604bcbb9</sys_update_name>
+        <sys_update_version display_value="sys_app_module_371be87f1bacb8901749ed34604bcbb9">87ee39e01bf47c901749ed34604bcb91</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 16:10:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
