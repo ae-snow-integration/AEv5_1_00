@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>public</access>
+        <active>true</active>
+        <api_name>x_aetp_ae500.AutomationEdgeIntegrationUtils</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <name>AutomationEdgeIntegrationUtils</name>
+        <script><![CDATA[var AutomationEdgeIntegrationUtils = Class.create();
+AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+    /*initialize: function() {
+        this.logger = true;
+    },*/
+    getAETokenRequestBody: function(serverSysID) {
+        var tokenBody = '';
+        var logger = true;
+        if (logger)
+            gs.debug("AutomationEdgeIntegrationUtils : getAETokenRequestBody : Entered function...");
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_workflow_metadata');
+        if (gr.get(serverSysID)) {
+            tokenBody = 'username=' + gr.getValue('username').toString();
+            tokenBody = tokenBody + '&password=' + gr.password.getDecryptedValue().toString();
+            if (logger)
+                gs.debug("AutomationEdgeIntegrationUtils : getAETokenRequestBody : tokenBody retrieved and dispacthed");
+        }
+        return tokenBody.toString();
+    },
+    getAESessionToken: function(serverSysID) {
+        var jsonString = '{"token_received" : false,"session_token": "NA", "error":"NA", "status_code":"NA", "response_body": "NA"}';
+        var jsonResult = JSON.parse(jsonString);
+        try {
+            gs.debug("AutomationEdgeIntegrationUtils : getAESessionToken : Entered function...");
+            var server = new GlideRecord('x_aetp_ae500_automationedge_workflow_metadata');
+            if (server.get(serverSysID)) {
+                var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', 'GetToken'); {
+                    var aeURL = server.server_url;
+                    if (aeURL) {
+                        gs.debug("AutomationEdgeIntegrationUtils : getAESessionToken : aeURL : " + aeURL);
+                        r.setEndpoint(aeURL + r.getEndpoint());
+                        gs.debug("AutomationEdgeIntegrationUtils : getAESessionToken : endPoint : " + r.getEndpoint());
+                        var tokenReqBody = this.getAETokenRequestBody(serverSysID);
+                        r.setRequestBody(tokenReqBody);
+                        if (tokenReqBody) {
+                            var response = r.execute();
+                            gs.debug("AutomationEdgeIntegrationUtils : getAESessionToken : response : " + response.getErrorCode() + ' <> ' + response.getErrorMessage());
+                            gs.debug("AutomationEdgeIntegrationUtils : getAESessionToken : statusCode : " + response.getStatusCode());
+                            var responseBody = response.getBody();
+                            gs.debug("AutomationEdgeIntegrationUtils : getAESessionToken : responseBody : " + responseBody);
+                            var statusCode = response.getStatusCode();
+                            //if (statusCode === 200) 
+                            if (responseBody) {
+                                var responseJson = JSON.parse(responseBody);
+                                var success = responseJson.success;
+                                if (success) {
+                                    jsonResult.token_received = true;
+                                    jsonResult.session_token = responseJson.sessionToken;
+                                    jsonResult.status_code = statusCode;
+                                    jsonResult.response_body = responseBody;
+                                } else {
+                                    jsonResult.token_received = false;
+                                    jsonResult.error = responseJson.errorMessage;
+                                    jsonResult.status_code = statusCode;
+                                    jsonResult.response_body = responseBody;
+                                }
+                                //}
+                            } else {
+                                jsonResult.token_received = false;
+                                jsonResult.error = '[{"errorCode":"' + response.getErrorCode() + '"},{"errorMessage":"' + response.getErrorMessage() + '"}]';
+                                jsonResult.status_code = statusCode;
+                            }
+                        }
+                    }
+                }
+            }
+        } catch (ex) {
+            jsonResult.token_received = false;
+            jsonResult.error = ex.message;
+        }
+        return jsonResult;
+    },
+    postWorkflowRequest: function(stagingID, sessionDetails) {
+        var jsonString = '{"request_posted" : false,"staging_updated": "false", "ae_request_id": "", "error":"NA", "status_code":"NA"}';
+        var jsonResult = JSON.parse(jsonString);
+        try {
+            var tokenReceived = sessionDetails.token_received;
+            if (tokenReceived) {
+                var staging = new GlideRecord('x_aetp_ae500_automationedge_staging');
+                if (staging.get(stagingID)) {
+                    var token = sessionDetails.session_token;
+                    var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', 'Execute');
+                    var aeRequest = '';
+                    var aeURL = staging.automationedge_server.server_url;
+                    if (aeURL) {
+                        r.setEndpoint(aeURL + r.getEndpoint());
+                        r.setRequestHeader('X-session-token', token);
+                        r.setRequestBody(staging.automationedge_call_payload);
+                        var response = r.execute();
+                        var responseBody = response.getBody();
+                        var statusCode = response.getStatusCode();
+                        if (statusCode === 200) {
+                            var responseJson = JSON.parse(responseBody);
+                            var responseState = responseJson.success;
+                            if (responseState === true) {
+                                aeRequest = responseJson.automationRequestId;
+                                jsonResult.request_posted = true;
+                                jsonResult.ae_request_id = aeRequest;
+                                staging.staging_request_status = 'In Progress';
+                            }
+                        }
+                        staging.automationedge_request_id = aeRequest.toString();
+                        staging.automationedge_response = responseBody.toString();
+                        staging.setWorkflow(false);
+                        var updated = staging.update();
+                        if (updated)
+                            jsonResult.staging_updated = true;
+                        jsonResult.status_code = statusCode;
+                    } else {
+                        jsonResult.request_posted = false;
+                        jsonResult.staging_updated = false;
+                        jsonResult.error = "URL Replacement Issue - URL formed as " + aeURL;
+                        jsonResult.status_code = "NA";
+                        jsonResult.ae_request_id = '';
+                    }
+                }
+            } else {
+                jsonResult.request_posted = false;
+                jsonResult.staging_updated = false;
+                jsonResult.error = "Token not received";
+                jsonResult.status_code = "NA";
+                jsonResult.ae_request_id = '';
+            }
+        } catch (ex) {
+            jsonResult.request_posted = false;
+            jsonResult.staging_updated = false;
+            jsonResult.error = ex;
+            jsonResult.status_code = "NA";
+            jsonResult.ae_request_id = '';
+        }
+        return jsonResult;
+    },
+    getCatalogItemDetails: function(catSysID) {
+        var catDetails = '';
+        var id = '';
+        try {
+            if (catSysID)
+                id = catSysID;
+            else
+                id = this.getParameter('sysparm_catSysID');
+            var gr = new GlideRecord('sc_cat_item');
+            if (gr.get(id)) {
+                catDetails = gr.getValue('category').toString() + ',';
+                catDetails = catDetails + gr.category.sc_catalog.toString();
+            }
+        } catch (ex) {
+            gs.error("AutomationEdgeIntegrationUtils : getCatalogItemDetails : Exception Raised : ", ex.message);
+        }
+        return catDetails;
+    },
+    getWorkflowList: function(sysID) {
+        var arrWorkflows = [];
+        var id = '';
+        try {
+            if (sysID)
+                id = sysID;
+            else
+                id = this.getParameter('sysparm_sysID');
+            if (id) {
+                var gr = new GlideAggregate("x_aetp_ae500_automationedge_workflow_details");
+                gr.addAggregate("COUNT");
+                gr.addQuery('automationedge_configuration', sysID);
+                gr.groupBy("workflow_name");
+                gr.query();
+                if (gr.hasNext()) {
+                    while (gr.next()) {
+                        var wfName = gr.getValue("workflow_name");
+                        arrWorkflows.push(wfName);
+                    }
+                }
+            }
+        } catch (ex) {
+            gs.error("AutomationEdgeIntegrationUtils : getWorkflowList : Exception Raised : ", ex.message);
+        }
+        return arrWorkflows;
+    },
+    getWorkflowQuestions: function(sysID, wfParam) {
+        var arrQuestions = [];
+        var id = '',
+            workFlowName;
+        try {
+            if (sysID && wfParam) {
+                id = sysID;
+                workFlowName = wfParam;
+            } else {
+                id = this.getParameter('sysparm_sysID');
+                workFlowName = this.getParameter('sysparm_workflow');
+            }
+            if (id && workFlowName) {
+                var gr = new GlideRecord("x_aetp_ae500_automationedge_workflow_details");
+                gr.addQuery('automationedge_configuration', sysID);
+                gr.addQuery('workflow_name', workFlowName);
+                gr.query();
+                if (gr.hasNext()) {
+                    while (gr.next()) {
+                        var question = gr.getValue("input_variable");
+                        arrQuestions.push(question);
+                    }
+                }
+            }
+        } catch (ex) {
+            gs.error("AutomationEdgeIntegrationUtils : getWorkflowQuestions : Exception Raised : ", ex.message);
+        }
+        return arrQuestions;
+    },
+    recreateWorkflowMetaData: function(AEConfigSysID) {
+        var cfgID = '',
+            allParsed = false;
+        var logger = true;
+        try {
+            if (AEConfigSysID) {
+                cfgID = AEConfigSysID;
+                if (logger)
+                    gs.debug('AutomationEdgeIntegrationUtils : recreateWorkflowMetaData : Parameter Received through function call - ' + cfgID);
+            } else {
+                cfgID = this.getParameter('sysparm_AEConfigSysID');
+                if (logger)
+                    gs.debug('AutomationEdgeIntegrationUtils : recreateWorkflowMetaData : Parameter Received through AJAX call - ' + cfgID);
+            }
+            var grDetails = new GlideRecord('x_aetp_ae500_automationedge_workflow_details');
+            grDetails.addEncodedQuery('automationedge_configuration=' + cfgID);
+            grDetails.query();
+            if (grDetails.hasNext()) {
+                gs.debug('AutomationEdgeIntegrationUtils : recreateWorkflowMetaData : Cleaning Details for the Configuration with ID as' + cfgID);
+                grDetails.deleteMultiple();
+            }
+            gs.debug('AutomationEdgeIntegrationUtils : recreateWorkflowMetaData : Calling Parse Function with ID as ' + cfgID);
+            allParsed = this.parseWorkflowMetaData(cfgID);
+            gs.debug('AutomationEdgeIntegrationUtils : recreateWorkflowMetaData : Parse function returned ' + allParsed);
+        } catch (ex) {
+            gs.error("AutomationEdgeIntegrationUtils : recreateWorkflowMetaData : Exception Raised : ", ex);
+        }
+        return allParsed;
+    },
+    parseWorkflowMetaData: function(AEConfigSysID) {
+        var cfgID = '',
+            allParsed = false;
+        var logger = true;
+        try {
+            if (AEConfigSysID) {
+                cfgID = AEConfigSysID;
+                if (logger)
+                    gs.debug('AutomationEdgeIntegrationUtils : parseWorkflowMetaData : Parameter Received through function call - ' + cfgID);
+            } else {
+                cfgID = this.getParameter('sysparm_AEConfigSysID');
+                if (logger)
+                    gs.debug('AutomationEdgeIntegrationUtils : parseWorkflowMetaData : Parameter Received through AJAX call - ' + cfgID);
+            }
+            var grDetails = new GlideRecord('x_aetp_ae500_automationedge_workflow_details');
+            var gr = new GlideRecord('x_aetp_ae500_automationedge_workflow_metadata');
+            if (gr.get(cfgID)) {
+                gr.next();
+                if (gr.getValue('workflow_metadata')) {
+                    var wfJson = JSON.parse(gr.getValue('workflow_metadata'));
+                    for (var a in wfJson) {
+                        var node = wfJson[a];
+                        if (logger)
+                            gs.debug('AutomationEdgeIntegrationUtils : parseWorkflowMetaData : Workflow Details for node ' + a + ' - ' + JSON.stringify(node));
+                        var wfName = node.name;
+                        var varName = '';
+                        var defaultVal = '';
+                        var varType = '';
+                        var mandatory = '';
+                        for (var b in node.params) {
+                            var p = node.params[b];
+                            if (logger)
+                                gs.debug('AutomationEdgeIntegrationUtils : parseWorkflowMetaData : Input Node Details for Workflow ' + wfName + ' - ' + JSON.stringify(p));
+                            grDetails.initialize();
+                            varName = p.name;
+                            defaultVal = p.defaultValue;
+                            varType = p.type;
+                            mandatory = p.optional ? false : true;
+                            grDetails.setValue('parameter_type', 'input');
+                            grDetails.setValue('input_variable', varName);
+                            grDetails.setValue('workflow_name', wfName);
+                            grDetails.setValue('data_type', varType);
+                            grDetails.setValue('default_value', defaultVal);
+                            grDetails.setValue('mandatory', mandatory);
+                            grDetails.setValue('automationedge_configuration', cfgID);
+                            if (grDetails.insert())
+                                allParsed = true;
+                            else
+                                allParsed = false;
+                        }
+                        for (var c in node.outputParams) {
+                            var q = node.outputParams[c];
+                            if (logger)
+                                gs.debug('AutomationEdgeIntegrationUtils : parseWorkflowMetaData : Output Node Details for Workflow ' + wfName + ' - ' + JSON.stringify(q));
+                            grDetails.initialize();
+                            varName = q.name;
+                            defaultVal = q.defaultValue;
+                            varType = q.type;
+                            mandatory = q.optional ? false : true;
+                            grDetails.setValue('parameter_type', 'output');
+                            grDetails.setValue('input_variable', varName);
+                            grDetails.setValue('workflow_name', wfName);
+                            grDetails.setValue('data_type', varType);
+                            grDetails.setValue('default_value', defaultVal);
+                            grDetails.setValue('mandatory', mandatory);
+                            grDetails.setValue('automationedge_configuration', cfgID);
+                            if (grDetails.insert())
+                                allParsed = true;
+                            else
+                                allParsed = false;
+                        }
+                    }
+                    if (logger)
+                        gs.debug('AutomationEdgeIntegrationUtils : parseWorkflowMetaData : Workflow Metadata Parsing Completed');
+
+                } else {
+                    gs.debug('AutomationEdgeIntegrationUtils : parseWorkflowMetaData : No Workflow Metadata available..');
+                    allParsed = false;
+                }
+            }
+        } catch (ex) {
+            gs.error("AutomationEdgeIntegrationUtils : parseWorkflowMetaData : Exception Raised : ", ex);
+        }
+        return allParsed;
+    },
+    getWorkflowListForChoices: function(aeConfigID) {
+        var configID = this.getParameter('sysparm_aeConfigID');
+        if (!configID)
+            configID = aeConfigID;
+        var glideAggregate = new GlideAggregate('x_aetp_ae500_automationedge_workflow_details');
+        glideAggregate.addAggregate('MIN', 'workflow_name');
+        glideAggregate.addQuery('automationedge_configuration', configID);
+        glideAggregate.query();
+        result = new Array();
+        while (glideAggregate.next())
+            result.push(glideAggregate.getDisplayValue('workflow_name'));
+        return result.toString();
+    },
+    getCatalogItemVariablesForChoices: function(catItemID) {
+        var configID = this.getParameter('sysparm_catItemID');
+        if (!configID)
+            configID = catItemID;
+        result = new Array();
+        var gr = new GlideAggregate('item_option_new');
+        gr.addQuery('cat_item', configID);
+        gr.query();
+        if (gr.hasNext()) {
+            while (gr.next())
+                result.push(gr.getDisplayValue('name') + ':' + gr.getDisplayValue('question_text'));
+        }
+        var vset = new GlideRecord('io_set_item');
+        vset.addQuery('sc_cat_item', configID);
+        vset.query();
+        if (vset.hasNext()) {
+            while (vset.next()) {
+                var vs = new GlideRecord("item_option_new");
+                vs.addQuery('variable_set', vset.variable_set);
+                vs.query();
+                if (vs.hasNext()) {
+                    while (vs.next())
+                        result.push(vs.getDisplayValue('name') + ':' + vs.getDisplayValue('question_text'));
+                }
+            }
+        }
+        return result.toString();
+    },
+    getWorkFlowParametersForChoices: function(wfName, aeConfigID) {
+        var logger = true;
+        var workflow = this.getParameter('sysparm_wfName');
+        if (!workflow)
+            workflow = wfName;
+        var configID = this.getParameter('sysparm_aeConfigID');
+        if (!configID)
+            configID = aeConfigID;
+        if (logger)
+            gs.debug('AutomationEdgeIntegrationUtils : getWorkFlowParametersForChoices : Parameters : ' + workflow + ' - ' + configID);
+        if (workflow && configID) {
+            var gr = new GlideAggregate('x_aetp_ae500_automationedge_workflow_details');
+            gr.addQuery('workflow_name', workflow);
+            gr.addQuery('automationedge_configuration', configID);
+            gr.addQuery('parameter_type', 'input');
+            gr.query();
+            result = new Array();
+            if (gr.hasNext()) {
+                while (gr.next())
+                    result.push(gr.getValue('input_variable'));
+            }
+            return result.toString();
+        }
+        return '';
+    },
+    getWorkFlowOutputParametersForChoices: function(wfName, aeConfigID) {
+        var logger = true;
+        var workflow = this.getParameter('sysparm_wfName');
+        if (!workflow)
+            workflow = wfName;
+        var configID = this.getParameter('sysparm_aeConfigID');
+        if (!configID)
+            configID = aeConfigID;
+        if (logger)
+            gs.debug('AutomationEdgeIntegrationUtils : getWorkFlowOutputParametersForChoices : Parameters : ' + workflow + ' - ' + configID);
+        if (workflow && configID) {
+            var gr = new GlideAggregate('x_aetp_ae500_automationedge_workflow_details');
+            gr.addQuery('workflow_name', workflow);
+            gr.addQuery('automationedge_configuration', configID);
+            gr.addQuery('parameter_type', 'output');
+            gr.query();
+            result = new Array();
+            if (gr.hasNext()) {
+                while (gr.next())
+                    result.push(gr.getValue('input_variable'));
+            }
+            return result.toString();
+        }
+        return '';
+    },
+    checkRecordsAvailable: function() {
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');
+        gr.addQuery('staging_request_status', 'New');
+        gr.addQuery('is_synchronous', true);
+        gr.addQuery('automationedge_server.server_status', 'Available');
+        gr.query();
+        if (gr.hasNext())
+            return true;
+        return false;
+    },
+    triggerSynchronousCalls: function() {
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');
+        gr.addQuery('staging_request_status', 'New');
+        gr.addQuery('is_synchronous', true);
+        gr.addQuery('automationedge_server.server_status', 'Available');
+        gr.query();
+        if (gr.hasNext()) {
+            gr.setValue('staging_request_status', 'Request In Dispatch');
+            gr.updateMultiple();
+        }
+    },
+    performWokflowMetadataCascadeDelete: function(serverID) {
+        var aeServerID = this.getParameter('sysparm_serverID');
+        if (!aeServerID)
+            aeServerID = serverID;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_workflow_details');
+        if (gr.get('automationedge_configuration', aeServerID)) {
+            if (gr.hasNext()) {
+                gr.deleteMultiple();
+            }
+        }
+        var gr1 = new GlideRecord('x_aetp_ae500_automationedge_mappings');
+        if (gr1.get('automationedge_configuration', aeServerID)) {
+            if (gr1.hasNext()) {
+                gr1.deleteMultiple();
+            }
+        }
+    },
+    getAutomationMappingForNonCatalog: function(tableName, recID, when, operation) {
+        var response = '';
+        var transaction = new GlideRecord(tableName);
+        if (transaction.get(recID)) {
+            transaction.query();
+            if (transaction.hasNext()) {
+                transaction.next();
+                var mapping = new GlideRecord('x_aetp_ae500_automationedge_mapping');
+                mapping.addQuery('trigger_table', tableName);
+                mapping.addQuery('active', true);
+                mapping.addQuery('is_catalog_automation', false);
+                if (operation === 'insert')
+                    mapping.addQuery('on_insert', true);
+                if (operation === 'update')
+                    mapping.addQuery('on_update', true);
+                if (operation === 'delete')
+                    mapping.addQuery('on_delete', true);
+                mapping.query();
+                if (mapping.hasNext()) {
+                    while (mapping.next()) {
+                        var encQuery = mapping.getValue('trigger_qualification');
+                        var found = GlideFilter.checkRecord(transaction, encQuery);
+                        if (found) {
+                            gs.debug('Mapping Found : ' + mapping.getUniqueValue());
+                            response = mapping.getUniqueValue();
+                            break;
+                        }
+                    }
+                }
+            }
+        }
+        return response;
+    },
+    createStagingRequestForNonCatalog: function(mappingID, tableName, recID) {
+        var logPrefix = 'AutomationEdgeIntegrationUtils : Create Staging Request : ';
+        var response = '';
+        try {
+            gs.debug(logPrefix + ' : Initiating Staging Request Creation');
+            var rec = new GlideRecord(tableName);
+            if (rec.get(recID)) {
+                rec.query();
+                if (rec.isValidRecord()) {
+                    gs.debug(logPrefix + ' : Transaction Record Found');
+                    var gr = new GlideRecord('x_aetp_ae500_autotask_template');
+                    gr.addQuery('parent_mapping', mappingID);
+                    gr.addQuery('active', true);
+                    gr.query();
+                    if (gr.hasNext()) {
+                        gr.next();
+                        gs.debug(logPrefix + ' : Mapping Queried for ID as ');
+                        if (gr.isValidRecord()) {
+                            gs.debug(logPrefix + ' : Mapping retrieved as ' + gr.sys_id);
+                            var payload = JSON.parse(gr.getValue('payload_template'));
+                            gs.debug(logPrefix + ' : Payload retrieved as ' + JSON.stringify(payload));
+                            var params = payload.params;
+                            gs.debug(logPrefix + ' : Params retrieved as ' + JSON.stringify(params));
+                            var tempNewValue;
+                            params.forEach(function(a) {
+                                tempNewValue = '';
+                                var fieldName = a.value;
+                                if (fieldName.includes("%%")) {
+                                    fieldName = fieldName.replaceAll("%%", "");
+                                    tempNewValue = rec.getValue(fieldName);
+                                    if (tempNewValue) {
+                                        a.value = tempNewValue;
+                                    }
+                                } else {
+                                    if (fieldName.includes("%$")) {
+                                        fieldName = fieldName.replaceAll("%$", "");
+                                        a.value = fieldName;
+                                    }
+                                }
+                                gs.debug(logPrefix + ' : Value for Variable ' + a.name + ' set as ' + a.value);
+                            });
+                            payload.params = params;
+                            gs.debug(logPrefix + ' : Payload generated as ' + JSON.stringify(payload));
+                            var stg = new GlideRecord('x_aetp_ae500_automationedge_staging');
+                            stg.initialize();
+                            stg.source_table = rec.getTableName();
+                            stg.source_request = rec.sys_id;
+                            stg.automationedge_mapping = mappingID;
+                            stg.automation_task_template = gr.getValue('sys_id');
+                            stg.automationedge_call_payload = JSON.stringify(payload);
+                            stg.staging_request_status = 'New';
+                            response = stg.insert();
+                            gs.debug(logPrefix + ' : Initiating Staging Request Creation successful with ' + stgID);
+                        }
+                    }
+                }
+            }
+        } catch (ex) {
+            gs.debug(logPrefix + ' : EXCEPTION RAISED : ' + ex);
+        }
+    },
+    checkServerStatus: function(serverSysID) {
+        try {
+            var srvr = new GlideRecord('x_aetp_ae500_automationedge_workflow_metadata');
+            if (srvr.get(serverSysID)) {
+                var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', 'GetToken'); {
+                    var aeURL = srvr.server_url;
+                    gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken : Server URL Retrieved as ' + aeURL);
+                    if (aeURL) {
+                        r.setEndpoint(aeURL + r.getEndpoint());
+                        var tokenReqBody = this.getAETokenRequestBody(serverSysID);
+                        r.setRequestBody(tokenReqBody);
+                        if (tokenReqBody) {
+                            gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken :  Password decrypted successfully');
+                            var response = r.execute();
+                            var responseBody = response.getBody();
+                            var respJson = JSON.parse(responseBody);
+                            var result = respJson.success;
+                            if (result)
+                                return true;
+                            else
+                                return false;
+                        }
+                    }
+                }
+            }
+        } catch (e) {
+            gs.debug();
+        }
+    },
+    generatePayloadForAutomationEdge: function(ritm_sys_id, mapping_id) {
+        var logger = false;
+        var logPrefix_payload = 'AEFD : SCA : Generate Payload for AutomationEdge Call : ';
+        try {
+            var currentItemID = ''; //current.cat_item;
+            var currentRequest = ''; //current.request.number;
+            var currentNumber = ''; //current.number
+            var currentSys_id = ''; //current.sys_id
+            var ritm_gr = new GlideRecord('sc_req_item');
+            ritm_gr.addQuery('sys_id', ritm_sys_id);
+            ritm_gr.query();
+            if (ritm_gr.next()) {
+                currentItemID = ritm_gr.cat_item.toString();
+                currentRequest = ritm_gr.request.toString();
+                currentNumber = ritm_gr.number.toString();
+                currentSys_id = ritm_gr.sys_id.toString();
+            }
+
+            logPrefix_payload = logPrefix_payload + 'REQUEST ' + currentRequest + ' : RITM ' + currentNumber + ' : ';
+            var workflowName = '',
+                questionName = '',
+                jsonPayload = '',
+                cfgSource = '',
+                cfgOrg = '';
+            var catalogQuery = 'is_catalog_automation=true^catalog_itemISNOTEMPTY^workflow_name_stringISNOTEMPTY^catalog_item=' + currentItemID;
+            if (logger)
+                gs.debug(logPrefix_payload + 'Query String : ' + catalogQuery);
+            var gr = new GlideRecord('x_aetp_ae500_autotask_template');
+            if (gr.get(mapping_id)) {
+                workflowName = gr.workflow_name;
+                jsonPayload = JSON.parse(gr.payload_template);
+                cfgOrg = gr.automationedge_server.organization_code.toString();
+                cfgSource = gr.automationedge_server.source.toString();
+                if (logger)
+                    gs.debug(logPrefix_payload + workflowName + ' : ' + gr.payload_template + ' : ' + cfgOrg);
+                var parmsString = JSON.stringify(jsonPayload.params);
+                if (logger)
+                    gs.debug(logPrefix_payload + 'Query String : ' + catalogQuery);
+                gs.debug(logPrefix_payload + 'Parms String : ' + parmsString);
+            }
+            var parmsJSON = '';
+            var questions = new GlideRecord('sc_item_option_mtom');
+            questions.addQuery('request_item', currentSys_id);
+            questions.query();
+            parmsJSON = JSON.parse(parmsString);
+            if (questions.hasNext()) {
+                while (questions.next()) {
+                    var qName = questions.sc_item_option.item_option_new.name;
+                    var qValue = questions.sc_item_option.value;
+                    for (i = 0; i < parmsJSON.length; i++) {
+                        var t = parmsJSON[i].value;
+                        if (t.equals(qName)) {
+                            parmsJSON[i].value = qValue.toString();
+                        }
+                    }
+                }
+            }
+            parmsString = JSON.stringify(parmsJSON);
+            var checkOccurances = JSON.parse(parmsString);
+            for (var i = 0; i < checkOccurances.length; i++) {
+                gs.debug(logPrefix_payload + 'checkOccurances : ' + JSON.stringify(checkOccurances[i]));
+                var tempValue = checkOccurances[i].value.toString();
+                var tempNewValue = "";
+                gs.debug(logPrefix_payload + 'tempValue : ' + tempValue);
+                if (tempValue.includes("%%")) {
+                    gs.debug(logPrefix_payload + '%% : ' + tempValue);
+                    tempValue = tempValue.replaceAll("%%", "");
+                    tempNewValue = ritm_gr.getValue(tempValue);
+                    if (tempNewValue) {
+                        checkOccurances[i].value = tempNewValue;
+                    }
+                    gs.debug(logPrefix_payload + 'tempNewValue : ' + tempValue + ' ' + checkOccurances[i]);
+                } else {
+                    if (tempValue.includes("%$")) {
+                        gs.debug(logPrefix_payload + '%$ : ' + tempValue);
+                        tempValue = tempValue.replaceAll("%$", "");
+                        checkOccurances[i].value = tempValue;
+                        gs.debug(logPrefix_payload + 'tempNewValue : ' + tempValue + ' ' + checkOccurances[i]);
+                    }
+                }
+
+                gs.debug(logPrefix_payload + 'checkOccurances Value: ' + JSON.stringify(checkOccurances[i]));
+            }
+
+            parmsString = JSON.stringify(checkOccurances);
+            gs.debug(logPrefix_payload + 'parmsString Value: ' + parmsString);
+
+            jsonPayload.params = JSON.parse(parmsString);
+            jsonPayload.sourceId = currentSys_id;
+            jsonPayload.userId = gs.getUserName();
+            jsonPayload.source = cfgSource;
+            jsonPayload.orgCode = cfgOrg;
+
+            var finaljson = {};
+            finaljson.wfName = jsonPayload.workflowName;
+            finaljson.payloadJson = JSON.stringify(jsonPayload);
+
+            return JSON.stringify(finaljson);
+        } catch (e) {
+            gs.debug('EXCEPTION RAISED : ' + logPrefix_payload + e);
+        }
+    },
+    checkIfAutomatedTask: function(mapping_id) {
+        var gr = new GlideRecord('x_aetp_ae500_autotask_template');
+        if (gr.get(mapping_id)) {
+            gs.debug('is_automation_task : ' + (gr.getValue('is_automation_task') == 1));
+            return gr.getValue('is_automation_task');
+        }
+        return false;
+    },
+    setAsPrimaryTask: function(mappingID, templateID) {
+        try {
+            var mapID, tmplID, swapNext;
+            gs.debug("Entered function....");
+            if (mappingID)
+                mapID = mappingID;
+            else
+                mapID = this.getParameter('mappingID');
+            gs.debug("Mapping ID - " + mapID);
+            if (templateID)
+                tmplID = templateID;
+            else
+                tmplID = this.getParameter('templateID');
+            gs.debug("Template ID - " + tmplID);
+            var tmp = "";
+            var grp = new GlideRecord('x_aetp_ae500_automationedge_mapping');
+            if (grp.get(mapID)) {
+                gs.debug("Record Found...");
+                var chg = new GlideRecord('x_aetp_ae500_autotask_template');
+                if (chg.get(tmplID)) {
+                    gs.debug('setAsPrimaryTask - CHG - ' + chg.next.name);
+                    tmp = chg.getValue('next');
+                    chg.next = grp.primary_task;
+                    gs.debug('setAsPrimaryTask - CHG - ' + grp.primary_task.name);
+                    chg.setWorkflow(false);
+                    chg.update();
+                }
+                var swp = new GlideRecord('x_aetp_ae500_autotask_template');
+                swp.addQuery('next', tmplID);
+                swp.query();
+                if (swp.hasNext()) {
+                    swp.next();
+                    if (tmp)
+                        swp.setValue('next', tmp);
+                    else
+                        swp.setValue('next', '');
+                    gs.debug('setAsPrimaryTask - SWP - ' + swp.name);
+                    gs.debug('setAsPrimaryTask - TMP - ' + tmp);
+                    swp.setWorkflow(false);
+                    swp.update();
+                }
+                grp.primary_task = tmplID;
+                grp.setWorkflow(false);
+                grp.update();
+            }
+        } catch (ex) {
+            ge.debug('SetAsPrimaryTask - Error ' + ex);
+        }
+    },
+    checkStagingExists: function(catTaskID) {
+        try {
+            var result = false;
+            if (catTaskID) {
+                var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');
+                gr.addQuery('source_request', catTaskID);
+                gr.query();
+                if (gr.hasNext()) {
+                    result = true;
+                }
+            }
+        } catch (ex) {
+            ge.debug('checkStagingExists - Error ' + ex);
+            result = false;
+        }
+        return result;
+    },
+    similarMappingExists: function(mappingID) {
+        try {
+            var result = false;
+			gs.debug('similarMappingExists : Mapping ID found : ' + mappingID);				
+            if (mappingID) {
+                var gr = new GlideRecord('x_aetp_ae500_automationedge_mapping');
+                if (gr.get(mappingID)) {
+                    if (gr.is_catalog_automation == true) {
+						gs.debug('similarMappingExists : Catalog Item ID Found as ' + gr.getValue(catalog_item).toString());
+                        result = this.__findCatalogMappingExists(gr.catalog_item);
+                    } else {
+						gs.debug('similarMappingExists : Table Details found as ' + gr.trigger_table + ' - ' + gr.trigger_qualification);
+                        result = this.__findNonCatalogMappingExists(gr.trigger_table, gr.trigger_qualification);
+                    }
+                }
+            }
+        } catch (ex) {
+            gs.debug('checkStagingExists - Error ' + ex);
+			result = false;
+        }
+        return result;
+    },
+    __findCatalogMappingExists: function(catItemID) {
+        var result = false;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_mapping');
+        gr.addQuery('catalog_item', catItemID);
+        gr.addQuery('is_catalog_automation', true);
+		gr.addQuery('active', true);
+        gr.query();
+        if (gr.hasNext())
+            result = true;
+        return result;
+    },
+    __findNonCatalogMappingExists: function(table, qual) {
+        var result = false;
+        var gr = new GlideRecord('x_aetp_ae500_automationedge_mapping');
+        gr.addQuery('trigger_table', table);
+        gr.addQuery('trigger_qualification', qual);
+        gr.addQuery('is_catalog_automation', false);
+		gr.addQuery('active', true);
+        gr.query();
+        if (gr.hasNext())
+            result = true;
+        return result;
+    },
+    type: 'AutomationEdgeIntegrationUtils'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-10 12:12:33</sys_created_on>
+        <sys_id>9cf656c0dbcab700717cfdb61d96199f</sys_id>
+        <sys_mod_count>184</sys_mod_count>
+        <sys_name>AutomationEdgeIntegrationUtils</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_include_9cf656c0dbcab700717cfdb61d96199f</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2022-04-05 03:40:46</sys_updated_on>
+    </sys_script_include>
+</record_update>

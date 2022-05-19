@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_script">
+    <sys_script action="INSERT_OR_UPDATE">
+        <abort_action>false</abort_action>
+        <access>package_private</access>
+        <action_delete>false</action_delete>
+        <action_insert>true</action_insert>
+        <action_query>false</action_query>
+        <action_update>true</action_update>
+        <active>true</active>
+        <add_message>false</add_message>
+        <advanced>true</advanced>
+        <change_fields>false</change_fields>
+        <client_callable>false</client_callable>
+        <collection>sc_task</collection>
+        <condition/>
+        <description/>
+        <execute_function>false</execute_function>
+        <filter_condition table="sc_task">stateCHANGESTO2^x_aetp_ae500_automated=true^EQ<item display_value="Work in Progress" endquery="false" field="state" goto="false" newquery="false" operator="CHANGESTO" or="false" value="2"/>
+            <item endquery="false" field="x_aetp_ae500_automated" goto="false" newquery="false" operator="=" or="false" value="true"/>
+            <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
+        </filter_condition>
+        <is_rest>false</is_rest>
+        <message/>
+        <name>Create Staging Request</name>
+        <order>400</order>
+        <priority>100</priority>
+        <rest_method/>
+        <rest_method_text/>
+        <rest_service/>
+        <rest_service_text/>
+        <rest_variables/>
+        <role_conditions/>
+        <script><![CDATA[(function executeRule(current, previous /*null when async*/ ) {
+    var logPrefix = 'AETP Create Staging Request : ' + current.request_item.number;
+    try {
+        var stagingExists = new AutomationEdgeIntegrationUtils().checkStagingExists(current.sys_id);
+        if (!stagingExists) {
+            gs.debug(logPrefix + ' Execution Started...');
+            if (current.x_aetp_ae500_automationedge_mapping) {
+                gs.debug(logPrefix + ' Proceeding with Staging Request Creation...');
+                var grNewStg = new GlideRecord('x_aetp_ae500_automationedge_staging');
+                grNewStg.initialize();
+                grNewStg.automationedge_call_payload = current.x_aetp_ae500_automationedge_mapping;
+                var jsonObj = JSON.parse(grNewStg.automationedge_call_payload);
+                var wfName = jsonObj.workflowName;
+                grNewStg.automationedge_mapping = current.x_aetp_ae500_automation_task_template.parent_mapping;
+                grNewStg.automation_task_template = current.x_aetp_ae500_automation_task_template;
+                grNewStg.automationedge_workflow_name = wfName;
+                grNewStg.source_parent_request_id = current.request_item.request.number;
+                grNewStg.source_table = 'sc_task';
+                grNewStg.source_request = current.sys_id;
+                grNewStg.automationedge_server = current.x_aetp_ae500_automation_task_template.automationedge_server;
+                grNewStg.automationedge_server_url = current.x_aetp_ae500_automation_task_template.automationedge_server.server_url;
+                grNewStg.is_synchronous = current.x_aetp_ae500_automation_task_template.is_synchronous;
+                grNewStg.staging_request_status = 'New';
+                var recID = grNewStg.insert();
+                gs.debug(logPrefix + ' Staging Request Created : ' + recID);
+            }
+        }
+    } catch (e) {
+        gs.error('EXCEPTION RAISED : ' + logPrefix + e);
+    }
+})(current, previous);]]></script>
+        <sys_class_name>sys_script</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-07-31 07:25:24</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>8fe20868db43fb00b57aff971d961980</sys_id>
+        <sys_mod_count>18</sys_mod_count>
+        <sys_name>Create Staging Request</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_script_8fe20868db43fb00b57aff971d961980</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2022-04-05 03:00:52</sys_updated_on>
+        <template/>
+        <when>after</when>
+    </sys_script>
+    <sys_translated_text action="delete_multiple" query="documentkey=8fe20868db43fb00b57aff971d961980"/>
+</record_update>

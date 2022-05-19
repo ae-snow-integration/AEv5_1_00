@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ws_operation">
+    <sys_ws_operation action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <consumes>application/json</consumes>
+        <consumes_customized>false</consumes_customized>
+        <default_operation_uri/>
+        <enforce_acl>4415e4ecdb904050b57aff971d961995</enforce_acl>
+        <http_method>GET</http_method>
+        <name>GetNewRequests</name>
+        <operation_script><![CDATA[(function process(/*RESTAPIRequest*/ request, /*RESTAPIResponse*/ response) {
+	var logger = true;
+	var aeRequests, newRequests = [] , writer ;
+	var parms = request.queryParams;
+	var orgCodes = parms.orgCodes;
+	if(orgCodes){
+		if(logger){
+			gs.debug('AutomationEdgeRequests API : GetNewRequests : Query Parameter Value : ' + orgCodes);
+		}
+		var strQuery = 'staging_request_status=New^is_synchronous!=true^organization_codeIN' + orgCodes;
+		var grGnr = new GlideRecord('x_aetp_ae500_automationedge_staging');
+		grGnr.addEncodedQuery(strQuery);
+		grGnr.query();
+		if(logger){
+			gs.debug('AutomationEdgeRequests API : GetNewRequests : Requests Retrieved : ' + grGnr.getRowCount());
+		}
+		if(grGnr.hasNext()){
+			while(grGnr.next()){
+				aeRequests = grGnr.getValue('automationedge_call_payload');
+				newRequests.push(JSON.parse(aeRequests));
+			}
+			response.setStatus(200);
+			if(logger){
+				gs.debug('AutomationEdgeRequests API : GetNewRequests : Status Set : ' + '200');
+			}
+			if(logger){
+				gs.debug('AutomationEdgeRequests API : GetNewRequests : Payload retrieved : ' + newRequests);
+			}
+		}else{
+			response.setStatus(204);
+			if(logger){
+				gs.debug('AutomationEdgeRequests API : GetNewRequests : Status Set : ' + '204 : No Requests to Send');
+			}
+		}
+	}else{
+		response.setStatus(400);
+		if(logger){
+			gs.debug('AutomationEdgeRequests API : GetNewRequests : Status Set : ' + '400 : Query parameter value missing');
+		}
+		var missing = JSON.parse('{"response":"Query parameter value missing"}');
+			newRequests.push(missing);
+		}
+		response.setContentType('application/json');
+		writer = response.getStreamWriter();
+		if(logger){
+			gs.debug('AutomationEdgeRequests API : GetNewRequests : Payloads Embedded as : ' + JSON.stringify(newRequests));
+		}
+		writer.writeString(JSON.stringify(newRequests));
+	})(request, response);]]></operation_script>
+        <operation_uri>/api/x_aetp_ae500/automationedge_requests</operation_uri>
+        <produces>application/json</produces>
+        <produces_customized>false</produces_customized>
+        <relative_path>/</relative_path>
+        <request_example/>
+        <requires_acl_authorization>true</requires_acl_authorization>
+        <requires_authentication>true</requires_authentication>
+        <requires_snc_internal_role>true</requires_snc_internal_role>
+        <short_description/>
+        <sys_class_name>sys_ws_operation</sys_class_name>
+        <sys_created_by>adarsh.sharma</sys_created_by>
+        <sys_created_on>2019-06-18 12:51:33</sys_created_on>
+        <sys_id>d6f07b6adb0efb00b57aff971d961934</sys_id>
+        <sys_mod_count>14</sys_mod_count>
+        <sys_name>GetNewRequests</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_ws_operation_d6f07b6adb0efb00b57aff971d961934</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2022-04-05 03:21:40</sys_updated_on>
+        <web_service_definition display_value="AutomationEdge Requests">16a0b3aadb0efb00b57aff971d961997</web_service_definition>
+        <web_service_version/>
+    </sys_ws_operation>
+</record_update>
