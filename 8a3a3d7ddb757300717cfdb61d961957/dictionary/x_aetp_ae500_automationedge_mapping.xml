@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element label="AutomationEdge Mapping" max_length="40" name="x_aetp_ae500_automationedge_mapping" sizeclass="11" type="collection">
+    <element label="AutomationEdge Mapping" max_length="40" name="x_aetp_ae500_automationedge_mapping" sizeclass="12" type="collection">
         <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
         <element dependent="category" dependent_on_field="category" label="Catalog Item" max_length="32" name="catalog_item" reference="sc_cat_item" type="reference" use_dependent_field="true"/>
         <element dependent="service_catalog" dependent_on_field="service_catalog" label="Category" max_length="32" name="category" reference="sc_category" type="reference" use_dependent_field="true"/>
