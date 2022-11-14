@@ -44,15 +44,12 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>475b672d1b993810e4546395604bcb35</sys_id>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>Validate Table Automation Mappings</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_475b672d1b993810e4546395604bcb35</sys_update_name>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-07-12 11:53:55</sys_updated_on>
         <template/>
         <when>before</when>
     </sys_script>

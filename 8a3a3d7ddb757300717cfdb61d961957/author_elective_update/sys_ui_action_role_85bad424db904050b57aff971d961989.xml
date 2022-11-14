@@ -65,7 +65,6 @@
         <sys_db_object display_value="" name="sys_ui_action_role">sys_ui_action_role</sys_db_object>
         <sys_id>127a8359e2d44b878679b58c782bc911</sys_id>
         <sys_metadata>85bad424db904050b57aff971d961989</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>Create AutomationEdge Mapping.x_aetp_ae500.automationedge_admin</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -74,7 +73,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_ui_action_role_85bad424db904050b57aff971d961989</sys_update_name>
         <sys_update_version display_value="sys_ui_action_role_85bad424db904050b57aff971d961989">1c86ca231b636410e4546395604bcbe8</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-30 15:54:32</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

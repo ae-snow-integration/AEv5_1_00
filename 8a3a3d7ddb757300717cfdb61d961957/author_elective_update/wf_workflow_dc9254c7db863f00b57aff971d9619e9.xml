@@ -1453,14 +1453,13 @@ var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
         <update_guid_history>c028acf6633434d0f2659249c578910f:-74974141,4016ae4fb3ab60d047be62bcb4a27f10:883618841,dc63268b87ab60d05a253014e8875b15:1962490728,388d928342ab60d06130e3fb9d80cc38:-373542185,806cd60361ab60d00ca0fb3a49f3a914:-803010874,6e1a164f616b60d02668c6545b08a30f:23614821,a405d287326b60d0e324e8dc3e9c38fe:1585404595,efb396075b6b60d08f2194b37f44dcd3:1462589867,8908e635d2ea1450398887d0c87d3713:883618841,f57560ad85429c10411cdf389b75f40d:785663198,26f69c21f6429c1047463ac4f7f32b4b:-1767815134,01b8e104619d54504ec12dff9957c7dc:1687165774,4d11365eb8984010ef94153b35e81edd:0,771aef9519fb7300cef45023fac67d93:993761899,9a16a21106bb73009586c25f82158bce:1718770118,eaacfc650ca3fb0007a44b4cefe641a0:242300855,bb16f4a1f1a3fb003789d3ab33c2bc39:1979337300,5d1e6c6d1263fb00e064e209c98d6789:134596982,3f3ce82d3d63fb001a6772b8223b99e5:1864041670,29cba42d2f63fb00f9456bce5cfc0289:1323052157,3a0c4ca95f23fb00d5f6306323f856fe:-414873846,82e94469c323fb006d3256f0d87c82ee:-1242105552,f66b663b575bf7006901078447ce420e:2108119537,2f1c84c7269b770042185fb393142971:-1332301366,43f08c03f29b7700d959e0177a226fc5:-1761415940,e1868e2361636410f2bac44a38d0c17f:2062068746</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="AutomationEdge Integration - Synchronous Execution">34f1be461b493c90e4546395604bcbad</sys_audit_delete>
+        <sys_audit_delete display_value="">34f1be461b493c90e4546395604bcbad</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>dev.sharmaa</sys_created_by>
         <sys_created_on>2021-07-01 10:40:02</sys_created_on>
         <sys_db_object display_value="" name="wf_workflow">wf_workflow</sys_db_object>
         <sys_id>721de952c17d455abbe0a7d377d090f9</sys_id>
         <sys_metadata>dc9254c7db863f00b57aff971d9619e9</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>AutomationEdge Integration - Synchronous Execution</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -1469,7 +1468,5 @@ var gr = new GlideRecord('x_aetp_ae500_automationedge_staging');&amp;#13;
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>wf_workflow_dc9254c7db863f00b57aff971d9619e9</sys_update_name>
         <sys_update_version display_value="wf_workflow_dc9254c7db863f00b57aff971d9619e9">4828acf61b3434d01749ed34604bcb0f</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-07-01 10:40:02</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

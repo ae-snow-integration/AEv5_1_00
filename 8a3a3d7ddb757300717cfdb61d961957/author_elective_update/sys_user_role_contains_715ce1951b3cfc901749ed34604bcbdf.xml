@@ -48,7 +48,6 @@
         <sys_db_object display_value="" name="sys_user_role_contains">sys_user_role_contains</sys_db_object>
         <sys_id>0c59b51a6f1641048c0a9f063e21a4d1</sys_id>
         <sys_metadata>715ce1951b3cfc901749ed34604bcbdf</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>catalog.x_aetp_ae500.automationedge_admin</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -57,7 +56,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_user_role_contains_715ce1951b3cfc901749ed34604bcbdf</sys_update_name>
         <sys_update_version display_value="sys_user_role_contains_715ce1951b3cfc901749ed34604bcbdf">025c61d51b3cfc901749ed34604bcbf1</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-17 08:01:16</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

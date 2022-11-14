@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_category">
+    <sc_cat_item_category action="INSERT_OR_UPDATE">
+        <sc_cat_item display_value="WF_DemoRP">61b1fcb51bcf1510e4546395604bcbe1</sc_cat_item>
+        <sc_category display_value="WF_Demo_Test">6f2138b51bcf1510e4546395604bcb98</sc_category>
+        <sys_class_name>sc_cat_item_category</sys_class_name>
+        <sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by>
+        <sys_created_on>2022-11-09 09:12:41</sys_created_on>
+        <sys_id>a18230391bcf1510e4546395604bcbdd</sys_id>
+        <sys_name>WF_Demo_Test.WF_DemoRP</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sc_cat_item_category_a18230391bcf1510e4546395604bcbdd</sys_update_name>
+    </sc_cat_item_category>
+</record_update>

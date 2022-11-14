@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module">
+    <sys_app_module action="DELETE">
+        <active>true</active>
+        <application display_value="System Archiving">7dd7f40237211000dada8cdabebe5dc8</application>
+        <assessment/>
+        <device_type/>
+        <filter/>
+        <hint/>
+        <homepage/>
+        <image/>
+        <link_type>LIST</link_type>
+        <map_page/>
+        <mobile_title/>
+        <mobile_view_name>Mobile</mobile_view_name>
+        <name>ar_x_aetp_ae500_automationedge_staging</name>
+        <order>1108</order>
+        <override_menu_roles>false</override_menu_roles>
+        <query/>
+        <report/>
+        <roles/>
+        <sys_class_name>sys_app_module</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-02 08:04:26</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>27e71f561b857c90e4546395604bcb52</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Archive AutomationEdge Staging</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_app_module_27e71f561b857c90e4546395604bcb52</sys_update_name>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-07-02 08:04:26</sys_updated_on>
+        <timeline_page/>
+        <title>Archive AutomationEdge Staging</title>
+        <uncancelable>false</uncancelable>
+        <view_name/>
+        <window_name/>
+    </sys_app_module>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_app_module_27e71f561b857c90e4546395604bcb52</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_app_module"><sys_app_module action="INSERT_OR_UPDATE"><active>true</active><application display_value="System Archiving">7dd7f40237211000dada8cdabebe5dc8</application><assessment/><device_type/><filter/><hint/><homepage/><image/><link_type>LIST</link_type><map_page/><mobile_title/><mobile_view_name>Mobile</mobile_view_name><name>ar_x_aetp_ae500_automationedge_staging</name><order>1108</order><override_menu_roles>false</override_menu_roles><query/><report/><roles/><sys_class_name>sys_app_module</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-07-02 08:04:26</sys_created_on><sys_domain>global</sys_domain><sys_domain_path>/</sys_domain_path><sys_id>27e71f561b857c90e4546395604bcb52</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Archive AutomationEdge Staging</sys_name><sys_overrides/><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_app_module_27e71f561b857c90e4546395604bcb52</sys_update_name><sys_updated_by>dev.sharmaa</sys_updated_by><sys_updated_on>2021-07-02 08:04:26</sys_updated_on><timeline_page/><title>Archive AutomationEdge Staging</title><uncancelable>false</uncancelable><view_name/><window_name/></sys_app_module></record_update>]]></payload>
+        <payload_hash>1708552269</payload_hash>
+        <record_name>Archive AutomationEdge Staging</record_name>
+        <reverted_from/>
+        <source>c5eb17121b2320101749ed34604bcbc6</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2021-04-18 18:47:35</sys_created_on>
+        <sys_id>6aa817961b857c90e4546395604bcb48</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>178e64f39580000000</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2021-07-13 17:16:34</sys_updated_on>
+        <type>Module</type>
+        <update_guid>2aa81796de857c9065cc72b69a74a248</update_guid>
+        <update_guid_history>2aa81796de857c9065cc72b69a74a248:1708552269</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="">2ea817961b857c90e4546395604bcb4d</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-02 08:07:39</sys_created_on>
+        <sys_db_object display_value="" name="sys_app_module">sys_app_module</sys_db_object>
+        <sys_id>17ae53b99dbd43fca49c2b1a2e1bf179</sys_id>
+        <sys_metadata>27e71f561b857c90e4546395604bcb52</sys_metadata>
+        <sys_name>Archive AutomationEdge Staging</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_app_module_27e71f561b857c90e4546395604bcb52</sys_update_name>
+        <sys_update_version display_value="sys_app_module_27e71f561b857c90e4546395604bcb52">6aa817961b857c90e4546395604bcb48</sys_update_version>
+    </sys_metadata_delete>
+</record_update>

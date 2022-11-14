@@ -6,7 +6,6 @@
         <annotation/>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
-        <compiler_build>glide-rome-06-23-2021__patch4-11-17-2021_12-08-2021_0100.zip</compiler_build>
         <copied_from/>
         <copied_from_name/>
         <description/>
@@ -16,6 +15,7 @@
         <name>Catalog Automation</name>
         <natlang/>
         <outputs/>
+        <pre_compiled>false</pre_compiled>
         <remote_trigger_id>039d6d191b3cfc901749ed34604bcbf0</remote_trigger_id>
         <run_as>system</run_as>
         <run_with_roles/>
@@ -29,15 +29,12 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>d41054cd1bb8bc901749ed34604bcb89</sys_id>
-        <sys_mod_count>83</sys_mod_count>
         <sys_name>Catalog Automation</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_hub_flow_d41054cd1bb8bc901749ed34604bcb89</sys_update_name>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:58:35</sys_updated_on>
         <type>flow</type>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=d41054cd1bb8bc901749ed34604bcb89"/>
@@ -59,6 +56,7 @@
         <sys_updated_by>dev.punekara</sys_updated_by>
         <sys_updated_on>2021-06-17 04:42:26</sys_updated_on>
     </sys_flow_catalog_trigger>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=d41054cd1bb8bc901749ed34604bcb89"/>
     <sys_hub_trigger_instance action="delete_multiple" query="flow=d41054cd1bb8bc901749ed34604bcb89^sys_idNOT INf0655cc11bf8bc901749ed34604bcbaf"/>
     <sys_hub_trigger_instance action="INSERT_OR_UPDATE">
         <comment/>
@@ -79,6 +77,7 @@
         <trigger_type>service_catalog</trigger_type>
     </sys_hub_trigger_instance>
     <sys_variable_value action="delete_multiple" query="document_key=f0655cc11bf8bc901749ed34604bcbaf"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=d41054cd1bb8bc901749ed34604bcb89"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=d41054cd1bb8bc901749ed34604bcb89^sys_idNOT INd01054cd1bb8bc901749ed34604bcb8a"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
         <id>d41054cd1bb8bc901749ed34604bcb89</id>
@@ -91,6 +90,7 @@
         <sys_updated_by>dev.punekara</sys_updated_by>
         <sys_updated_on>2021-06-15 10:03:07</sys_updated_on>
     </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d01054cd1bb8bc901749ed34604bcb8a"/>
     <sys_hub_flow_input action="delete_multiple" query="model=d41054cd1bb8bc901749ed34604bcb89^sys_idNOT INf4655cc11bf8bc901749ed34604bcb9e,f8655cc11bf8bc901749ed34604bcba4"/>
     <sys_hub_flow_input action="INSERT_OR_UPDATE">
         <active>true</active>
@@ -123,6 +123,7 @@
         <element>request_item</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -169,6 +170,7 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
@@ -204,6 +206,7 @@
         <element>table_name</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -250,10 +253,13 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_flow_input>
+    <sys_hub_flow_output action="delete_multiple" query="model=d41054cd1bb8bc901749ed34604bcb89"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=d41054cd1bb8bc901749ed34604bcb89"/>
     <sys_hub_action_instance action="delete_multiple" query="flow=d41054cd1bb8bc901749ed34604bcb89^sys_idNOT IN148318ce1b707090e4546395604bcbca,9b461c051bf8bc901749ed34604bcb8e,b0659cc11bf8bc901749ed34604bcb00,dc8318ce1b707090e4546395604bcbd3,e6a6e4bb1b284d10e4546395604bcb42,f0655cc11bf8bc901749ed34604bcbeb"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
@@ -261,7 +267,6 @@
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
         <action_type_parent/>
         <comment/>
-        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">d41054cd1bb8bc901749ed34604bcb89</flow>
         <order>14</order>
@@ -270,10 +275,10 @@
         <sys_created_by>dev.punekara</sys_created_by>
         <sys_created_on>2021-06-18 12:52:04</sys_created_on>
         <sys_id>148318ce1b707090e4546395604bcbca</sys_id>
-        <sys_mod_count>116</sys_mod_count>
+        <sys_mod_count>118</sys_mod_count>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:59:15</sys_updated_on>
+        <sys_updated_on>2022-06-16 11:59:34</sys_updated_on>
         <ui_id>0e802249-d391-40a6-b553-fef0fa73b46c</ui_id>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=148318ce1b707090e4546395604bcbca"/>
@@ -342,13 +347,14 @@
         <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=148318ce1b707090e4546395604bcbca"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=148318ce1b707090e4546395604bcbca"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
         <action_type_parent/>
         <comment/>
-        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">d41054cd1bb8bc901749ed34604bcb89</flow>
         <order>9</order>
@@ -357,10 +363,10 @@
         <sys_created_by>dev.punekara</sys_created_by>
         <sys_created_on>2021-06-15 10:30:22</sys_created_on>
         <sys_id>9b461c051bf8bc901749ed34604bcb8e</sys_id>
-        <sys_mod_count>200</sys_mod_count>
+        <sys_mod_count>202</sys_mod_count>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:59:15</sys_updated_on>
+        <sys_updated_on>2022-06-16 11:59:34</sys_updated_on>
         <ui_id>926e01cb-a831-4099-b399-8af9e2064e49</ui_id>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=9b461c051bf8bc901749ed34604bcb8e"/>
@@ -403,13 +409,14 @@
         <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9b461c051bf8bc901749ed34604bcb8e"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9b461c051bf8bc901749ed34604bcb8e"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
         <action_type_parent/>
         <comment/>
-        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">d41054cd1bb8bc901749ed34604bcb89</flow>
         <order>5</order>
@@ -418,10 +425,10 @@
         <sys_created_by>dev.punekara</sys_created_by>
         <sys_created_on>2021-06-15 10:26:23</sys_created_on>
         <sys_id>b0659cc11bf8bc901749ed34604bcb00</sys_id>
-        <sys_mod_count>202</sys_mod_count>
+        <sys_mod_count>204</sys_mod_count>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:59:15</sys_updated_on>
+        <sys_updated_on>2022-06-16 11:59:34</sys_updated_on>
         <ui_id>dd832167-2392-4463-aff1-696a8d981c09</ui_id>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=b0659cc11bf8bc901749ed34604bcb00"/>
@@ -464,13 +471,14 @@
         <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b0659cc11bf8bc901749ed34604bcb00"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b0659cc11bf8bc901749ed34604bcb00"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
         <action_type_parent/>
         <comment/>
-        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">d41054cd1bb8bc901749ed34604bcb89</flow>
         <order>15</order>
@@ -479,10 +487,10 @@
         <sys_created_by>dev.punekara</sys_created_by>
         <sys_created_on>2021-06-18 12:52:04</sys_created_on>
         <sys_id>dc8318ce1b707090e4546395604bcbd3</sys_id>
-        <sys_mod_count>116</sys_mod_count>
+        <sys_mod_count>118</sys_mod_count>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:59:15</sys_updated_on>
+        <sys_updated_on>2022-06-16 11:59:34</sys_updated_on>
         <ui_id>e36a88ca-d4f9-4c78-a5b9-c0570b92492a</ui_id>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=dc8318ce1b707090e4546395604bcbd3"/>
@@ -578,13 +586,13 @@
         <sys_updated_by>dev.sharmaa</sys_updated_by>
         <sys_updated_on>2021-12-14 16:25:19</sys_updated_on>
     </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=dc8318ce1b707090e4546395604bcbd3"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
         <action_type_parent/>
         <comment/>
-        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">d41054cd1bb8bc901749ed34604bcb89</flow>
         <order>19</order>
@@ -593,10 +601,10 @@
         <sys_created_by>dev.sharmaa</sys_created_by>
         <sys_created_on>2021-12-27 10:40:36</sys_created_on>
         <sys_id>e6a6e4bb1b284d10e4546395604bcb42</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:59:15</sys_updated_on>
+        <sys_updated_on>2022-06-16 11:59:34</sys_updated_on>
         <ui_id>45a2fd8c-a5a0-4869-ba40-d71f343988b4</ui_id>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=e6a6e4bb1b284d10e4546395604bcb42"/>
@@ -665,13 +673,14 @@
         <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=e6a6e4bb1b284d10e4546395604bcb42"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=e6a6e4bb1b284d10e4546395604bcb42"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
         <action_type_parent/>
         <comment/>
-        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">d41054cd1bb8bc901749ed34604bcb89</flow>
         <order>1</order>
@@ -680,10 +689,10 @@
         <sys_created_by>dev.punekara</sys_created_by>
         <sys_created_on>2021-06-15 10:26:22</sys_created_on>
         <sys_id>f0655cc11bf8bc901749ed34604bcbeb</sys_id>
-        <sys_mod_count>202</sys_mod_count>
+        <sys_mod_count>204</sys_mod_count>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_updated_by>system</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:59:15</sys_updated_on>
+        <sys_updated_on>2022-06-16 11:59:34</sys_updated_on>
         <ui_id>0dbc80ca-de80-4d20-a701-6388259f706e</ui_id>
     </sys_hub_action_instance>
     <sys_variable_value action="delete_multiple" query="document_key=f0655cc11bf8bc901749ed34604bcbeb"/>
@@ -726,6 +735,8 @@
         <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f0655cc11bf8bc901749ed34604bcbeb"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=f0655cc11bf8bc901749ed34604bcbeb"/>
     <sys_hub_sub_flow_instance action="delete_multiple" query="flow=d41054cd1bb8bc901749ed34604bcb89^sys_idNOT IN1798dc851bf8bc901749ed34604bcbde,c1659cc11bf8bc901749ed34604bcb06"/>
     <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
         <comment/>
@@ -813,18 +824,6 @@
         <table>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</table>
         <value/>
     </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>wait_for_completion</field>
-        <id>1798dc851bf8bc901749ed34604bcbde</id>
-        <sys_created_by>dev.punekara</sys_created_by>
-        <sys_created_on>2021-06-15 10:40:28</sys_created_on>
-        <sys_id>1b98dc851bf8bc901749ed34604bcbef</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>dev.punekara</sys_updated_by>
-        <sys_updated_on>2021-06-15 10:40:28</sys_updated_on>
-        <table>var__m_sys_hub_sub_flow_instance_inputs_1798dc851bf8bc901749ed34604bcbde</table>
-        <value/>
-    </sys_element_mapping>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_sub_flow_instance_inputs_1798dc851bf8bc901749ed34604bcbde^id=1798dc851bf8bc901749ed34604bcbde"/>
     <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=1798dc851bf8bc901749ed34604bcbde^sys_idNOT INd398dc851bf8bc901749ed34604bcbdf"/>
     <sys_hub_sub_flow_instance_inputs action="INSERT_OR_UPDATE">
@@ -858,6 +857,7 @@
         <element>wait_for_completion</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -904,10 +904,12 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_sub_flow_instance_inputs>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1798dc851bf8bc901749ed34604bcbde"/>
     <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
         <comment/>
         <display_text/>
@@ -968,18 +970,6 @@
         <table>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</table>
         <value>{{Service Catalog_1.request_item.sys_id}}</value>
     </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>wait_for_completion</field>
-        <id>c1659cc11bf8bc901749ed34604bcb06</id>
-        <sys_created_by>dev.punekara</sys_created_by>
-        <sys_created_on>2021-06-15 10:26:23</sys_created_on>
-        <sys_id>c5659cc11bf8bc901749ed34604bcb36</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>dev.punekara</sys_updated_by>
-        <sys_updated_on>2021-06-15 10:26:23</sys_updated_on>
-        <table>var__m_sys_hub_sub_flow_instance_inputs_c1659cc11bf8bc901749ed34604bcb06</table>
-        <value/>
-    </sys_element_mapping>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_sub_flow_instance_inputs_c1659cc11bf8bc901749ed34604bcb06^id=c1659cc11bf8bc901749ed34604bcb06"/>
     <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=c1659cc11bf8bc901749ed34604bcb06^sys_idNOT IN4d659cc11bf8bc901749ed34604bcb07"/>
     <sys_hub_sub_flow_instance_inputs action="INSERT_OR_UPDATE">
@@ -1013,6 +1003,7 @@
         <element>wait_for_completion</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -1059,10 +1050,12 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_sub_flow_instance_inputs>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c1659cc11bf8bc901749ed34604bcb06"/>
     <sys_hub_flow_logic action="delete_multiple" query="flow=d41054cd1bb8bc901749ed34604bcb89^sys_idNOT IN01659cc11bf8bc901749ed34604bcb03,13461c051bf8bc901749ed34604bcb83,1798dc851bf8bc901749ed34604bcbdb,3c655cc11bf8bc901749ed34604bcbf3,444edc0d1bf8bc901749ed34604bcbe4,4da5ec3b1b284d10e4546395604bcbcf,52a6a4bb1b284d10e4546395604bcbc2,62a6e4bb1b284d10e4546395604bcb39,78655cc11bf8bc901749ed34604bcbf7,d398dc851bf8bc901749ed34604bcbd8,f4655cc11bf8bc901749ed34604bcbef"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">49659cc11bf8bc901749ed34604bcb02</block>
@@ -1109,6 +1102,8 @@
         <table>var__m_sys_hub_flow_logic_input_098e1dc5c3e232002841b63b12d3ae33</table>
         <value>{{dd832167-2392-4463-aff1-696a8d981c09.Records}}</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=01659cc11bf8bc901749ed34604bcb03"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=01659cc11bf8bc901749ed34604bcb03"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">5b461c051bf8bc901749ed34604bcb82</block>
         <comment/>
@@ -1154,6 +1149,8 @@
         <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
         <value>{{flow_variable.has_sequential_flow}}=true</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=13461c051bf8bc901749ed34604bcb83"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=13461c051bf8bc901749ed34604bcb83"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">5f98dc851bf8bc901749ed34604bcbda</block>
         <comment/>
@@ -1213,6 +1210,8 @@
         <table>var__m_sys_hub_flow_logic_input_eaeb040687210300e6c2c88fc0e3ec89</table>
         <value>{{d27a9b31-3cf8-4069-95c2-0365ae3f8573.next_task}}= ^{{d27a9b31-3cf8-4069-95c2-0365ae3f8573.task_available}}=false</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=1798dc851bf8bc901749ed34604bcbdb"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1798dc851bf8bc901749ed34604bcbdb"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">74655cc11bf8bc901749ed34604bcbf3</block>
         <comment/>
@@ -1271,6 +1270,8 @@
         <table>var__m_sys_hub_flow_variable_d41054cd1bb8bc901749ed34604bcb89</table>
         <value>{{0dbc80ca-de80-4d20-a701-6388259f706e.Record.sequential_tasks}}</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=3c655cc11bf8bc901749ed34604bcbf3"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3c655cc11bf8bc901749ed34604bcbf3"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">884edc0d1bf8bc901749ed34604bcbe3</block>
         <comment/>
@@ -1327,6 +1328,8 @@
         <table>var__m_sys_hub_flow_variable_d41054cd1bb8bc901749ed34604bcb89</table>
         <value>{{d27a9b31-3cf8-4069-95c2-0365ae3f8573.next_task}}</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=444edc0d1bf8bc901749ed34604bcbe4"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=444edc0d1bf8bc901749ed34604bcbe4"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">c1a5ec3b1b284d10e4546395604bcbcf</block>
         <comment/>
@@ -1387,6 +1390,8 @@
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_variable_d41054cd1bb8bc901749ed34604bcb89^id=4da5ec3b1b284d10e4546395604bcbcf"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_fdb2541473031300b61e66476bf6a70e^id=4da5ec3b1b284d10e4546395604bcbcf"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=4da5ec3b1b284d10e4546395604bcbcf"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=4da5ec3b1b284d10e4546395604bcbcf"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">daa6a4bb1b284d10e4546395604bcbc1</block>
         <comment/>
@@ -1418,6 +1423,8 @@
     </sys_hub_flow_logic>
     <sys_variable_value action="delete_multiple" query="document_key=52a6a4bb1b284d10e4546395604bcbc2"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_variable_d41054cd1bb8bc901749ed34604bcb89^id=52a6a4bb1b284d10e4546395604bcbc2"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=52a6a4bb1b284d10e4546395604bcbc2"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=52a6a4bb1b284d10e4546395604bcbc2"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">eaa6e4bb1b284d10e4546395604bcb38</block>
         <comment/>
@@ -1478,6 +1485,8 @@
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_variable_d41054cd1bb8bc901749ed34604bcb89^id=62a6e4bb1b284d10e4546395604bcb39"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_35d60003e6022010a5e40cdd1254dd23^id=62a6e4bb1b284d10e4546395604bcb39"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=62a6e4bb1b284d10e4546395604bcb39"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=62a6e4bb1b284d10e4546395604bcb39"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">b0655cc11bf8bc901749ed34604bcbf7</block>
         <comment/>
@@ -1523,6 +1532,8 @@
         <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
         <value>{{flow_variable.has_sequential_flow}}=false</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=78655cc11bf8bc901749ed34604bcbf7"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=78655cc11bf8bc901749ed34604bcbf7"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">1f98dc851bf8bc901749ed34604bcbd7</block>
         <comment/>
@@ -1579,6 +1590,8 @@
         <table>var__m_sys_hub_flow_variable_d41054cd1bb8bc901749ed34604bcb89</table>
         <value>{{926e01cb-a831-4099-b399-8af9e2064e49.Record.sys_id}}</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=d398dc851bf8bc901749ed34604bcbd8"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d398dc851bf8bc901749ed34604bcbd8"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">3c655cc11bf8bc901749ed34604bcbee</block>
         <comment/>
@@ -1624,6 +1637,9 @@
         <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
         <value>{{0dbc80ca-de80-4d20-a701-6388259f706e.status}}=0</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=f4655cc11bf8bc901749ed34604bcbef"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=f4655cc11bf8bc901749ed34604bcbef"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=d41054cd1bb8bc901749ed34604bcb89"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=d41054cd1bb8bc901749ed34604bcb89^sys_idNOT IN70655cc11bf8bc901749ed34604bcbb1,f8655cc11bf8bc901749ed34604bcbc0,fe9ffb3d1b307090e4546395604bcb1a"/>
     <sys_hub_flow_variable action="INSERT_OR_UPDATE">
         <active>true</active>
@@ -1643,7 +1659,7 @@
         <column_label/>
         <comments/>
         <create_roles/>
-        <default_value/>
+        <default_value>false</default_value>
         <defaultsort/>
         <delete_roles/>
         <dependent/>
@@ -1656,6 +1672,7 @@
         <element>has_sequential_flow</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -1687,14 +1704,14 @@
         <sys_created_by>dev.punekara</sys_created_by>
         <sys_created_on>2021-06-15 10:26:22</sys_created_on>
         <sys_id>70655cc11bf8bc901749ed34604bcbb1</sys_id>
-        <sys_mod_count>46</sys_mod_count>
+        <sys_mod_count>47</sys_mod_count>
         <sys_name>Has Sequential Flow</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_hub_flow_variable_70655cc11bf8bc901749ed34604bcbb1</sys_update_name>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:58:34</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-16 12:07:38</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1702,6 +1719,7 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
@@ -1724,7 +1742,7 @@
         <column_label/>
         <comments/>
         <create_roles/>
-        <default_value/>
+        <default_value>false</default_value>
         <defaultsort/>
         <delete_roles/>
         <dependent/>
@@ -1737,6 +1755,7 @@
         <element>task_exists</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -1768,14 +1787,14 @@
         <sys_created_by>dev.punekara</sys_created_by>
         <sys_created_on>2021-06-15 10:26:22</sys_created_on>
         <sys_id>f8655cc11bf8bc901749ed34604bcbc0</sys_id>
-        <sys_mod_count>46</sys_mod_count>
+        <sys_mod_count>47</sys_mod_count>
         <sys_name>Task Exists</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_hub_flow_variable_f8655cc11bf8bc901749ed34604bcbc0</sys_update_name>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-12-27 10:58:34</sys_updated_on>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2022-06-16 12:07:39</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1783,6 +1802,7 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
@@ -1818,6 +1838,7 @@
         <element>next_task</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -1864,6 +1885,7 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
@@ -1882,7 +1904,7 @@
         <sys_created_on>2021-06-15 10:26:22</sys_created_on>
         <sys_id>34655cc11bf8bc901749ed34604bcba3</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Request Item</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
@@ -1905,7 +1927,7 @@
         <sys_created_on>2021-06-15 10:26:22</sys_created_on>
         <sys_id>74655cc11bf8bc901749ed34604bcbac</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
@@ -1915,12 +1937,15 @@
         <url/>
         <url_target/>
     </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_d41054cd1bb8bc901749ed34604bcb89"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_d41054cd1bb8bc901749ed34604bcb89"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_d41054cd1bb8bc901749ed34604bcb89"/>
     <sys_flow_trigger_plan action="delete_multiple" query="plan_id=d41054cd1bb8bc901749ed34604bcb89^sys_idNOT IN4b9d6d191b3cfc901749ed34604bcbf0"/>
     <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
         <binding_strategy>com.snc.process_flow.engine.binding.RunAlways</binding_strategy>
         <plan>{"persistor":{"@class":".ChunkingPlanPersistor","table":"sys_flow_trigger_plan","id":"4b9d6d191b3cfc901749ed34604bcbf0","name":"plan","plan_signature":null}}</plan>
         <plan_id>d41054cd1bb8bc901749ed34604bcb89</plan_id>
-        <snapshot>5feaa8ff1b284d10e4546395604bcb92</snapshot>
+        <snapshot>c6902dfa1b889510848154e4604bcb99</snapshot>
         <sys_created_by>dev.punekara</sys_created_by>
         <sys_created_on>2021-06-16 11:30:18</sys_created_on>
         <sys_domain>global</sys_domain>
@@ -1933,6 +1958,7 @@
         <sys_updated_on>2021-12-27 10:58:34</sys_updated_on>
         <trigger display_value="">039d6d191b3cfc901749ed34604bcbf0</trigger>
     </sys_flow_trigger_plan>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=d41054cd1bb8bc901749ed34604bcb89"/>
     <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
         <access>public</access>
         <acls/>
@@ -1994,6 +2020,7 @@
         <trigger_type>service_catalog</trigger_type>
     </sys_hub_trigger_instance>
     <sys_variable_value action="delete_multiple" query="document_key=de9d2d191b3cfc901749ed34604bcbb0"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=0a9de9191b3cfc901749ed34604bcbc7"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=0a9de9191b3cfc901749ed34604bcbc7^sys_idNOT IN8a9de9191b3cfc901749ed34604bcbc8"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
         <id>0a9de9191b3cfc901749ed34604bcbc7</id>
@@ -2006,6 +2033,7 @@
         <sys_updated_by>dev.punekara</sys_updated_by>
         <sys_updated_on>2021-06-16 11:30:14</sys_updated_on>
     </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=8a9de9191b3cfc901749ed34604bcbc8"/>
     <sys_hub_flow_input action="delete_multiple" query="model=0a9de9191b3cfc901749ed34604bcbc7^sys_idNOT IN829de9191b3cfc901749ed34604bcbca,829de9191b3cfc901749ed34604bcbe8"/>
     <sys_hub_flow_input action="INSERT_OR_UPDATE">
         <active>true</active>
@@ -2038,6 +2066,7 @@
         <element>table_name</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -2084,6 +2113,7 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
@@ -2119,6 +2149,7 @@
         <element>request_item</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -2165,10 +2196,13 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_flow_input>
+    <sys_hub_flow_output action="delete_multiple" query="model=0a9de9191b3cfc901749ed34604bcbc7"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=0a9de9191b3cfc901749ed34604bcbc7"/>
     <sys_hub_action_instance action="delete_multiple" query="flow=0a9de9191b3cfc901749ed34604bcbc7^sys_idNOT IN129d2d191b3cfc901749ed34604bcb8f,1e9d2d191b3cfc901749ed34604bcba5,30b310021bb07090e4546395604bcb56,74c66cbb1b284d10e4546395604bcbcb,b4b310021bb07090e4546395604bcb4d,de9d2d191b3cfc901749ed34604bcbae"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
@@ -2176,7 +2210,6 @@
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
         <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
         <comment/>
-        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">0a9de9191b3cfc901749ed34604bcbc7</flow>
         <order>1</order>
@@ -2231,13 +2264,14 @@
         <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=129d2d191b3cfc901749ed34604bcb8f"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=129d2d191b3cfc901749ed34604bcb8f"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Look Up Records">43400a1587003300663ca1bb36cb0b4b</action_type>
         <action_type_parent display_value="Look Up Records">d1c56ec50b30030085c083eb37673a50</action_type_parent>
         <comment/>
-        <compiled_snapshot>43400a1587003300663ca1bb36cb0b4b</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">0a9de9191b3cfc901749ed34604bcbc7</flow>
         <order>5</order>
@@ -2292,13 +2326,14 @@
         <table>var__m_sys_hub_action_input_43400a1587003300663ca1bb36cb0b4b</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1e9d2d191b3cfc901749ed34604bcba5"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=1e9d2d191b3cfc901749ed34604bcba5"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Wait For Condition">89ce8a4187120010663ca1bb36cb0be3</action_type>
         <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
         <comment/>
-        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">0a9de9191b3cfc901749ed34604bcbc7</flow>
         <order>15</order>
@@ -2406,13 +2441,13 @@
         <sys_updated_by>dev.sharmaa</sys_updated_by>
         <sys_updated_on>2021-12-14 16:25:42</sys_updated_on>
     </sys_hub_input_scripts>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=30b310021bb07090e4546395604bcb56"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
         <comment/>
-        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">0a9de9191b3cfc901749ed34604bcbc7</flow>
         <order>19</order>
@@ -2493,13 +2528,14 @@
         <table>var__m_sys_hub_action_input_f9d01dd2c31332002841b63b12d3aea1</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=74c66cbb1b284d10e4546395604bcbcb"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=74c66cbb1b284d10e4546395604bcbcb"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
         <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
         <comment/>
-        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">0a9de9191b3cfc901749ed34604bcbc7</flow>
         <order>14</order>
@@ -2580,13 +2616,14 @@
         <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=b4b310021bb07090e4546395604bcb4d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=b4b310021bb07090e4546395604bcb4d"/>
     <sys_hub_action_instance action="INSERT_OR_UPDATE">
         <action_inputs/>
         <action_inputs/>
         <action_type display_value="Look Up Record">9d09f99587003300663ca1bb36cb0ba3</action_type>
         <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
         <comment/>
-        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Catalog Automation">0a9de9191b3cfc901749ed34604bcbc7</flow>
         <order>9</order>
@@ -2641,6 +2678,8 @@
         <table>var__m_sys_hub_action_input_9d09f99587003300663ca1bb36cb0ba3</table>
         <value/>
     </sys_element_mapping>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=de9d2d191b3cfc901749ed34604bcbae"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=de9d2d191b3cfc901749ed34604bcbae"/>
     <sys_hub_sub_flow_instance action="delete_multiple" query="flow=0a9de9191b3cfc901749ed34604bcbc7^sys_idNOT IN5a9d2d191b3cfc901749ed34604bcbb1,da9d2d191b3cfc901749ed34604bcbe0"/>
     <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
         <comment/>
@@ -2702,18 +2741,6 @@
         <table>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</table>
         <value>{{Service Catalog_1.request_item.sys_id}}</value>
     </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>wait_for_completion</field>
-        <id>5a9d2d191b3cfc901749ed34604bcbb1</id>
-        <sys_created_by>dev.punekara</sys_created_by>
-        <sys_created_on>2021-06-16 11:30:15</sys_created_on>
-        <sys_id>169d2d191b3cfc901749ed34604bcbe0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>dev.punekara</sys_updated_by>
-        <sys_updated_on>2021-06-16 11:30:15</sys_updated_on>
-        <table>var__m_sys_hub_sub_flow_instance_inputs_5a9d2d191b3cfc901749ed34604bcbb1</table>
-        <value/>
-    </sys_element_mapping>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_sub_flow_instance_inputs_5a9d2d191b3cfc901749ed34604bcbb1^id=5a9d2d191b3cfc901749ed34604bcbb1"/>
     <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=5a9d2d191b3cfc901749ed34604bcbb1^sys_idNOT IN1a9d2d191b3cfc901749ed34604bcbb2"/>
     <sys_hub_sub_flow_instance_inputs action="INSERT_OR_UPDATE">
@@ -2747,6 +2774,7 @@
         <element>wait_for_completion</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -2793,10 +2821,12 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_sub_flow_instance_inputs>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=5a9d2d191b3cfc901749ed34604bcbb1"/>
     <sys_hub_sub_flow_instance action="INSERT_OR_UPDATE">
         <comment/>
         <display_text/>
@@ -2883,18 +2913,6 @@
         <table>var__m_sys_hub_flow_input_525f888d1bb8bc901749ed34604bcbac</table>
         <value/>
     </sys_element_mapping>
-    <sys_element_mapping action="INSERT_OR_UPDATE">
-        <field>wait_for_completion</field>
-        <id>da9d2d191b3cfc901749ed34604bcbe0</id>
-        <sys_created_by>dev.punekara</sys_created_by>
-        <sys_created_on>2021-06-16 11:30:16</sys_created_on>
-        <sys_id>269d6d191b3cfc901749ed34604bcb07</sys_id>
-        <sys_mod_count>0</sys_mod_count>
-        <sys_updated_by>dev.punekara</sys_updated_by>
-        <sys_updated_on>2021-06-16 11:30:16</sys_updated_on>
-        <table>var__m_sys_hub_sub_flow_instance_inputs_da9d2d191b3cfc901749ed34604bcbe0</table>
-        <value/>
-    </sys_element_mapping>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_sub_flow_instance_inputs_da9d2d191b3cfc901749ed34604bcbe0^id=da9d2d191b3cfc901749ed34604bcbe0"/>
     <sys_hub_sub_flow_instance_inputs action="delete_multiple" query="model=da9d2d191b3cfc901749ed34604bcbe0^sys_idNOT IN969d2d191b3cfc901749ed34604bcbe1"/>
     <sys_hub_sub_flow_instance_inputs action="INSERT_OR_UPDATE">
@@ -2928,6 +2946,7 @@
         <element>wait_for_completion</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -2974,10 +2993,12 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
     </sys_hub_sub_flow_instance_inputs>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=da9d2d191b3cfc901749ed34604bcbe0"/>
     <sys_hub_flow_logic action="delete_multiple" query="flow=0a9de9191b3cfc901749ed34604bcbc7^sys_idNOT IN0a9d2d191b3cfc901749ed34604bcb3f,1e9d2d191b3cfc901749ed34604bcb48,3cc66cbb1b284d10e4546395604bcbcd,529d2d191b3cfc901749ed34604bcb63,869d2d191b3cfc901749ed34604bcb44,969d2d191b3cfc901749ed34604bcb6a,9a9d2d191b3cfc901749ed34604bcb5f,a6d5a47b1b284d10e4546395604bcb95,c9c6acbb1b284d10e4546395604bcb0b,d29d2d191b3cfc901749ed34604bcb4c,d29d2d191b3cfc901749ed34604bcb66"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">3c655cc11bf8bc901749ed34604bcbee</block>
@@ -3024,6 +3045,8 @@
         <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
         <value>{{0dbc80ca-de80-4d20-a701-6388259f706e.status}}=0</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=0a9d2d191b3cfc901749ed34604bcb3f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=0a9d2d191b3cfc901749ed34604bcb3f"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">b0655cc11bf8bc901749ed34604bcbf7</block>
         <comment/>
@@ -3069,6 +3092,8 @@
         <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
         <value>{{flow_variable.has_sequential_flow}}=false</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=1e9d2d191b3cfc901749ed34604bcb48"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=1e9d2d191b3cfc901749ed34604bcb48"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">daa6a4bb1b284d10e4546395604bcbc1</block>
         <comment/>
@@ -3100,6 +3125,8 @@
     </sys_hub_flow_logic>
     <sys_variable_value action="delete_multiple" query="document_key=3cc66cbb1b284d10e4546395604bcbcd"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_variable_0a9de9191b3cfc901749ed34604bcbc7^id=3cc66cbb1b284d10e4546395604bcbcd"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=3cc66cbb1b284d10e4546395604bcbcd"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=3cc66cbb1b284d10e4546395604bcbcd"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">1f98dc851bf8bc901749ed34604bcbd7</block>
         <comment/>
@@ -3156,6 +3183,8 @@
         <table>var__m_sys_hub_flow_variable_0a9de9191b3cfc901749ed34604bcbc7</table>
         <value>{{926e01cb-a831-4099-b399-8af9e2064e49.Record.sys_id}}</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=529d2d191b3cfc901749ed34604bcb63"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=529d2d191b3cfc901749ed34604bcb63"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">74655cc11bf8bc901749ed34604bcbf3</block>
         <comment/>
@@ -3214,6 +3243,8 @@
         <table>var__m_sys_hub_flow_variable_0a9de9191b3cfc901749ed34604bcbc7</table>
         <value>{{0dbc80ca-de80-4d20-a701-6388259f706e.Record.sequential_tasks}}</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=869d2d191b3cfc901749ed34604bcb44"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=869d2d191b3cfc901749ed34604bcb44"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">884edc0d1bf8bc901749ed34604bcbe3</block>
         <comment/>
@@ -3270,6 +3301,8 @@
         <table>var__m_sys_hub_flow_variable_0a9de9191b3cfc901749ed34604bcbc7</table>
         <value>{{d27a9b31-3cf8-4069-95c2-0365ae3f8573.next_task}}</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=969d2d191b3cfc901749ed34604bcb6a"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=969d2d191b3cfc901749ed34604bcb6a"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">5b461c051bf8bc901749ed34604bcb82</block>
         <comment/>
@@ -3315,6 +3348,8 @@
         <table>var__m_sys_hub_flow_logic_input_af4e1945c3e232002841b63b12d3ae3e</table>
         <value>{{flow_variable.has_sequential_flow}}=true</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=9a9d2d191b3cfc901749ed34604bcb5f"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=9a9d2d191b3cfc901749ed34604bcb5f"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">c1a5ec3b1b284d10e4546395604bcbcf</block>
         <comment/>
@@ -3375,6 +3410,8 @@
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_variable_0a9de9191b3cfc901749ed34604bcbc7^id=a6d5a47b1b284d10e4546395604bcb95"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_fdb2541473031300b61e66476bf6a70e^id=a6d5a47b1b284d10e4546395604bcb95"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=a6d5a47b1b284d10e4546395604bcb95"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=a6d5a47b1b284d10e4546395604bcb95"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">eaa6e4bb1b284d10e4546395604bcb38</block>
         <comment/>
@@ -3435,6 +3472,8 @@
     </sys_variable_value>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_variable_0a9de9191b3cfc901749ed34604bcbc7^id=c9c6acbb1b284d10e4546395604bcb0b"/>
     <sys_element_mapping action="delete_multiple" query="table=var__m_sys_hub_flow_logic_input_35d60003e6022010a5e40cdd1254dd23^id=c9c6acbb1b284d10e4546395604bcb0b"/>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=c9c6acbb1b284d10e4546395604bcb0b"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=c9c6acbb1b284d10e4546395604bcb0b"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">49659cc11bf8bc901749ed34604bcb02</block>
         <comment/>
@@ -3480,6 +3519,8 @@
         <table>var__m_sys_hub_flow_logic_input_098e1dc5c3e232002841b63b12d3ae33</table>
         <value>{{dd832167-2392-4463-aff1-696a8d981c09.Records}}</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=d29d2d191b3cfc901749ed34604bcb4c"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d29d2d191b3cfc901749ed34604bcb4c"/>
     <sys_hub_flow_logic action="INSERT_OR_UPDATE">
         <block display_value="">5f98dc851bf8bc901749ed34604bcbda</block>
         <comment/>
@@ -3525,6 +3566,9 @@
         <table>var__m_sys_hub_flow_logic_input_eaeb040687210300e6c2c88fc0e3ec89</table>
         <value>{{d27a9b31-3cf8-4069-95c2-0365ae3f8573.next_task}}= ^{{d27a9b31-3cf8-4069-95c2-0365ae3f8573.task_available}}=false</value>
     </sys_element_mapping>
+    <sys_hub_flow_logic_ext_input action="delete_multiple" query="model=d29d2d191b3cfc901749ed34604bcb66"/>
+    <sys_hub_input_scripts action="delete_multiple" query="instance=d29d2d191b3cfc901749ed34604bcb66"/>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=0a9de9191b3cfc901749ed34604bcbc7"/>
     <sys_hub_flow_variable action="delete_multiple" query="model=0a9de9191b3cfc901749ed34604bcbc7^sys_idNOT IN0a9d2d191b3cfc901749ed34604bcb2b,2d91888e1b307090e4546395604bcb68,8e9d2d191b3cfc901749ed34604bcb25"/>
     <sys_hub_flow_variable action="INSERT_OR_UPDATE">
         <active>true</active>
@@ -3557,6 +3601,7 @@
         <element>task_exists</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -3603,6 +3648,7 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
@@ -3638,6 +3684,7 @@
         <element>next_task</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -3684,6 +3731,7 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
@@ -3719,6 +3767,7 @@
         <element>has_sequential_flow</element>
         <element_reference>false</element_reference>
         <foreign_database/>
+        <formula/>
         <function_definition/>
         <function_field>false</function_field>
         <help/>
@@ -3765,6 +3814,7 @@
         <use_dynamic_default>false</use_dynamic_default>
         <use_reference_qualifier>simple</use_reference_qualifier>
         <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
         <widget/>
         <write_roles/>
         <xml_view>false</xml_view>
@@ -3783,7 +3833,7 @@
         <sys_created_on>2021-06-16 11:30:14</sys_created_on>
         <sys_id>0e9de9191b3cfc901749ed34604bcbe3</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Table Name</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
@@ -3806,7 +3856,7 @@
         <sys_created_on>2021-06-16 11:30:14</sys_created_on>
         <sys_id>c29de9191b3cfc901749ed34604bcbee</sys_id>
         <sys_mod_count>0</sys_mod_count>
-        <sys_name/>
+        <sys_name>Request Item</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
@@ -3816,8 +3866,12 @@
         <url/>
         <url_target/>
     </sys_documentation>
-    <sys_hub_flow action="update">
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_0a9de9191b3cfc901749ed34604bcbc7"/>
+    <sys_documentation action="delete_multiple" query="name=var__m_sys_hub_flow_output_0a9de9191b3cfc901749ed34604bcbc7"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_0a9de9191b3cfc901749ed34604bcbc7"/>
+    <sys_hub_flow action="UPDATE">
         <sys_id>d41054cd1bb8bc901749ed34604bcb89</sys_id>
         <latest_snapshot>0a9de9191b3cfc901749ed34604bcbc7</latest_snapshot>
+        <compiler_build>glide-rome-06-23-2021__patch7b-04-19-2022_04-26-2022_2245.zip</compiler_build>
     </sys_hub_flow>
 </record_update>

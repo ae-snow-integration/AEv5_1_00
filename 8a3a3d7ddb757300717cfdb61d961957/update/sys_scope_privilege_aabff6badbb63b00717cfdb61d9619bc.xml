@@ -7,14 +7,11 @@
         <sys_created_by>adarsh.sharma</sys_created_by>
         <sys_created_on>2019-07-26 10:40:56</sys_created_on>
         <sys_id>aabff6badbb63b00717cfdb61d9619bc</sys_id>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>sc_item_option_mtom</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_scope_privilege_aabff6badbb63b00717cfdb61d9619bc</sys_update_name>
-        <sys_updated_by>adarsh.sharma</sys_updated_by>
-        <sys_updated_on>2019-07-26 10:40:56</sys_updated_on>
         <target_name>sc_item_option_mtom</target_name>
         <target_scope display_value="Global">global</target_scope>
         <target_type>sys_db_object</target_type>

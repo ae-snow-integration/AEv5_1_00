@@ -92,7 +92,6 @@
         <sys_db_object display_value="" name="sys_script_client">sys_script_client</sys_db_object>
         <sys_id>36f39e696b7249ca8102c7a788bb6981</sys_id>
         <sys_metadata>7855caa51bb830d01749ed34604bcb1e</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>Show Hide Automation Fields</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent display_value="">d56d31d51b7cfc901749ed34604bcb56</sys_parent>
@@ -101,7 +100,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_script_client_7855caa51bb830d01749ed34604bcb1e</sys_update_name>
         <sys_update_version display_value="sys_script_client_7855caa51bb830d01749ed34604bcb1e">ca560ea51bb830d01749ed34604bcbea</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-21 11:11:09</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

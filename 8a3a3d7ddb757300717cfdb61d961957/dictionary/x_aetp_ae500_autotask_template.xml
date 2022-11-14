@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="update_synch=true" extends="sys_template" label="AutomationEdge AutoTask Template" max_length="40" name="x_aetp_ae500_autotask_template" sizeclass="11" type="collection">
+    <element attributes="update_synch=true" db_object_id="777f39821bd93010a96e639b234bcbf3" extends="sys_template" label="AutomationEdge AutoTask Template" max_length="40" name="x_aetp_ae500_autotask_template" type="collection">
         <element label="Assignment Group - Failure" max_length="32" name="assignment_group_failure" reference="sys_user_group" reference_qual="active=true^EQ" reference_qual_condition="active=true^EQ" type="reference"/>
         <element choice="1" label="AutomationEdge Server" max_length="32" name="automationedge_server" reference="x_aetp_ae500_automationedge_workflow_metadata" type="reference">
             <choice/>
@@ -26,13 +26,13 @@
             <choice/>
         </element>
         <index name="index">
-            <element name="automationedge_server"/>
+            <element name="assignment_group_failure"/>
         </index>
         <index name="index2">
-            <element name="parent_mapping"/>
+            <element name="automationedge_server"/>
         </index>
         <index name="index3">
-            <element name="assignment_group_failure"/>
+            <element name="parent_mapping"/>
         </index>
     </element>
 </database>

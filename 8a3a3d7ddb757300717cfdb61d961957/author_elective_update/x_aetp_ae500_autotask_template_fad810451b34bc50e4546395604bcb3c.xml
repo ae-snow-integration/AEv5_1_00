@@ -65,14 +65,13 @@
         <update_guid_history>48f850455e34bc501996f44c8933b175:235973010</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="AUT000001191">f1f85f7e1b7c34d01749ed34604bcbb0</sys_audit_delete>
+        <sys_audit_delete display_value="">f1f85f7e1b7c34d01749ed34604bcbb0</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>dev.sharmaa</sys_created_by>
         <sys_created_on>2021-06-21 11:10:14</sys_created_on>
         <sys_db_object display_value="" name="x_aetp_ae500_autotask_template">x_aetp_ae500_autotask_template</sys_db_object>
         <sys_id>001f83e2184d4be1800009531e24e1a1</sys_id>
         <sys_metadata>fad810451b34bc50e4546395604bcb3c</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>AUT000001191</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -81,7 +80,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>x_aetp_ae500_autotask_template_fad810451b34bc50e4546395604bcb3c</sys_update_name>
         <sys_update_version display_value="x_aetp_ae500_autotask_template_fad810451b34bc50e4546395604bcb3c">00f850451b34bc50e4546395604bcb76</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-21 11:10:14</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

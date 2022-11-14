@@ -1880,14 +1880,13 @@ if(logger)&amp;#13;
         <update_guid_history>cb9059c12be7a490755cfc959ff86059:393621788,73e20d41e0a7a490da6a20a762afbf4a:-2080446579,6122850114a7a490090343cafe915b42:325482524,cbe1cdcd0767a4901cef19b66323109e:-909268339,f8904d4d8167a490f83349483b384fad:1215699854,33cf780d4267a490cad316e0327b1164:-213037711,349bb881e1a3a4505dd6955c89ce360e:1039029931,a756eab117ea14509500a2fc25bd8231:393621788,c111365ee09840108d798c5313b432c9:0,016b85d69cc00c108eb0569b0bad3edc:-652741576,3d4f67531473b70005cca5ed7065107d:1579003141,c24dafdfeb33b7003ff93768d32ec52a:-2104946818,e39b6f9f8733b7006d6560fb2d55601a:755838949,87e5ef9bc033b70094eb62a52c788bee:-673401752,0bdb9f174933b700be7175a0cfb5dc84:-294989988,5144fce460c3fb00b5806a95abe5da85:955845123,fca2085c1d0bbb0033babdbcedf52f4f:831501635,89eb3f48290bbb0022ba63807b6209ce:-683106063,a0d83308280bbb00b622908cd09b01bf:834629506,322773c4f40bbb00ba79139de99a31c4:1692401759,d89f864c3007bb005d7aa284dd4d4a95:-852146013,19868e2354636410777a01377e288903:1348073311</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="AutomationEdge Integration - Service Catalog Automation">c4d1fa461b493c90e4546395604bcbfd</sys_audit_delete>
+        <sys_audit_delete display_value="">c4d1fa461b493c90e4546395604bcbfd</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>dev.sharmaa</sys_created_by>
         <sys_created_on>2021-07-01 10:39:25</sys_created_on>
         <sys_db_object display_value="" name="wf_workflow">wf_workflow</sys_db_object>
         <sys_id>27ce7ccd3ec74f558079697b2cf63761</sys_id>
         <sys_metadata>0e805772db063f00b57aff971d9619ae</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>AutomationEdge Integration - Service Catalog Automation</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -1896,7 +1895,5 @@ if(logger)&amp;#13;
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>wf_workflow_0e805772db063f00b57aff971d9619ae</sys_update_name>
         <sys_update_version display_value="wf_workflow_0e805772db063f00b57aff971d9619ae">1d0f8eab1b636410e4546395604bcb66</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-07-01 10:39:25</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

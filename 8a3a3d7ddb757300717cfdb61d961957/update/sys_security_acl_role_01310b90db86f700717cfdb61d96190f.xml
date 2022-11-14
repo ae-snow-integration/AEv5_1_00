@@ -4,15 +4,12 @@
         <sys_created_by>adarsh.sharma</sys_created_by>
         <sys_created_on>2019-06-11 09:35:29</sys_created_on>
         <sys_id>01310b90db86f700717cfdb61d96190f</sys_id>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>x_aetp_ae500_automationedge_staging.x_aetp_ae500.automationedge_staging_user</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_security_acl display_value="x_aetp_ae500_automationedge_staging">c5310b90db86f700717cfdb61d96190c</sys_security_acl>
         <sys_update_name>sys_security_acl_role_01310b90db86f700717cfdb61d96190f</sys_update_name>
-        <sys_updated_by>adarsh.sharma</sys_updated_by>
-        <sys_updated_on>2019-06-11 09:35:29</sys_updated_on>
         <sys_user_role display_value="x_aetp_ae500.automationedge_staging_user" name="x_aetp_ae500.automationedge_staging_user">f031c31cdb46f700717cfdb61d9619fe</sys_user_role>
         <transaction_id/>
     </sys_security_acl_role>

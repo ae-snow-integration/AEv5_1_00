@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element audit="true" label="AutomationEdge Staging" max_length="40" name="x_aetp_ae500_automationedge_staging" sizeclass="1" type="collection">
+    <element audit="true" db_object_id="977f39821bd93010a96e639b234bcb29" label="AutomationEdge Staging" max_length="40" name="x_aetp_ae500_automationedge_staging" type="collection">
         <element label="AutomationEdge Call Payload" max_length="4096" name="automationedge_call_payload" read_only="true" type="string_full_utf8"/>
         <element label="AutomationEdge Mapping" max_length="32" name="automationedge_mapping" read_only="true" reference="x_aetp_ae500_automationedge_mapping" type="reference"/>
         <element label="AutomationEdge Request ID" max_length="40" name="automationedge_request_id" read_only="true" type="string"/>
@@ -32,19 +32,19 @@
         </element>
         <element label="Update Fields" max_length="40" name="update_fields" type="boolean"/>
         <index name="index">
-            <element name="automationedge_server"/>
-        </index>
-        <index name="index2">
             <element name="automation_task_template"/>
         </index>
-        <index name="index3">
+        <index name="index2">
             <element name="automationedge_mapping"/>
         </index>
+        <index name="index3">
+            <element name="automationedge_server"/>
+        </index>
         <index name="index4">
-            <element name="source_request"/>
+            <element name="context"/>
         </index>
         <index name="index5">
-            <element name="context"/>
+            <element name="source_request"/>
         </index>
     </element>
 </database>

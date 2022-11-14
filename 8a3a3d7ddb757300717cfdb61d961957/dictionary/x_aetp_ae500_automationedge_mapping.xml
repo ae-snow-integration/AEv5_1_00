@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element label="AutomationEdge Mapping" max_length="40" name="x_aetp_ae500_automationedge_mapping" sizeclass="12" type="collection">
+    <element db_object_id="4f7ff5821bd93010a96e639b234bcbb5" label="AutomationEdge Mapping" max_length="40" name="x_aetp_ae500_automationedge_mapping" type="collection">
         <element default="true" label="Active" max_length="40" name="active" type="boolean"/>
         <element dependent="category" dependent_on_field="category" label="Catalog Item" max_length="32" name="catalog_item" reference="sc_cat_item" type="reference" use_dependent_field="true"/>
         <element dependent="service_catalog" dependent_on_field="service_catalog" label="Category" max_length="32" name="category" reference="sc_category" type="reference" use_dependent_field="true"/>
@@ -15,16 +15,16 @@
         <element dependent="trigger_table" dependent_on_field="trigger_table" label="Trigger Qualification" max_length="4000" name="trigger_qualification" type="conditions" use_dependent_field="true"/>
         <element attributes="includeNone=true,base_start=true,tableChoicesScript=AutomationEdgeGetTables,edge_encryption_enabled=true" label="Trigger Table" max_length="80" name="trigger_table" type="table_name"/>
         <index name="index">
-            <element name="service_catalog"/>
-        </index>
-        <index name="index2">
-            <element name="primary_task"/>
-        </index>
-        <index name="index3">
             <element name="catalog_item"/>
         </index>
-        <index name="index4">
+        <index name="index2">
             <element name="category"/>
+        </index>
+        <index name="index3">
+            <element name="primary_task"/>
+        </index>
+        <index name="index4">
+            <element name="service_catalog"/>
         </index>
     </element>
 </database>

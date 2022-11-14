@@ -39,15 +39,12 @@ function onResponseOutput(serverResponse) {
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>1d6f90f01bfc7c901749ed34604bcbe6</sys_id>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>Populate Catalog Metadata</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_client_1d6f90f01bfc7c901749ed34604bcbe6</sys_update_name>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-14 16:31:37</sys_updated_on>
         <table>x_aetp_ae500_automationedge_mapping</table>
         <type>onChange</type>
         <ui_type>10</ui_type>

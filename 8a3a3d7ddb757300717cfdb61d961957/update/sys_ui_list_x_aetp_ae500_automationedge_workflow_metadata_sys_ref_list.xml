@@ -3,7 +3,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>automationedge_metadata_code</element>
-            <list_id display_value="x_aetp_ae500_automationedge_workflow_metadata" element="NULL" name="x_aetp_ae500_automationedge_workflow_metadata" parent="NULL" relationship="NULL" sys_domain="global" view="c04b31511b232010e4546395604bcbba">26c9c9f3dbda3b40717cfdb61d961956</list_id>
+            <list_id display_value="x_aetp_ae500_automationedge_workflow_metadata" element="NULL" name="x_aetp_ae500_automationedge_workflow_metadata" parent="NULL" relationship="NULL" sys_domain="global" view="8b0781421b113010a96e639b234bcbbe">26c9c9f3dbda3b40717cfdb61d961956</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
@@ -18,7 +18,7 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>organization_code</element>
-            <list_id display_value="x_aetp_ae500_automationedge_workflow_metadata" element="NULL" name="x_aetp_ae500_automationedge_workflow_metadata" parent="NULL" relationship="NULL" sys_domain="global" view="c04b31511b232010e4546395604bcbba">26c9c9f3dbda3b40717cfdb61d961956</list_id>
+            <list_id display_value="x_aetp_ae500_automationedge_workflow_metadata" element="NULL" name="x_aetp_ae500_automationedge_workflow_metadata" parent="NULL" relationship="NULL" sys_domain="global" view="8b0781421b113010a96e639b234bcbbe">26c9c9f3dbda3b40717cfdb61d961956</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>1</position>
@@ -46,16 +46,13 @@
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_id>26c9c9f3dbda3b40717cfdb61d961956</sys_id>
-            <sys_mod_count>0</sys_mod_count>
             <sys_name>x_aetp_ae500_automationedge_workflow_metadata</sys_name>
             <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
             <sys_policy/>
             <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
             <sys_update_name>sys_ui_list_x_aetp_ae500_automationedge_workflow_metadata_sys_ref_list</sys_update_name>
-            <sys_updated_by>adarsh.sharma</sys_updated_by>
-            <sys_updated_on>2019-07-04 08:08:11</sys_updated_on>
             <sys_user/>
-            <view display_value="Reference List" name="sys_ref_list">c04b31511b232010e4546395604bcbba</view>
+            <view display_value="Reference List" name="sys_ref_list">8b0781421b113010a96e639b234bcbbe</view>
             <view_name/>
         </sys_ui_list>
     </sys_ui_list>

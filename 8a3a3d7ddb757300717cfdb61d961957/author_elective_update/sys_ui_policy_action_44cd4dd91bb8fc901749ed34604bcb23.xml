@@ -53,7 +53,6 @@
         <sys_db_object display_value="" name="sys_ui_policy_action">sys_ui_policy_action</sys_db_object>
         <sys_id>0a52b39b2f0d40dca97218e65e535531</sys_id>
         <sys_metadata>44cd4dd91bb8fc901749ed34604bcb23</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>table</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent display_value="Hide Table Fields">8d2d05d91bb8fc901749ed34604bcbfb</sys_parent>
@@ -62,7 +61,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_ui_policy_action_44cd4dd91bb8fc901749ed34604bcb23</sys_update_name>
         <sys_update_version display_value="sys_ui_policy_action_44cd4dd91bb8fc901749ed34604bcb23">2cdd8dd91bb8fc901749ed34604bcb01</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-17 07:07:22</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

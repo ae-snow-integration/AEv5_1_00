@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_documentation element="token_received" label="Token Received" language="en" table="var__m_sys_hub_step_ext_output_7f9d71c21bf0b0d01749ed34604bcb4a">
+        <sys_documentation action="INSERT_OR_UPDATE">
+            <element>token_received</element>
+            <help/>
+            <hint/>
+            <label>Token Received</label>
+            <language>en</language>
+            <name>var__m_sys_hub_step_ext_output_7f9d71c21bf0b0d01749ed34604bcb4a</name>
+            <plural/>
+            <sys_class_name>sys_documentation</sys_class_name>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2021-06-18 20:35:42</sys_created_on>
+            <sys_name>Token Received</sys_name>
+            <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+            <sys_update_name>sys_documentation_var__m_sys_hub_step_ext_output_7f9d71c21bf0b0d01749ed34604bcb4a_token_received_en</sys_update_name>
+            <url/>
+            <url_target/>
+        </sys_documentation>
+    </sys_documentation>
+</record_update>

@@ -24,15 +24,12 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>bd05f3e31b2cb8901749ed34604bcb25</sys_id>
-        <sys_mod_count>2</sys_mod_count>
         <sys_name>Automation Mappings</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_app_module_bd05f3e31b2cb8901749ed34604bcb25</sys_update_name>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-30 16:10:09</sys_updated_on>
         <timeline_page/>
         <title>Automation Mappings</title>
         <uncancelable>false</uncancelable>

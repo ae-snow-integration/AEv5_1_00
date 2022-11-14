@@ -32,14 +32,11 @@ activityOutput.wf_context = context;]]></processing_script>
         <sys_created_by>adarsh.sharma</sys_created_by>
         <sys_created_on>2020-03-12 11:48:07</sys_created_on>
         <sys_id>59cc2f38db238410b57aff971d961926</sys_id>
-        <sys_mod_count>2</sys_mod_count>
         <sys_name>AutomationEdge Single Task Automation</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>wf_element_activity_59cc2f38db238410b57aff971d961926</sys_update_name>
-        <sys_updated_by>adarsh.sharma</sys_updated_by>
-        <sys_updated_on>2020-03-12 11:54:43</sys_updated_on>
         <version_container_id>de6312a8dbab0410717cfdb61d9619fe</version_container_id>
     </wf_element_activity>
     <sys_translated_text action="delete_multiple" query="documentkey=59cc2f38db238410b57aff971d961926"/>

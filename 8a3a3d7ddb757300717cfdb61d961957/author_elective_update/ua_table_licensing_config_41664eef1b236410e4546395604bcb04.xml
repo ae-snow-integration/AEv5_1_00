@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="ua_table_licensing_config">
+    <ua_table_licensing_config action="DELETE">
+        <is_fulfillment>false</is_fulfillment>
+        <license_condition/>
+        <license_model>none</license_model>
+        <license_roles/>
+        <name>x_aetp_ae500_automationedge_mappings</name>
+        <op_delete>true</op_delete>
+        <op_insert>true</op_insert>
+        <op_update>true</op_update>
+        <owner_condition/>
+        <sys_class_name>ua_table_licensing_config</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2021-04-22 09:46:25</sys_created_on>
+        <sys_id>41664eef1b236410e4546395604bcb04</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_aetp_ae500_automationedge_mappings</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>ua_table_licensing_config_41664eef1b236410e4546395604bcb04</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2021-04-22 09:46:25</sys_updated_on>
+    </ua_table_licensing_config>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>ua_table_licensing_config_41664eef1b236410e4546395604bcb04</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="ua_table_licensing_config"><ua_table_licensing_config action="INSERT_OR_UPDATE"><is_fulfillment>false</is_fulfillment><license_condition/><license_model>none</license_model><license_roles/><name>x_aetp_ae500_automationedge_mappings</name><op_delete>true</op_delete><op_insert>true</op_insert><op_update>true</op_update><owner_condition/><sys_class_name>ua_table_licensing_config</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2021-04-22 09:46:25</sys_created_on><sys_id>41664eef1b236410e4546395604bcb04</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_aetp_ae500_automationedge_mappings</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>ua_table_licensing_config_41664eef1b236410e4546395604bcb04</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2021-04-22 09:46:25</sys_updated_on></ua_table_licensing_config></record_update>]]></payload>
+        <payload_hash>1268115251</payload_hash>
+        <record_name>x_aetp_ae500_automationedge_mappings</record_name>
+        <reverted_from/>
+        <source>c5eb17121b2320101749ed34604bcbc6</source>
+        <source_table>sys_upgrade_history</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2021-04-18 18:47:35</sys_created_on>
+        <sys_id>c5864e231b636410e4546395604bcb84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>178e64f39580000000</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2021-07-13 17:16:46</sys_updated_on>
+        <type>Table Subscription Configuration</type>
+        <update_guid>85864e2369636410796b7f8e71600084</update_guid>
+        <update_guid_history>85864e2369636410796b7f8e71600084:1268115251</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-06-30 07:21:32</sys_created_on>
+        <sys_db_object display_value="" name="ua_table_licensing_config">ua_table_licensing_config</sys_db_object>
+        <sys_id>8c8ce504cb604e589bb7448463e23a40</sys_id>
+        <sys_metadata>41664eef1b236410e4546395604bcb04</sys_metadata>
+        <sys_name>x_aetp_ae500_automationedge_mappings</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>ua_table_licensing_config_41664eef1b236410e4546395604bcb04</sys_update_name>
+        <sys_update_version display_value="ua_table_licensing_config_41664eef1b236410e4546395604bcb04">c5864e231b636410e4546395604bcb84</sys_update_version>
+    </sys_metadata_delete>
+</record_update>

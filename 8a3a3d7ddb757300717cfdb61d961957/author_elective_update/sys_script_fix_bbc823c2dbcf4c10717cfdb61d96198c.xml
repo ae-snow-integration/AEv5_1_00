@@ -143,7 +143,6 @@
         <sys_db_object display_value="" name="sys_script_fix">sys_script_fix</sys_db_object>
         <sys_id>b735ad724c9c4c7ba3e4ef0ff5b2cf21</sys_id>
         <sys_metadata>bbc823c2dbcf4c10717cfdb61d96198c</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>AETP Template Script BR </sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -152,7 +151,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_script_fix_bbc823c2dbcf4c10717cfdb61d96198c</sys_update_name>
         <sys_update_version display_value="sys_script_fix_bbc823c2dbcf4c10717cfdb61d96198c">e174778edbcf4c10717cfdb61d9619c3</sys_update_version>
-        <sys_updated_by>adarsh.sharma</sys_updated_by>
-        <sys_updated_on>2020-03-05 12:13:33</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

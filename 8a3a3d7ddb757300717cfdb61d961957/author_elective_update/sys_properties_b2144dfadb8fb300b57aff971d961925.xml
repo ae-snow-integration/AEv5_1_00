@@ -83,7 +83,6 @@
         <sys_db_object display_value="" name="sys_properties">sys_properties</sys_db_object>
         <sys_id>4113a2b9a59541c59911666d65f56b81</sys_id>
         <sys_metadata>b2144dfadb8fb300b57aff971d961925</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>x_aetp_ae500.logger.enable</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -92,7 +91,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_properties_b2144dfadb8fb300b57aff971d961925</sys_update_name>
         <sys_update_version display_value="sys_properties_b2144dfadb8fb300b57aff971d961925">ba01325edb984010717cfdb61d961952</sys_update_version>
-        <sys_updated_by>adarsh.sharma</sys_updated_by>
-        <sys_updated_on>2020-07-03 15:58:05</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

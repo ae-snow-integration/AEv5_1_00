@@ -143,14 +143,13 @@
         <update_guid_history>6725b2b5298df890a14b7b35147ebad0:286823148,d52572b56c8df890826b71c4d24cafc1:418901469</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="Copy of Activate Salesforce User">f325f2b51b8df890e4546395604bcb14</sys_audit_delete>
+        <sys_audit_delete display_value="">f325f2b51b8df890e4546395604bcb14</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>dev.sharmaa</sys_created_by>
         <sys_created_on>2021-06-30 16:15:40</sys_created_on>
         <sys_db_object display_value="" name="sc_cat_item">sc_cat_item</sys_db_object>
         <sys_id>9669c02c6c604cfc988c725683b26d49</sys_id>
         <sys_metadata>1d257a751b8df890e4546395604bcbc5</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>Copy of Activate Salesforce User</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -159,7 +158,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sc_cat_item_1d257a751b8df890e4546395604bcbc5</sys_update_name>
         <sys_update_version display_value="sc_cat_item_1d257a751b8df890e4546395604bcbc5">2f25b2b51b8df890e4546395604bcbd0</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-30 16:15:40</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

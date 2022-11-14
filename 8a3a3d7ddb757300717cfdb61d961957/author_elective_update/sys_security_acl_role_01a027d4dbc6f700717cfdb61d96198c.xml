@@ -60,14 +60,13 @@
         <update_guid_history>0c86ca23f16364107a3473e8379abd83:-1891888170</update_guid_history>
     </sys_update_version>
     <sys_metadata_delete action="INSERT_OR_UPDATE">
-        <sys_audit_delete display_value="x_aetp_ae500_automationedge_auxiliary_data.x_aetp_ae500.automationedge_auxiliary">1301d23d1b0df890e4546395604bcb01</sys_audit_delete>
+        <sys_audit_delete display_value="">1301d23d1b0df890e4546395604bcb01</sys_audit_delete>
         <sys_class_name>sys_metadata_delete</sys_class_name>
         <sys_created_by>dev.sharmaa</sys_created_by>
         <sys_created_on>2021-06-30 13:37:48</sys_created_on>
         <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
         <sys_id>250448c8a1ee4f1e93d5e9ea9cd329d9</sys_id>
         <sys_metadata>01a027d4dbc6f700717cfdb61d96198c</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>x_aetp_ae500_automationedge_auxiliary_data.x_aetp_ae500.automationedge_auxiliary_data_user</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent display_value="">c5a027d4dbc6f700717cfdb61d961989</sys_parent>
@@ -76,7 +75,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_security_acl_role_01a027d4dbc6f700717cfdb61d96198c</sys_update_name>
         <sys_update_version display_value="sys_security_acl_role_01a027d4dbc6f700717cfdb61d96198c">4c86ca231b636410e4546395604bcb83</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-30 13:37:48</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

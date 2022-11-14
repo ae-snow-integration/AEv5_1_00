@@ -31,15 +31,12 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>4e7c18511b38fc901749ed34604bcba8</sys_id>
-        <sys_mod_count>1</sys_mod_count>
         <sys_name>Enable Mapping Fields - Show or Hide Catalog Questions</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_ui_policy_4e7c18511b38fc901749ed34604bcba8</sys_update_name>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-30 16:39:21</sys_updated_on>
         <table>x_aetp_ae500_autotask_template</table>
         <ui_type>0</ui_type>
         <view/>

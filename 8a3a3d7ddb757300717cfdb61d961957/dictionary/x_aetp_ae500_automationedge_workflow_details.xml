@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element label="AutomationEdge Workflow Details" max_length="40" name="x_aetp_ae500_automationedge_workflow_details" sizeclass="58" type="collection">
+    <element db_object_id="a77f39821bd93010a96e639b234bcbc2" label="AutomationEdge Workflow Details" max_length="40" name="x_aetp_ae500_automationedge_workflow_details" type="collection">
         <element label="AutomationEdge Configuration" max_length="32" name="automationedge_configuration" reference="x_aetp_ae500_automationedge_workflow_metadata" type="reference"/>
         <element label="Data Type" max_length="64" name="data_type" type="string"/>
         <element label="Default Value" max_length="40" name="default_value" type="string"/>

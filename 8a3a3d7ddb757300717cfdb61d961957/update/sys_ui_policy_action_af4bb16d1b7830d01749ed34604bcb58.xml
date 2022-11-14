@@ -8,14 +8,11 @@
         <sys_created_by>dev.sharmaa</sys_created_by>
         <sys_created_on>2021-06-17 07:08:48</sys_created_on>
         <sys_id>af4bb16d1b7830d01749ed34604bcb58</sys_id>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>trigger_table</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_ui_policy_action_af4bb16d1b7830d01749ed34604bcb58</sys_update_name>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-17 07:08:48</sys_updated_on>
         <table>x_aetp_ae500_automation_task_template</table>
         <ui_policy display_value="Hide Table Fields">8d2d05d91bb8fc901749ed34604bcbfb</ui_policy>
         <visible>false</visible>

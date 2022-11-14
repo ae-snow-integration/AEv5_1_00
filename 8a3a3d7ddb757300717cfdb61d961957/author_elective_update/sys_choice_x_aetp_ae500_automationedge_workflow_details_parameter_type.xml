@@ -6,15 +6,11 @@
             <sys_class_name>sys_choice_set</sys_class_name>
             <sys_created_by>adarsh.sharma</sys_created_by>
             <sys_created_on>2019-07-10 12:53:31</sys_created_on>
-            <sys_id>95664eef1b236410e4546395604bcbc5</sys_id>
-            <sys_mod_count>0</sys_mod_count>
             <sys_name>parameter_type</sys_name>
             <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
             <sys_policy/>
             <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
             <sys_update_name>sys_choice_x_aetp_ae500_automationedge_workflow_details_parameter_type</sys_update_name>
-            <sys_updated_by>adarsh.sharma</sys_updated_by>
-            <sys_updated_on>2019-07-10 12:53:31</sys_updated_on>
         </sys_choice_set>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
@@ -30,10 +26,6 @@
             <sys_created_on>2019-07-10 12:53:31</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>dc944d79db22fb40b57aff971d961987</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>adarsh.sharma</sys_updated_by>
-            <sys_updated_on>2019-07-10 12:53:31</sys_updated_on>
             <value>input</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
@@ -50,10 +42,6 @@
             <sys_created_on>2019-07-10 12:53:48</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>5aa44d79db22fb40b57aff971d961990</sys_id>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>adarsh.sharma</sys_updated_by>
-            <sys_updated_on>2019-07-10 12:53:48</sys_updated_on>
             <value>output</value>
         </sys_choice>
     </sys_choice>

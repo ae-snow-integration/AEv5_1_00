@@ -205,7 +205,6 @@
         <sys_db_object display_value="" name="sys_ui_action">sys_ui_action</sys_db_object>
         <sys_id>5cba62a39eea4470ae6f08616a4601c4</sys_id>
         <sys_metadata>4ee38b04db540050b57aff971d9619e2</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>Create AutomationEdge Output Mapping</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent display_value="">34660eef1b236410e4546395604bcb3e</sys_parent>
@@ -214,7 +213,5 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_ui_action_4ee38b04db540050b57aff971d9619e2</sys_update_name>
         <sys_update_version display_value="sys_ui_action_4ee38b04db540050b57aff971d9619e2">9486ca231b636410e4546395604bcbd9</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-30 15:54:43</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

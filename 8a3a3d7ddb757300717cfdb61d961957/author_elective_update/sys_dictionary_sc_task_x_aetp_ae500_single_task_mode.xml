@@ -181,16 +181,13 @@
         <sys_db_object display_value="" name="sys_dictionary">sys_dictionary</sys_db_object>
         <sys_id>704e03c3bbaf4fa98a8099b878964849</sys_id>
         <sys_metadata>ed668eef1b236410e4546395604bcb38</sys_metadata>
-        <sys_mod_count>0</sys_mod_count>
         <sys_name>Single Task Mode</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
-        <sys_parent display_value="Sc Task">6aae79991be32010e4546395604bcb91</sys_parent>
+        <sys_parent display_value="">6aae79991be32010e4546395604bcb91</sys_parent>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_dictionary_sc_task_x_aetp_ae500_single_task_mode</sys_update_name>
         <sys_update_version display_value="sys_dictionary_sc_task_x_aetp_ae500_single_task_mode">b47606231b636410e4546395604bcbe9</sys_update_version>
-        <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2021-06-30 07:17:52</sys_updated_on>
     </sys_metadata_delete>
 </record_update>
