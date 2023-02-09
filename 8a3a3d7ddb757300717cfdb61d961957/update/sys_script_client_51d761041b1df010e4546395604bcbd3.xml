@@ -30,12 +30,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>51d761041b1df010e4546395604bcbd3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Make PTemplate &amp; MDetails Read-only</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_client_51d761041b1df010e4546395604bcbd3</sys_update_name>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
         <table>x_aetp_ae500_autotask_template</table>
         <type>onChange</type>
         <ui_type>0</ui_type>

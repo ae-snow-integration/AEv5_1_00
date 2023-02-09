@@ -66,12 +66,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>bfa86e091bc9f8d01749ed34604bcb98</sys_id>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Notify AutomationEdge Server Failure</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sysevent_email_action_bfa86e091bc9f8d01749ed34604bcb98</sys_update_name>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
         <sys_version>2</sys_version>
         <template display_value="Unsubscribe and Preferences">7ed0481f3b0b2200c869c2c703efc487</template>
         <type>email</type>

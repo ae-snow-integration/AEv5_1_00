@@ -150,6 +150,7 @@
         <sys_db_object display_value="" name="sc_cat_item">sc_cat_item</sys_db_object>
         <sys_id>75a3fa0238304d50bea3f9aea5e6f6e4</sys_id>
         <sys_metadata>6e6c54291b0db890e4546395604bcb0f</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Activate Salesforce User</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -158,5 +159,7 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sc_cat_item_6e6c54291b0db890e4546395604bcb0f</sys_update_name>
         <sys_update_version display_value="sc_cat_item_6e6c54291b0db890e4546395604bcb0f">da35f2b51b8df890e4546395604bcbf0</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-30 16:15:51</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

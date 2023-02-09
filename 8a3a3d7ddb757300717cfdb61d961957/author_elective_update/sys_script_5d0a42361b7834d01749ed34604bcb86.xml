@@ -92,6 +92,7 @@
         <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
         <sys_id>1a7e04ba519a47209189c8600ca36100</sys_id>
         <sys_metadata>5d0a42361b7834d01749ed34604bcb86</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>Trigger Automted Tasks</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent display_value="">6aae79991be32010e4546395604bcb91</sys_parent>
@@ -100,5 +101,7 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_script_5d0a42361b7834d01749ed34604bcb86</sys_update_name>
         <sys_update_version display_value="sys_script_5d0a42361b7834d01749ed34604bcb86">f7face361b7834d01749ed34604bcb01</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-21 05:34:43</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

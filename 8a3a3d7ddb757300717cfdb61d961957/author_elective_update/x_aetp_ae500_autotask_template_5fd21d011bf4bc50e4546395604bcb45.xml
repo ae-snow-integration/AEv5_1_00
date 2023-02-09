@@ -72,6 +72,7 @@
         <sys_db_object display_value="" name="x_aetp_ae500_autotask_template">x_aetp_ae500_autotask_template</sys_db_object>
         <sys_id>70ecbdc9202e43a0b9cfaa63379b5669</sys_id>
         <sys_metadata>5fd21d011bf4bc50e4546395604bcb45</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>AUT000001218</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent/>
@@ -80,5 +81,7 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>x_aetp_ae500_autotask_template_5fd21d011bf4bc50e4546395604bcb45</sys_update_name>
         <sys_update_version display_value="x_aetp_ae500_autotask_template_5fd21d011bf4bc50e4546395604bcb45">2813dd011bf4bc50e4546395604bcb67</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2021-06-21 11:10:13</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

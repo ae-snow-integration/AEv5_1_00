@@ -55,6 +55,7 @@
         <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
         <sys_id>472304fabf7f42c0a165dd90f5198400</sys_id>
         <sys_metadata>9d2039d91b3cfc901749ed34604bcb3b</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>sys_template</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent display_value="">022bf1111b232010e4546395604bcba3</sys_parent>
@@ -63,5 +64,7 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_security_acl_9d2039d91b3cfc901749ed34604bcb3b</sys_update_name>
         <sys_update_version display_value="sys_security_acl_9d2039d91b3cfc901749ed34604bcb3b">28ee7dca1bad3450e4546395604bcba2</sys_update_version>
+        <sys_updated_by>dev.punekara</sys_updated_by>
+        <sys_updated_on>2021-07-26 03:28:34</sys_updated_on>
     </sys_metadata_delete>
 </record_update>

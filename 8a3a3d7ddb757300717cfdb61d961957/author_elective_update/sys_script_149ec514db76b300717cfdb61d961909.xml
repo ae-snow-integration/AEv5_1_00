@@ -155,6 +155,7 @@
         <sys_db_object display_value="" name="sys_script">sys_script</sys_db_object>
         <sys_id>0015b663807a4d76800b895e1e710261</sys_id>
         <sys_metadata>149ec514db76b300717cfdb61d961909</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
         <sys_name>AETP Generate Trigger for NonSC Mappings</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_parent display_value="">b8bd34bedb75f300b57aff971d961922</sys_parent>
@@ -163,5 +164,7 @@
         <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
         <sys_update_name>sys_script_149ec514db76b300717cfdb61d961909</sys_update_name>
         <sys_update_version display_value="sys_script_149ec514db76b300717cfdb61d961909">2669c40ddb715c5054bcfd831d961931</sys_update_version>
+        <sys_updated_by>adarsh.sharma</sys_updated_by>
+        <sys_updated_on>2020-07-16 06:14:26</sys_updated_on>
     </sys_metadata_delete>
 </record_update>
