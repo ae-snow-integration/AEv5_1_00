@@ -11,12 +11,23 @@
         <name>Hide Annotations on Mapping</name>
         <order/>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
-    /*if (isLoading || newValue === '') {
+    if (isLoading || newValue === '') {
+		
+		var auto1 = g_form.getValue('is_catalog_automation').toString();
+		if (auto1 == "true") {
+			
+			document.getElementsByClassName("annotation-wrapper")[0].innerHTML = 'Catalog Attributes';
+	
+		} else {
+			document.getElementsByClassName("annotation-wrapper")[0].innerHTML = 'Non-Catalog Attributes';
+	
+		}
         return;
-    }*/
+    }
 	
 	var auto = g_form.getValue('is_catalog_automation').toString();
     if (auto == "true") {
+		//alert('backup')
 		document.getElementsByClassName("annotation-wrapper")[0].innerHTML = 'Catalog Attributes';
 // 		document.getElementsByClassName("annotation-row")[1].style.display = 'none';
     } else {
@@ -30,7 +41,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>17bece8a1bc53c90e4546395604bcbf6</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name>Hide Annotations on Mapping</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
@@ -38,7 +49,7 @@
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_client_17bece8a1bc53c90e4546395604bcbf6</sys_update_name>
         <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
-        <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
+        <sys_updated_on>2023-03-24 07:08:57</sys_updated_on>
         <table>x_aetp_ae500_automationedge_mapping</table>
         <type>onChange</type>
         <ui_type>10</ui_type>
