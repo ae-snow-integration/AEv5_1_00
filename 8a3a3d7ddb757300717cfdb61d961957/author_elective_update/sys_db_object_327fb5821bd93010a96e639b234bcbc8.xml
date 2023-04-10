@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object">
+    <sys_db_object action="DELETE">
+        <access>public</access>
+        <actions_access>true</actions_access>
+        <alter_access>true</alter_access>
+        <caller_access/>
+        <client_scripts_access>true</client_scripts_access>
+        <configuration_access>false</configuration_access>
+        <create_access>true</create_access>
+        <create_access_controls>true</create_access_controls>
+        <delete_access>false</delete_access>
+        <is_extendable>false</is_extendable>
+        <label>Archive AutomationEdge Staging</label>
+        <live_feed_enabled>false</live_feed_enabled>
+        <name>ar_x_aetp_ae500_automationedge_staging</name>
+        <number_ref/>
+        <provider_class/>
+        <read_access>true</read_access>
+        <scriptable_table>false</scriptable_table>
+        <super_class/>
+        <sys_class_name>sys_db_object</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2021-07-02 08:04:26</sys_created_on>
+        <sys_id>327fb5821bd93010a96e639b234bcbc8</sys_id>
+        <sys_mod_count>3</sys_mod_count>
+        <sys_name>Archive AutomationEdge Staging</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sys_db_object_327fb5821bd93010a96e639b234bcbc8</sys_update_name>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2023-02-14 06:47:40</sys_updated_on>
+        <update_access>true</update_access>
+        <user_role display_value="x_aetp_ae500.automationedge_admin" name="x_aetp_ae500.automationedge_admin">8aa5e4b8dbb33300717cfdb61d96197b</user_role>
+        <ws_access>true</ws_access>
+    </sys_db_object>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_db_object_327fb5821bd93010a96e639b234bcbc8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_db_object"><sys_db_object action="INSERT_OR_UPDATE"><access>public</access><actions_access>true</actions_access><alter_access>true</alter_access><caller_access/><client_scripts_access>true</client_scripts_access><configuration_access>false</configuration_access><create_access>true</create_access><create_access_controls>true</create_access_controls><delete_access>false</delete_access><is_extendable>false</is_extendable><label>Archive AutomationEdge Staging</label><live_feed_enabled>false</live_feed_enabled><name>ar_x_aetp_ae500_automationedge_staging</name><number_ref/><provider_class/><read_access>true</read_access><scriptable_table>false</scriptable_table><super_class/><sys_class_name>sys_db_object</sys_class_name><sys_created_by>dev.sharmaa</sys_created_by><sys_created_on>2021-07-02 08:04:26</sys_created_on><sys_id>327fb5821bd93010a96e639b234bcbc8</sys_id><sys_mod_count>3</sys_mod_count><sys_name>Archive AutomationEdge Staging</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sys_db_object_327fb5821bd93010a96e639b234bcbc8</sys_update_name><sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by><sys_updated_on>2023-02-14 06:47:40</sys_updated_on><update_access>true</update_access><user_role display_value="x_aetp_ae500.automationedge_admin" name="x_aetp_ae500.automationedge_admin">8aa5e4b8dbb33300717cfdb61d96197b</user_role><ws_access>true</ws_access></sys_db_object></record_update>]]></payload>
+        <payload_hash>-949374509</payload_hash>
+        <record_name>Archive AutomationEdge Staging</record_name>
+        <reverted_from/>
+        <source>efa89f881b4f11101749ed34604bcbd6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by>
+        <sys_created_on>2023-02-14 06:47:41</sys_created_on>
+        <sys_id>9383bfb01b01e9101749ed34604bcb84</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1864eadd8b60000001</sys_recorded_at>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2023-02-14 06:47:41</sys_updated_on>
+        <type>Table</type>
+        <update_guid>9b83bfb0a401e910ad9e91a26ab5a883</update_guid>
+        <update_guid_history>9b83bfb0a401e910ad9e91a26ab5a883:-949374509,162babb80ccda910bcdd84f7233e6c27:1420143276,17fae7b873cda9108e83f18c753adcb2:304070509,53fae7b892cda9104e2091563a1bcdb0:-963850402</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by>
+        <sys_created_on>2023-03-23 15:03:45</sys_created_on>
+        <sys_db_object display_value="" name="sys_db_object">sys_db_object</sys_db_object>
+        <sys_id>00bdd6154e0d42f5803113940a4220c9</sys_id>
+        <sys_metadata>327fb5821bd93010a96e639b234bcbc8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Archive AutomationEdge Staging</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_db_object_327fb5821bd93010a96e639b234bcbc8</sys_update_name>
+        <sys_update_version display_value="sys_db_object_327fb5821bd93010a96e639b234bcbc8">9383bfb01b01e9101749ed34604bcb84</sys_update_version>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2023-03-23 15:03:45</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

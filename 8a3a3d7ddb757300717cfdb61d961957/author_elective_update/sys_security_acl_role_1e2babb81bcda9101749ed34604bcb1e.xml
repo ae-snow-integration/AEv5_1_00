@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role">
+    <sys_security_acl_role action="DELETE">
+        <sys_class_name>sys_security_acl_role</sys_class_name>
+        <sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by>
+        <sys_created_on>2023-02-14 06:11:02</sys_created_on>
+        <sys_id>1e2babb81bcda9101749ed34604bcb1e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>ar_x_aetp_ae500_automationedge_staging.x_aetp_ae500.automationedge_admin</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_security_acl display_value="ar_x_aetp_ae500_automationedge_staging">de2ba7b81bcda9101749ed34604bcb5d</sys_security_acl>
+        <sys_update_name>sys_security_acl_role_1e2babb81bcda9101749ed34604bcb1e</sys_update_name>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2023-02-14 06:47:41</sys_updated_on>
+        <sys_user_role display_value="x_aetp_ae500.automationedge_admin" name="x_aetp_ae500.automationedge_admin">8aa5e4b8dbb33300717cfdb61d96197b</sys_user_role>
+        <transaction_id/>
+    </sys_security_acl_role>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sys_security_acl_role_1e2babb81bcda9101749ed34604bcb1e</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl_role"><sys_security_acl_role action="INSERT_OR_UPDATE"><sys_class_name>sys_security_acl_role</sys_class_name><sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by><sys_created_on>2023-02-14 06:11:02</sys_created_on><sys_id>1e2babb81bcda9101749ed34604bcb1e</sys_id><sys_mod_count>1</sys_mod_count><sys_name>ar_x_aetp_ae500_automationedge_staging.x_aetp_ae500.automationedge_admin</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_security_acl display_value="ar_x_aetp_ae500_automationedge_staging">de2ba7b81bcda9101749ed34604bcb5d</sys_security_acl><sys_update_name>sys_security_acl_role_1e2babb81bcda9101749ed34604bcb1e</sys_update_name><sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by><sys_updated_on>2023-02-14 06:47:41</sys_updated_on><sys_user_role display_value="x_aetp_ae500.automationedge_admin" name="x_aetp_ae500.automationedge_admin">8aa5e4b8dbb33300717cfdb61d96197b</sys_user_role><transaction_id/></sys_security_acl_role></record_update>]]></payload>
+        <payload_hash>-1129124381</payload_hash>
+        <record_name>ar_x_aetp_ae500_automationedge_staging.x_aetp_ae500.automationedge_admin</record_name>
+        <reverted_from/>
+        <source>efa89f881b4f11101749ed34604bcbd6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by>
+        <sys_created_on>2023-02-14 06:47:41</sys_created_on>
+        <sys_id>8383bfb01b01e9101749ed34604bcb7d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1864eadd8690000001</sys_recorded_at>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2023-02-14 06:47:41</sys_updated_on>
+        <type>Access Roles</type>
+        <update_guid>4b83bfb00001e910f137987a9aebef7c</update_guid>
+        <update_guid_history>4b83bfb00001e910f137987a9aebef7c:-1129124381,1a2babb890cda910aeeb8d3c269c9720:1971479238</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="ar_x_aetp_ae500_automationedge_staging.x_aetp_ae500.automationedge_admin">92e7cc091b7965501749ed34604bcb55</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by>
+        <sys_created_on>2023-03-23 15:03:44</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl_role">sys_security_acl_role</sys_db_object>
+        <sys_id>027c04a4505d463a87151c355259c324</sys_id>
+        <sys_metadata>1e2babb81bcda9101749ed34604bcb1e</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>ar_x_aetp_ae500_automationedge_staging.x_aetp_ae500.automationedge_admin</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent/>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sys_security_acl_role_1e2babb81bcda9101749ed34604bcb1e</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_role_1e2babb81bcda9101749ed34604bcb1e">8383bfb01b01e9101749ed34604bcb7d</sys_update_version>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2023-03-23 15:03:44</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
