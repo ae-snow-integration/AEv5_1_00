@@ -7,7 +7,9 @@
         <element choice="1" label="Catalog Item Questions" max_length="40" name="catalog_item_questions" type="choice">
             <choice/>
         </element>
+        <element label="Cloned from" max_length="32" name="cloned_from" read_only="true" reference="x_aetp_ae500_autotask_template" type="reference"/>
         <element label="Fixed Value" max_length="128" name="fixed_value" type="string"/>
+        <element label="Inactivate Clone Parent" max_length="40" name="inactivate_clone_parent" read_only="true" type="boolean"/>
         <element label="is Automation Task" max_length="40" name="is_automation_task" type="boolean"/>
         <element default="true" label="Is Synchronous" max_length="40" name="is_synchronous" type="boolean"/>
         <element label="Mapping Details" max_length="4000" name="mapping_details" type="simple_name_values"/>
@@ -15,11 +17,11 @@
         <element label="Map to Fixed Value" max_length="40" name="map_to_fixed_value" type="boolean"/>
         <element label="Parent Mapping" max_length="32" name="parent_mapping" read_only="true" reference="x_aetp_ae500_automationedge_mapping" type="reference"/>
         <element attributes="json_view=true" label="Payload Template" max_length="4000" name="payload_template" type="json"/>
-        <element dependent="trigger_table" dependent_on_field="trigger_table" label="Table Fields" max_length="80" name="table_fields" type="field_name" use_dependent_field="true"/>
+        <element attributes="allow_references=true" dependent="trigger_table" dependent_on_field="trigger_table" label="Table Fields" max_length="80" name="table_fields" type="field_name" use_dependent_field="true"/>
         <element attributes="includeNone=true,base_start=true,tableChoicesScript=AutomationEdgeGetTables,edge_encryption_enabled=true" label="Trigger Table" max_length="80" name="trigger_table" type="table_name"/>
         <element label="Update Request with Response" max_length="40" name="update_request" type="boolean"/>
         <element label="Update Request with Notes" max_length="40" name="update_request_with_notes" type="boolean"/>
-        <element choice="1" label="Workflow Name" max_length="40" name="workflow_name" type="choice">
+        <element choice="1" label="Workflow Name" max_length="120" name="workflow_name" type="choice">
             <choice/>
         </element>
         <element choice="1" label="Workflow Parameters" max_length="40" name="workflow_parameters" type="choice">
@@ -32,6 +34,9 @@
             <element name="automationedge_server"/>
         </index>
         <index name="index3">
+            <element name="cloned_from"/>
+        </index>
+        <index name="index4">
             <element name="parent_mapping"/>
         </index>
     </element>

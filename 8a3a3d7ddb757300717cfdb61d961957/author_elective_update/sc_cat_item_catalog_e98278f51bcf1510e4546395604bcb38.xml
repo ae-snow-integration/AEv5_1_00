@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog">
+    <sc_cat_item_catalog action="DELETE">
+        <sc_cat_item display_value="WF_DemoRP">61b1fcb51bcf1510e4546395604bcbe1</sc_cat_item>
+        <sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog>
+        <sys_class_name>sc_cat_item_catalog</sys_class_name>
+        <sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by>
+        <sys_created_on>2022-11-09 09:12:41</sys_created_on>
+        <sys_id>e98278f51bcf1510e4546395604bcb38</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.WF_DemoRP</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_update_name>sc_cat_item_catalog_e98278f51bcf1510e4546395604bcb38</sys_update_name>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2022-11-09 09:12:41</sys_updated_on>
+    </sc_cat_item_catalog>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</application>
+        <file_path/>
+        <instance_id>d4897991db6fe810f37acac50596195a</instance_id>
+        <instance_name>ven04527</instance_name>
+        <name>sc_cat_item_catalog_e98278f51bcf1510e4546395604bcb38</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sc_cat_item_catalog"><sc_cat_item_catalog action="INSERT_OR_UPDATE"><sc_cat_item display_value="WF_DemoRP">61b1fcb51bcf1510e4546395604bcbe1</sc_cat_item><sc_catalog display_value="Service Catalog">e0d08b13c3330100c8b837659bba8fb4</sc_catalog><sys_class_name>sc_cat_item_catalog</sys_class_name><sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by><sys_created_on>2022-11-09 09:12:41</sys_created_on><sys_id>e98278f51bcf1510e4546395604bcb38</sys_id><sys_mod_count>0</sys_mod_count><sys_name>Service Catalog.WF_DemoRP</sys_name><sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package><sys_policy/><sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope><sys_update_name>sc_cat_item_catalog_e98278f51bcf1510e4546395604bcb38</sys_update_name><sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by><sys_updated_on>2022-11-09 09:12:41</sys_updated_on></sc_cat_item_catalog></record_update>]]></payload>
+        <payload_hash>-1171146055</payload_hash>
+        <record_name>Service Catalog.WF_DemoRP</record_name>
+        <reverted_from/>
+        <source>efa89f881b4f11101749ed34604bcbd6</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>AE_Dev_Vaibhav_Tore</sys_created_by>
+        <sys_created_on>2022-11-09 09:12:41</sys_created_on>
+        <sys_id>e98230391bcf1510e4546395604bcbdc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1845ba9bee80000001</sys_recorded_at>
+        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
+        <sys_updated_on>2022-11-09 09:12:41</sys_updated_on>
+        <type>Catalog Items Catalog</type>
+        <update_guid>25823039f6cf1510b65dd16efb4747dc</update_guid>
+        <update_guid_history>25823039f6cf1510b65dd16efb4747dc:-1171146055</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete display_value="Service Catalog.WF_DemoRP">ea74406e1bfc3150e4546395604bcb17</sys_audit_delete>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>dev.sharmaa</sys_created_by>
+        <sys_created_on>2023-08-24 09:47:59</sys_created_on>
+        <sys_db_object display_value="" name="sc_cat_item_catalog">sc_cat_item_catalog</sys_db_object>
+        <sys_id>5ba964d624c946e6a26bc9eb163b2699</sys_id>
+        <sys_metadata>e98278f51bcf1510e4546395604bcb38</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Service Catalog.WF_DemoRP</sys_name>
+        <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
+        <sys_parent display_value="">61b1fcb51bcf1510e4546395604bcbe1</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
+        <sys_scope_delete display_value="">8659b0305ba044288fd412e3da1d1840</sys_scope_delete>
+        <sys_update_name>sc_cat_item_catalog_e98278f51bcf1510e4546395604bcb38</sys_update_name>
+        <sys_update_version display_value="sc_cat_item_catalog_e98278f51bcf1510e4546395604bcb38">e98230391bcf1510e4546395604bcbdc</sys_update_version>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2023-08-24 09:47:59</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>

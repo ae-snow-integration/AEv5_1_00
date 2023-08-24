@@ -35,13 +35,28 @@
     try {
         gs.debug('Business Rule : AETP Close Parent Request : Execution Started...');
         var ritmID = current.getValue('request_item');
-        var grCpfa = new GlideRecord('sc_req_item');
-        if (grCpfa.get(ritmID)) {
-            if (grCpfa.isValidRecord()) {
-                grCpfa.request_state = 'closed_complete';
-                grCpfa.state = 3;
-                grCpfa.update();
-                gs.debug('Business Rule : AETP Close Parent Request : Closing the Parent Request Item ' + grCpfa.number);
+        var allTskDone = false;
+        var grCpfaTsk = new GlideRecord('sc_task');
+        grCpfaTsk.addQuery('request_item', ritmID);
+        grCpfaTsk.query();
+        if (grCpfaTsk.hasNext()) {
+            while (grCpfaTsk.next()) {
+                if (grCpfaTsk.state == 3 || grCpfaTsk.state == 4 || grCpfaTsk.state == 7)
+                    allTskDone = true;
+                else
+                    allTskDone = false;
+            }
+            gs.debug('Business Rule : AETP Close Parent Request : All Tasks Done Status : ' + allTskDone);
+        }
+        if (allTskDone) {
+            var grCpfa = new GlideRecord('sc_req_item');
+            if (grCpfa.get(ritmID)) {
+                if (grCpfa.isValidRecord()) {
+                    grCpfa.request_state = 'closed_complete';
+                    grCpfa.state = 3;
+                    grCpfa.update();
+                    gs.debug('Business Rule : AETP Close Parent Request : Closing the Parent Request Item ' + grCpfa.number);
+                }
             }
         }
         gs.debug('Business Rule : AETP Close Parent Request : Execution Completed...');
@@ -55,15 +70,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>8327d830dbc23b00717cfdb61d9619d3</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Close Parent if Fulfilled by Automation</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_8327d830dbc23b00717cfdb61d9619d3</sys_update_name>
-        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
-        <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2023-08-21 07:49:26</sys_updated_on>
         <template/>
         <when>after</when>
     </sys_script>

@@ -16,17 +16,45 @@
         </sys_ui_form_section>
         <sys_ui_form_section action="INSERT_OR_UPDATE">
             <position>1</position>
-            <sys_created_by>adarsh.sharma</sys_created_by>
-            <sys_created_on>2020-07-16 07:38:40</sys_created_on>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2023-08-21 07:58:32</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>77fba759db8e5c1054bcfd831d961994</sys_id>
+            <sys_id>f9ae44ed1b7831501749ed34604bcb24</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_overrides/>
             <sys_ui_form display_value="x_aetp_ae500_automationedge_workflow_metadata" name="x_aetp_ae500_automationedge_workflow_metadata" sys_domain="global" view="Default view">3ffba759db8e5c1054bcfd831d961990</sys_ui_form>
-            <sys_ui_section caption="AutomationEdge Connection Details" display_value="AutomationEdge Connection Details" name="x_aetp_ae500_automationedge_workflow_metadata" sys_domain="global" view="Default view">bffba759db8e5c1054bcfd831d96198e</sys_ui_section>
-            <sys_updated_by>adarsh.sharma</sys_updated_by>
-            <sys_updated_on>2020-07-16 07:38:40</sys_updated_on>
+            <sys_ui_section caption="Connection Details" display_value="Connection Details" name="x_aetp_ae500_automationedge_workflow_metadata" sys_domain="global" view="Default view">b9ae44ed1b7831501749ed34604bcb10</sys_ui_section>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2023-08-21 07:58:32</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2023-08-21 07:58:32</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>71ae44ed1b7831501749ed34604bcb28</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_aetp_ae500_automationedge_workflow_metadata" name="x_aetp_ae500_automationedge_workflow_metadata" sys_domain="global" view="Default view">3ffba759db8e5c1054bcfd831d961990</sys_ui_form>
+            <sys_ui_section caption="Workflow Metadata" display_value="Workflow Metadata" name="x_aetp_ae500_automationedge_workflow_metadata" sys_domain="global" view="Default view">31ae44ed1b7831501749ed34604bcb12</sys_ui_section>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2023-08-21 07:58:32</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>3</position>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2023-08-21 08:19:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>615318251bb831501749ed34604bcb18</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_aetp_ae500_automationedge_workflow_metadata" name="x_aetp_ae500_automationedge_workflow_metadata" sys_domain="global" view="Default view">3ffba759db8e5c1054bcfd831d961990</sys_ui_form>
+            <sys_ui_section caption="Audit Log" display_value="Audit Log" name="x_aetp_ae500_automationedge_workflow_metadata" sys_domain="global" view="Default view">e953d4251bb831501749ed34604bcbbd</sys_ui_section>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2023-08-21 08:19:00</sys_updated_on>
         </sys_ui_form_section>
         <sys_ui_form action="INSERT_OR_UPDATE">
             <name>x_aetp_ae500_automationedge_workflow_metadata</name>

@@ -645,10 +645,30 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
                 if (tempValue.includes("%%")) {
                     gs.debug(logPrefix_payload + '%% : ' + tempValue);
                     tempValue = tempValue.replaceAll("%%", "");
-                    tempNewValue = ritm_gr.getValue(tempValue);
+
+                    var arrElem = tempValue.split(".");
+                    if (arrElem.length == 1)
+                        tempNewValue = ritm_gr.getValue(arrElem[0]);
+
+                    if (arrElem.length == 2) {
+                        var l2_ge1 = ritm_gr.getElement(arrElem[0]);
+                        var l2_ge1_gr = l2_ge1.getRefRecord();
+                        tempNewValue = l2_ge1_gr.getValue(arrElem[1]);
+                    }
+
+                    if (arrElem.length == 3) {
+                        var l3_ge1 = ritm_gr.getElement(arrElem[0]);
+                        var l3_ge1_gr = l3_ge1.getRefRecord();
+
+                        var l3_ge2 = l3_ge1_gr.getElement(arrElem[1]);
+                        var l3_ge2_gr = l3_ge2.getRefRecord();
+                        tempNewValue = l3_ge2_gr.getValue(arrElem[2]);
+                    }
+
                     if (tempNewValue) {
                         checkOccurances[i].value = tempNewValue;
-                    }
+                    }else
+                        checkOccurances[i].value = "NULL";						
                     gs.debug(logPrefix_payload + 'tempNewValue : ' + tempValue + ' ' + checkOccurances[i]);
                 } else {
                     if (tempValue.includes("%$")) {
@@ -757,22 +777,22 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
     similarMappingExists: function(mappingID) {
         try {
             var result = false;
-			gs.debug('similarMappingExists : Mapping ID found : ' + mappingID);				
+            gs.debug('similarMappingExists : Mapping ID found : ' + mappingID);
             if (mappingID) {
                 var gr = new GlideRecord('x_aetp_ae500_automationedge_mapping');
                 if (gr.get(mappingID)) {
                     if (gr.is_catalog_automation == true) {
-						gs.debug('similarMappingExists : Catalog Item ID Found as ' + gr.getValue(catalog_item).toString());
+                        gs.debug('similarMappingExists : Catalog Item ID Found as ' + gr.getValue(catalog_item).toString());
                         result = this.__findCatalogMappingExists(gr.catalog_item);
                     } else {
-						gs.debug('similarMappingExists : Table Details found as ' + gr.trigger_table + ' - ' + gr.trigger_qualification);
+                        gs.debug('similarMappingExists : Table Details found as ' + gr.trigger_table + ' - ' + gr.trigger_qualification);
                         result = this.__findNonCatalogMappingExists(gr.trigger_table, gr.trigger_qualification);
                     }
                 }
             }
         } catch (ex) {
             gs.debug('checkStagingExists - Error ' + ex);
-			result = false;
+            result = false;
         }
         return result;
     },
@@ -781,7 +801,7 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
         var gr = new GlideRecord('x_aetp_ae500_automationedge_mapping');
         gr.addQuery('catalog_item', catItemID);
         gr.addQuery('is_catalog_automation', true);
-		gr.addQuery('active', true);
+        gr.addQuery('active', true);
         gr.query();
         if (gr.hasNext())
             result = true;
@@ -793,7 +813,7 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
         gr.addQuery('trigger_table', table);
         gr.addQuery('trigger_qualification', qual);
         gr.addQuery('is_catalog_automation', false);
-		gr.addQuery('active', true);
+        gr.addQuery('active', true);
         gr.query();
         if (gr.hasNext())
             result = true;
@@ -805,13 +825,13 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
         <sys_created_by>adarsh.sharma</sys_created_by>
         <sys_created_on>2019-06-10 12:12:33</sys_created_on>
         <sys_id>9cf656c0dbcab700717cfdb61d96199f</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>AutomationEdgeIntegrationUtils</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_include_9cf656c0dbcab700717cfdb61d96199f</sys_update_name>
-        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
-        <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2023-08-24 09:00:51</sys_updated_on>
     </sys_script_include>
 </record_update>
