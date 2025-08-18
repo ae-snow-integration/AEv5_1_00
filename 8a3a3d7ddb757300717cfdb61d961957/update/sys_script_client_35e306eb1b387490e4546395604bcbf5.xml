@@ -11,36 +11,50 @@
         <name>Hide Annotations on AutoTask Template</name>
         <order/>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
-    /*if (isLoading || newValue === '') {
-        return;
-    }*/
     if (isLoading || newValue === '') {
         var autotask1 = g_form.getValue('is_automation_task').toString();
-        //alert(backup)
         if (autotask1 == "true") {
             document.getElementsByClassName("annotation-row")[0].style.display = 'table-row';
             document.getElementsByClassName("annotation-row")[1].style.display = 'table-row';
             document.getElementsByClassName("annotation-row")[2].style.display = 'table-row';
+            g_form.getReference("parent_mapping", showHideAnnotations);
+            document.getElementsByClassName("annotation-row")[3].style.display = 'table-row';
+            document.getElementsByClassName("annotation-row")[4].style.display = 'table-row';
         } else {
             document.getElementsByClassName("annotation-row")[0].style.display = 'none';
             document.getElementsByClassName("annotation-row")[1].style.display = 'none';
             document.getElementsByClassName("annotation-row")[2].style.display = 'none';
+            document.getElementsByClassName("annotation-row")[3].style.display = 'none';
+            document.getElementsByClassName("annotation-row")[4].style.display = 'none';
         }
+        g_form.setDisplay("cloned_from", false);
         return;
     }
     var autotask = g_form.getValue('is_automation_task').toString();
-    //alert(backup)
     if (autotask == "true") {
         document.getElementsByClassName("annotation-row")[0].style.display = 'table-row';
         document.getElementsByClassName("annotation-row")[1].style.display = 'table-row';
         document.getElementsByClassName("annotation-row")[2].style.display = 'table-row';
+        g_form.getReference("parent_mapping", showHideAnnotations);
     } else {
         document.getElementsByClassName("annotation-row")[0].style.display = 'none';
         document.getElementsByClassName("annotation-row")[1].style.display = 'none';
         document.getElementsByClassName("annotation-row")[2].style.display = 'none';
+        document.getElementsByClassName("annotation-row")[3].style.display = 'none';
+        document.getElementsByClassName("annotation-row")[4].style.display = 'none';
     }
-	g_form.setVisible("cloned_from", false);
-	g_form.setVisible("inactivate_clone_parent", false);
+    g_form.setDisplay("cloned_from", false);
+    g_form.setDisplay("inactivate_clone_parent", false);
+}
+
+function showHideAnnotations(parentMap) {
+    if (parentMap.is_catalog_automation === 'true') {
+        document.getElementsByClassName("annotation-row")[3].style.display = 'none';
+        document.getElementsByClassName("annotation-row")[4].style.display = 'none';
+    } else {
+        document.getElementsByClassName("annotation-row")[3].style.display = 'table-row';
+        document.getElementsByClassName("annotation-row")[4].style.display = 'table-row';
+    }
 }]]></script>
         <sys_class_name>sys_script_client</sys_class_name>
         <sys_created_by>dev.sharmaa</sys_created_by>
@@ -48,7 +62,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>35e306eb1b387490e4546395604bcbf5</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>50</sys_mod_count>
         <sys_name>Hide Annotations on AutoTask Template</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
@@ -56,7 +70,7 @@
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_client_35e306eb1b387490e4546395604bcbf5</sys_update_name>
         <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2023-08-23 18:27:02</sys_updated_on>
+        <sys_updated_on>2024-02-13 04:35:36</sys_updated_on>
         <table>x_aetp_ae500_autotask_template</table>
         <type>onChange</type>
         <ui_type>10</ui_type>

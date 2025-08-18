@@ -1,42 +1,62 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element attributes="update_synch=true" db_object_id="777f39821bd93010a96e639b234bcbf3" extends="sys_template" label="AutomationEdge AutoTask Template" max_length="40" name="x_aetp_ae500_autotask_template" type="collection">
-        <element label="Assignment Group - Failure" max_length="32" name="assignment_group_failure" reference="sys_user_group" reference_qual="active=true^EQ" reference_qual_condition="active=true^EQ" type="reference"/>
-        <element choice="1" label="AutomationEdge Server" max_length="32" name="automationedge_server" reference="x_aetp_ae500_automationedge_workflow_metadata" type="reference">
+    <element attributes="update_synch=true" db_object_id="777f39821bd93010a96e639b234bcbf3" extends="sys_template" label="Automation Task Template" max_length="40" name="x_aetp_ae500_autotask_template" type="collection">
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return '';  // return the calculated value&#13;&#10;&#13;&#10;})(current);" choice="1" label="Output Parameters" max_length="40" name="output_parameters" type="choice">
             <choice/>
         </element>
-        <element choice="1" label="Catalog Item Questions" max_length="40" name="catalog_item_questions" type="choice">
-            <choice/>
-        </element>
-        <element label="Cloned from" max_length="32" name="cloned_from" read_only="true" reference="x_aetp_ae500_autotask_template" type="reference"/>
-        <element label="Fixed Value" max_length="128" name="fixed_value" type="string"/>
-        <element label="Inactivate Clone Parent" max_length="40" name="inactivate_clone_parent" read_only="true" type="boolean"/>
-        <element label="is Automation Task" max_length="40" name="is_automation_task" type="boolean"/>
-        <element default="true" label="Is Synchronous" max_length="40" name="is_synchronous" type="boolean"/>
-        <element label="Mapping Details" max_length="4000" name="mapping_details" type="simple_name_values"/>
-        <element label="Map to Field" max_length="40" name="map_to_field" type="boolean"/>
-        <element label="Map to Fixed Value" max_length="40" name="map_to_fixed_value" type="boolean"/>
-        <element label="Parent Mapping" max_length="32" name="parent_mapping" read_only="true" reference="x_aetp_ae500_automationedge_mapping" type="reference"/>
-        <element attributes="json_view=true" label="Payload Template" max_length="4000" name="payload_template" type="json"/>
-        <element attributes="allow_references=true" dependent="trigger_table" dependent_on_field="trigger_table" label="Table Fields" max_length="80" name="table_fields" type="field_name" use_dependent_field="true"/>
         <element attributes="includeNone=true,base_start=true,tableChoicesScript=AutomationEdgeGetTables,edge_encryption_enabled=true" label="Trigger Table" max_length="80" name="trigger_table" type="table_name"/>
-        <element label="Update Request with Response" max_length="40" name="update_request" type="boolean"/>
-        <element label="Update Request with Notes" max_length="40" name="update_request_with_notes" type="boolean"/>
-        <element choice="1" label="Workflow Name" max_length="120" name="workflow_name" type="choice">
-            <choice/>
-        </element>
         <element choice="1" label="Workflow Parameters" max_length="40" name="workflow_parameters" type="choice">
             <choice/>
         </element>
+        <element label="Update Request with Response" max_length="40" name="update_request" type="boolean"/>
+        <element attributes="json_view=true" label="Payload Template" max_length="4000" name="payload_template" type="json"/>
+        <element label="Update Request with Notes" max_length="40" name="update_request_with_notes" type="boolean"/>
+        <element attributes="allow_references=true" dependent="trigger_table" dependent_on_field="trigger_table" label="Table Fields" max_length="80" name="table_fields" type="field_name" use_dependent_field="true"/>
+        <element choice="1" label="Workflow Name" max_length="120" name="workflow_name" type="choice">
+            <choice/>
+        </element>
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return '';  // return the calculated value&#13;&#10;&#13;&#10;})(current);" choice="3" default="1" label="Approval Rule" max_length="40" name="approval_rule" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="All Must Approve" sequence="1" value="0"/>
+                <element inactive_on_update="false" label="Anyone Approves" sequence="10" value="1"/>
+            </choice>
+        </element>
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return '';  // return the calculated value&#13;&#10;&#13;&#10;})(current);" label="Output Mapping" max_length="4000" name="output_mapping" type="simple_name_values"/>
+        <element label="Assignment Group - Failure" max_length="32" name="assignment_group_failure" reference="sys_user_group" reference_qual="active=true^EQ" reference_qual_condition="active=true^EQ" type="reference"/>
+        <element label="Input Mapping" max_length="4000" name="mapping_details" type="simple_name_values"/>
+        <element label="Map to Field" max_length="40" name="map_to_field" type="boolean"/>
+        <element label="Map to Fixed Value" max_length="40" name="map_to_fixed_value" type="boolean"/>
+        <element default="true" label="Is Synchronous" max_length="40" name="is_synchronous" type="boolean"/>
+        <element label="Parent Mapping" max_length="32" name="parent_mapping" read_only="true" reference="x_aetp_ae500_automationedge_mapping" type="reference"/>
+        <element attributes="encode_utf8=false" label="Approving User" max_length="32" name="approving_user" reference="sys_user" type="reference"/>
+        <element calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return '';  // return the calculated value&#13;&#10;&#13;&#10;})(current);" dependent="trigger_table" dependent_on_field="trigger_table" label="Outmap fields" max_length="80" name="outmap_fields" type="field_name" use_dependent_field="true"/>
+        <element label="Cloned from" max_length="32" name="cloned_from" read_only="true" reference="x_aetp_ae500_autotask_template" type="reference"/>
+        <element label="Requires Approval?" max_length="40" name="requires_approval" type="boolean"/>
+        <element attributes="encode_utf8=false" label="Approving Group" max_length="32" name="approving_group" reference="sys_user_group" type="reference"/>
+        <element label="Inactivate Clone Parent" max_length="40" name="inactivate_clone_parent" read_only="true" type="boolean"/>
+        <element choice="1" label="Catalog Item Questions" max_length="40" name="catalog_item_questions" type="choice">
+            <choice/>
+        </element>
+        <element label="Fixed Value" max_length="128" name="fixed_value" type="string"/>
+        <element label="is Automation Task" max_length="40" name="is_automation_task" type="boolean"/>
+        <element choice="1" label="AutomationEdge Server" max_length="32" name="automationedge_server" reference="x_aetp_ae500_automationedge_workflow_metadata" type="reference">
+            <choice/>
+        </element>
         <index name="index">
-            <element name="assignment_group_failure"/>
+            <element name="approving_group"/>
         </index>
         <index name="index2">
-            <element name="automationedge_server"/>
+            <element name="approving_user"/>
         </index>
         <index name="index3">
-            <element name="cloned_from"/>
+            <element name="assignment_group_failure"/>
         </index>
         <index name="index4">
+            <element name="automationedge_server"/>
+        </index>
+        <index name="index5">
+            <element name="cloned_from"/>
+        </index>
+        <index name="index6">
             <element name="parent_mapping"/>
         </index>
     </element>

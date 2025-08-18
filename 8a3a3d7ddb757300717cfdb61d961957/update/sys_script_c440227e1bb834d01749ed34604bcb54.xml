@@ -7,7 +7,7 @@
         <action_query>false</action_query>
         <action_update>false</action_update>
         <active>true</active>
-        <add_message>false</add_message>
+        <add_message>true</add_message>
         <advanced>true</advanced>
         <change_fields>false</change_fields>
         <client_callable>false</client_callable>
@@ -15,14 +15,15 @@
         <condition/>
         <description/>
         <execute_function>false</execute_function>
-        <filter_condition table="sc_task">x_aetp_ae500_automated=true^x_aetp_ae500_automationedge_mappingISNOTEMPTY^state&lt;2^request_item.state=2^EQ<item endquery="false" field="x_aetp_ae500_automated" goto="false" newquery="false" operator="=" or="false" value="true"/>
+        <filter_condition table="sc_task">x_aetp_ae500_automated=true^x_aetp_ae500_automationedge_mappingISNOTEMPTY^state&lt;2^request_item.state=2^x_aetp_ae500_automation_task_template.requires_approval!=true^EQ<item endquery="false" field="x_aetp_ae500_automated" goto="false" newquery="false" operator="=" or="false" value="true"/>
             <item endquery="false" field="x_aetp_ae500_automationedge_mapping" goto="false" newquery="false" operator="ISNOTEMPTY" or="false" value=""/>
             <item display_value="Work in Progress" endquery="false" field="state" goto="false" newquery="false" operator="&lt;" or="false" value="2"/>
             <item display_value="Work in Progress" endquery="false" field="request_item.state" goto="false" newquery="false" operator="=" or="false" value="2"/>
+            <item endquery="false" field="x_aetp_ae500_automation_task_template.requires_approval" goto="false" newquery="false" operator="!=" or="false" value="true"/>
             <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
         </filter_condition>
         <is_rest>false</is_rest>
-        <message/>
+        <message><![CDATA[<p>Creating Staging Request for the task</p>]]></message>
         <name>Trigger Automated Task from Catalog Task</name>
         <order>200</order>
         <priority>100</priority>
@@ -41,15 +42,15 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>c440227e1bb834d01749ed34604bcb54</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Trigger Automated Task from Catalog Task</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_c440227e1bb834d01749ed34604bcb54</sys_update_name>
-        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
-        <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2025-02-24 09:25:31</sys_updated_on>
         <template>state=2^EQ</template>
         <when>after</when>
     </sys_script>

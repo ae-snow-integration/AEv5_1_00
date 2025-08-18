@@ -13,7 +13,7 @@
         <choice/>
         <choice_field/>
         <choice_table/>
-        <column_label>Input Variable</column_label>
+        <column_label>Variable</column_label>
         <comments/>
         <create_roles/>
         <default_value/>
@@ -52,13 +52,13 @@
         <sys_class_name>sys_dictionary</sys_class_name>
         <sys_created_by>adarsh.sharma</sys_created_by>
         <sys_created_on>2019-06-07 11:38:49</sys_created_on>
-        <sys_name>Input Variable</sys_name>
+        <sys_name>Variable</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_dictionary_x_aetp_ae500_automationedge_workflow_details_input_variable</sys_update_name>
-        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
-        <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2023-08-31 11:43:42</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>

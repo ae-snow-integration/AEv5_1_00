@@ -19,12 +19,83 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
             gs.debug("AutomationEdgeIntegrationUtils : getAETokenRequestBody : Entered function...");
         var gr = new GlideRecord('x_aetp_ae500_automationedge_workflow_metadata');
         if (gr.get(serverSysID)) {
-            tokenBody = 'username=' + gr.getValue('username').toString();
-            tokenBody = tokenBody + '&password=' + gr.password.getDecryptedValue().toString();
+            if (gr.getValue('authentication_type') == '1') {
+                tokenBody = 'username=' + gr.getValue('username').toString();
+                tokenBody = tokenBody + '&password=' + gr.password.getDecryptedValue().toString();
+            }
+            if (gr.getValue('authentication_type') == '2') {
+                tokenBody = 'grant_type=client_credentials&client_id=' + gr.getValue('client_id').toString();
+                tokenBody = tokenBody + '&client_secret=' + gr.client_secret.getDecryptedValue().toString();
+            }
             if (logger)
                 gs.debug("AutomationEdgeIntegrationUtils : getAETokenRequestBody : tokenBody retrieved and dispacthed");
         }
         return tokenBody.toString();
+    },
+    testServerConnection: function(srvrURL, uname, passwd, op) {
+        var userName = '',
+            pwd = '',
+            svrUrl = '',
+            ops = '';
+        if (uname)
+            userName = uname;
+        else
+            userName = this.getParameter("sysparm_user_name");
+        if (passwd)
+            pwd = passwd;
+        else
+            pwd = this.getParameter("sysparm_passwd");
+        if (srvrURL)
+            svrUrl = srvrURL;
+        else
+            svrUrl = this.getParameter("sysparm_server_url");
+        if (op)
+            ops = op;
+        else
+            ops = this.getParameter("sysparm_operation");
+        gs.info('AutomationEdgeIntegrationUtils : testServerConnection : Details Received - ' + userName + " - " + svrUrl + " - " + ops);
+        if (ops == "NEW") {
+            if (svrUrl && pwd && userName) {
+                try {
+                    var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', 'GetToken'); {
+                        var aeURL = svrUrl;
+                        gs.debug('AutomationEdgeIntegrationUtils : testServerConnection : Server URL received as ' + aeURL);
+                        if (aeURL) {
+                            r.setEndpoint(aeURL + r.getEndpoint());
+                            var tokenReqBody = 'username=' + userName + '&password=' + pwd;
+                            r.setRequestBody(tokenReqBody);
+                            if (tokenReqBody) {
+                                gs.debug('AutomationEdgeIntegrationUtils : testServerConnection : token body created successfully');
+                                var response = r.execute();
+                                var responseBody = response.getBody();
+                                var respJson = JSON.parse(responseBody);
+                                var result = respJson.success;
+                                if (result)
+                                    return "true";
+                                else
+                                    return "false";
+                            }
+                        }
+                    }
+                } catch (ex) {
+                    gs.error("AutomationEdgeIntegrationUtils : testServerConnection : Exception Raised : ", ex);
+                    return "error";
+                }
+            } else {
+                return "Required Details Missing";
+            }
+        }
+        if (ops == "EXISTS") {
+            if (svrUrl) {
+                var res = this.getAESessionToken(svrUrl);
+                if (res.token_received)
+                    return true;
+                else
+                    return false;
+            } else {
+                return "Target Record Reference Missing";
+            }
+        }
     },
     getAESessionToken: function(serverSysID) {
         var jsonString = '{"token_received" : false,"session_token": "NA", "error":"NA", "status_code":"NA", "response_body": "NA"}';
@@ -33,7 +104,12 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
             gs.debug("AutomationEdgeIntegrationUtils : getAESessionToken : Entered function...");
             var server = new GlideRecord('x_aetp_ae500_automationedge_workflow_metadata');
             if (server.get(serverSysID)) {
-                var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', 'GetToken'); {
+                var restMethod = '';
+                if (server.getValue('authentication_type') == '1')
+                    restMethod = 'GetToken';
+                if (server.getValue('authentication_type') == '2')
+                    restMethod = 'GetOAuthToken';
+                var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', restMethod); {
                     var aeURL = server.server_url;
                     if (aeURL) {
                         gs.debug("AutomationEdgeIntegrationUtils : getAESessionToken : aeURL : " + aeURL);
@@ -51,15 +127,25 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
                             //if (statusCode === 200) 
                             if (responseBody) {
                                 var responseJson = JSON.parse(responseBody);
-                                var success = responseJson.success;
+                                var success = false;
+                                if (restMethod == "GetToken")
+                                    success = responseJson.success;
+                                if (restMethod == "GetOAuthToken" && responseJson.access_token)
+                                    success = true;
                                 if (success) {
                                     jsonResult.token_received = true;
-                                    jsonResult.session_token = responseJson.sessionToken;
+                                    if (restMethod == "GetToken")
+                                        jsonResult.session_token = responseJson.sessionToken;
+                                    if (restMethod == "GetOAuthToken" && responseJson.access_token)
+                                        jsonResult.session_token = responseJson.access_token;
                                     jsonResult.status_code = statusCode;
                                     jsonResult.response_body = responseBody;
                                 } else {
                                     jsonResult.token_received = false;
-                                    jsonResult.error = responseJson.errorMessage;
+                                    if (restMethod == "GetToken")
+                                        jsonResult.error = responseJson.errorMessage;
+                                    if (restMethod == "GetOAuthToken" && responseJson.access_token)
+                                        jsonResult.error = responseJson.errorCode;
                                     jsonResult.status_code = statusCode;
                                     jsonResult.response_body = responseBody;
                                 }
@@ -91,9 +177,13 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
                     var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', 'Execute');
                     var aeRequest = '';
                     var aeURL = staging.automationedge_server.server_url;
+                    var authType = staging.automationedge_server.authentication_type;
                     if (aeURL) {
                         r.setEndpoint(aeURL + r.getEndpoint());
-                        r.setRequestHeader('X-session-token', token);
+                        if (authType == '1')
+                            r.setRequestHeader('X-session-token', token);
+                        if (authType == '2')
+                            r.setRequestHeader('Authorization', 'Bearer ' + token);
                         r.setRequestBody(staging.automationedge_call_payload);
                         var response = r.execute();
                         var responseBody = response.getBody();
@@ -540,7 +630,7 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
                             stg.automationedge_call_payload = JSON.stringify(payload);
                             stg.staging_request_status = 'New';
                             response = stg.insert();
-                            gs.debug(logPrefix + ' : Initiating Staging Request Creation successful with ' + stgID);
+                            gs.debug(logPrefix + ' : Initiating Staging Request Creation successful with ' + response);
                         }
                     }
                 }
@@ -549,11 +639,51 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
             gs.debug(logPrefix + ' : EXCEPTION RAISED : ' + ex);
         }
     },
+    processInboundResponseForNonCatalog: function(strJSON, tableName, recID, aeTaskTemplate) {
+        var logPrefix = 'AutomationEdgeIntegrationUtils : processInboundResponseForNonCatalog : ';
+        var recUpd;
+        var response = '';
+        try {
+            gs.debug(logPrefix + ' : Initiating Inbound Response Processing');
+            var respJson = JSON.parse(strJSON);
+            gs.debug(logPrefix + ' : Response JSON received as ' + strJSON);
+            var rec = new GlideRecord(tableName);
+            if (rec.get(recID)) {
+                rec.query();
+                if (rec.isValidRecord()) {
+                    gs.debug(logPrefix + ' : Transaction Record Found');
+                    var grTskTmp = new GlideRecord('x_aetp_ae500_autotask_template');
+                    if (grTskTmp.get(aeTaskTemplate)) {
+                        var outMapJSON = JSON.parse(grTskTmp.getValue("output_mapping"));
+                        var grRec = new GlideRecord(tableName);
+                        if (grRec.get(recID)) {
+                            var fields = Object.keys(outMapJSON);
+                            for (var a in fields) {
+                                gs.debug(logPrefix + ' : Field/Value Pair as ' + fields[a] + "/" + respJson[outMapJSON[fields[a]]]);
+                                grRec.setValue(fields[a], respJson[outMapJSON[fields[a]]]);
+                            }
+                            recUpd = grRec.update();
+                            recUpd = grRec.number;
+                            gs.debug(logPrefix + ' : Transaction Record Updated : ' + recUpd);
+                        }
+                    }
+                }
+            }
+            return recUpd;
+        } catch (ex) {
+            gs.debug(logPrefix + ' : EXCEPTION RAISED : ' + ex);
+        }
+    },
     checkServerStatus: function(serverSysID) {
         try {
             var srvr = new GlideRecord('x_aetp_ae500_automationedge_workflow_metadata');
             if (srvr.get(serverSysID)) {
-                var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', 'GetToken'); {
+                var restMethod = '';
+                if (srvr.getValue('authentication_type') == '1')
+                    restMethod = 'GetToken';
+                if (srvr.getValue('authentication_type') == '2')
+                    restMethod = 'GetOAuthToken';
+                var r = new sn_ws.RESTMessageV2('AutomationEdgeSynchronousCall', restMethod); {
                     var aeURL = srvr.server_url;
                     gs.debug('AutomationEdge Integration - Synchronous Execution : GetAESessionToken : Server URL Retrieved as ' + aeURL);
                     if (aeURL) {
@@ -565,7 +695,16 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
                             var response = r.execute();
                             var responseBody = response.getBody();
                             var respJson = JSON.parse(responseBody);
-                            var result = respJson.success;
+                            var result = '';
+                            if (restMethod == 'GetToken')
+                                result = respJson.success;
+                            if (restMethod == 'GetOAuthToken') {
+                                result = respJson.access_token;
+                                if (result != "")
+                                    result = true;
+                                else
+                                    result = false;
+                            }
                             if (result)
                                 return true;
                             else
@@ -613,79 +752,74 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
                 cfgSource = gr.automationedge_server.source.toString();
                 if (logger)
                     gs.debug(logPrefix_payload + workflowName + ' : ' + gr.payload_template + ' : ' + cfgOrg);
-                var parmsString = JSON.stringify(jsonPayload.params);
                 if (logger)
                     gs.debug(logPrefix_payload + 'Query String : ' + catalogQuery);
-                gs.debug(logPrefix_payload + 'Parms String : ' + parmsString);
             }
-            var parmsJSON = '';
-            var questions = new GlideRecord('sc_item_option_mtom');
-            questions.addQuery('request_item', currentSys_id);
-            questions.query();
-            parmsJSON = JSON.parse(parmsString);
-            if (questions.hasNext()) {
-                while (questions.next()) {
-                    var qName = questions.sc_item_option.item_option_new.name;
-                    var qValue = questions.sc_item_option.value;
-                    for (i = 0; i < parmsJSON.length; i++) {
-                        var t = parmsJSON[i].value;
-                        if (t.equals(qName)) {
-                            parmsJSON[i].value = qValue.toString();
+            if (jsonPayload.params) {
+                var parmsString = JSON.stringify(jsonPayload.params);
+                gs.debug(logPrefix_payload + 'Parms String : ' + parmsString);
+                var parmsJSON = '';
+                var questions = new GlideRecord('sc_item_option_mtom');
+                questions.addQuery('request_item', currentSys_id);
+                questions.query();
+                parmsJSON = JSON.parse(parmsString);
+                if (questions.hasNext()) {
+                    while (questions.next()) {
+                        var qName = questions.sc_item_option.item_option_new.name;
+                        var qValue = questions.sc_item_option.value;
+                        for (i = 0; i < parmsJSON.length; i++) {
+                            var t = parmsJSON[i].value;
+                            if (t.equals(qName)) {
+                                parmsJSON[i].value = qValue.toString();
+                            }
                         }
                     }
                 }
-            }
-            parmsString = JSON.stringify(parmsJSON);
-            var checkOccurances = JSON.parse(parmsString);
-            for (var i = 0; i < checkOccurances.length; i++) {
-                gs.debug(logPrefix_payload + 'checkOccurances : ' + JSON.stringify(checkOccurances[i]));
-                var tempValue = checkOccurances[i].value.toString();
-                var tempNewValue = "";
-                gs.debug(logPrefix_payload + 'tempValue : ' + tempValue);
-                if (tempValue.includes("%%")) {
-                    gs.debug(logPrefix_payload + '%% : ' + tempValue);
-                    tempValue = tempValue.replaceAll("%%", "");
+                parmsString = JSON.stringify(parmsJSON);
+                var checkOccurances = JSON.parse(parmsString);
+                for (var i = 0; i < checkOccurances.length; i++) {
+                    gs.debug(logPrefix_payload + 'checkOccurances : ' + JSON.stringify(checkOccurances[i]));
+                    var tempValue = checkOccurances[i].value.toString();
+                    var tempNewValue = "";
+                    gs.debug(logPrefix_payload + 'tempValue : ' + tempValue);
+                    if (tempValue.includes("%%")) {
+                        gs.debug(logPrefix_payload + '%% : ' + tempValue);
+                        tempValue = tempValue.replaceAll("%%", "");
+                        var arrElem = tempValue.split(".");
+                        if (arrElem.length == 1)
+                            tempNewValue = ritm_gr.getValue(arrElem[0]);
+                        if (arrElem.length == 2) {
+                            var l2_ge1 = ritm_gr.getElement(arrElem[0]);
+                            var l2_ge1_gr = l2_ge1.getRefRecord();
+                            tempNewValue = l2_ge1_gr.getValue(arrElem[1]);
+                        }
+                        if (arrElem.length == 3) {
+                            var l3_ge1 = ritm_gr.getElement(arrElem[0]);
+                            var l3_ge1_gr = l3_ge1.getRefRecord();
 
-                    var arrElem = tempValue.split(".");
-                    if (arrElem.length == 1)
-                        tempNewValue = ritm_gr.getValue(arrElem[0]);
-
-                    if (arrElem.length == 2) {
-                        var l2_ge1 = ritm_gr.getElement(arrElem[0]);
-                        var l2_ge1_gr = l2_ge1.getRefRecord();
-                        tempNewValue = l2_ge1_gr.getValue(arrElem[1]);
-                    }
-
-                    if (arrElem.length == 3) {
-                        var l3_ge1 = ritm_gr.getElement(arrElem[0]);
-                        var l3_ge1_gr = l3_ge1.getRefRecord();
-
-                        var l3_ge2 = l3_ge1_gr.getElement(arrElem[1]);
-                        var l3_ge2_gr = l3_ge2.getRefRecord();
-                        tempNewValue = l3_ge2_gr.getValue(arrElem[2]);
-                    }
-
-                    if (tempNewValue) {
-                        checkOccurances[i].value = tempNewValue;
-                    }else
-                        checkOccurances[i].value = "NULL";						
-                    gs.debug(logPrefix_payload + 'tempNewValue : ' + tempValue + ' ' + checkOccurances[i]);
-                } else {
-                    if (tempValue.includes("%$")) {
-                        gs.debug(logPrefix_payload + '%$ : ' + tempValue);
-                        tempValue = tempValue.replaceAll("%$", "");
-                        checkOccurances[i].value = tempValue;
+                            var l3_ge2 = l3_ge1_gr.getElement(arrElem[1]);
+                            var l3_ge2_gr = l3_ge2.getRefRecord();
+                            tempNewValue = l3_ge2_gr.getValue(arrElem[2]);
+                        }
+                        if (tempNewValue) {
+                            checkOccurances[i].value = tempNewValue;
+                        } else
+                            checkOccurances[i].value = "NULL";
                         gs.debug(logPrefix_payload + 'tempNewValue : ' + tempValue + ' ' + checkOccurances[i]);
+                    } else {
+                        if (tempValue.includes("%$")) {
+                            gs.debug(logPrefix_payload + '%$ : ' + tempValue);
+                            tempValue = tempValue.replaceAll("%$", "");
+                            checkOccurances[i].value = tempValue;
+                            gs.debug(logPrefix_payload + 'tempNewValue : ' + tempValue + ' ' + checkOccurances[i]);
+                        }
                     }
+                    gs.debug(logPrefix_payload + 'checkOccurances Value: ' + JSON.stringify(checkOccurances[i]));
                 }
-
-                gs.debug(logPrefix_payload + 'checkOccurances Value: ' + JSON.stringify(checkOccurances[i]));
+                parmsString = JSON.stringify(checkOccurances);
+                gs.debug(logPrefix_payload + 'parmsString Value: ' + parmsString);
+                jsonPayload.params = JSON.parse(parmsString);
             }
-
-            parmsString = JSON.stringify(checkOccurances);
-            gs.debug(logPrefix_payload + 'parmsString Value: ' + parmsString);
-
-            jsonPayload.params = JSON.parse(parmsString);
             jsonPayload.sourceId = currentSys_id;
             jsonPayload.userId = gs.getUserName();
             jsonPayload.source = cfgSource;
@@ -825,13 +959,13 @@ AutomationEdgeIntegrationUtils.prototype = Object.extendsObject(global.AbstractA
         <sys_created_by>adarsh.sharma</sys_created_by>
         <sys_created_on>2019-06-10 12:12:33</sys_created_on>
         <sys_id>9cf656c0dbcab700717cfdb61d96199f</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>32</sys_mod_count>
         <sys_name>AutomationEdgeIntegrationUtils</sys_name>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy>read</sys_policy>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_include_9cf656c0dbcab700717cfdb61d96199f</sys_update_name>
         <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2023-08-24 09:00:51</sys_updated_on>
+        <sys_updated_on>2025-06-05 10:20:19</sys_updated_on>
     </sys_script_include>
 </record_update>

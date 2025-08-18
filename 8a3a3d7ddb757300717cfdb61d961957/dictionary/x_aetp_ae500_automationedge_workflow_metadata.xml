@@ -1,21 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
-    <element audit="true" db_object_id="677f39821bd93010a96e639b234bcb8b" label="AutomationEdge Workflow Metadata" max_length="40" name="x_aetp_ae500_automationedge_workflow_metadata" type="collection">
-        <element display="true" label="AutomationEdge MetaData Code" mandatory="true" max_length="40" name="automationedge_metadata_code" type="string"/>
+    <element audit="true" db_object_id="677f39821bd93010a96e639b234bcb8b" label="Server Details" max_length="40" name="x_aetp_ae500_automationedge_workflow_metadata" type="collection">
+        <element active="false" calculation="(function calculatedFieldValue(current) {&#13;&#10;&#13;&#10;&#9;// Add your code here&#13;&#10;&#9;return '';  // return the calculated value&#13;&#10;&#13;&#10;})(current);" label="Available for Use?" max_length="40" name="available_for_use" type="boolean"/>
+        <element attributes="edge_encryption_enabled=true" label="Client ID" max_length="64" name="client_id" type="string"/>
+        <element label="Source" mandatory="true" max_length="40" name="source" type="string"/>
         <element label="Organization Code" mandatory="true" max_length="40" name="organization_code" type="string"/>
-        <element attributes="is_legacy_password2=true" label="password" mandatory="true" max_length="255" name="password" type="password2"/>
-        <element choice="3" default="-1" label="Server Status" max_length="40" name="server_status" read_only="true" type="choice">
+        <element label="Client Secret" max_length="256" name="client_secret" type="password2"/>
+        <element display="true" label="AutomationEdge Server Alias" mandatory="true" max_length="40" name="automationedge_metadata_code" type="string"/>
+        <element label="Workflow Metadata" mandatory="true" max_length="8192" name="workflow_metadata" type="string"/>
+        <element attributes="is_multi_text= false;" label="Server Endpoint" mandatory="true" max_length="512" name="server_url" type="string"/>
+        <element attributes="edge_encryption_enabled=true" choice="3" default="1" label="Authentication Type" mandatory="true" max_length="40" name="authentication_type" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Status Not Verified" sequence="5" value="Status Not Verified"/>
-                <element inactive_on_update="false" label="Available" sequence="10" value="Available"/>
+                <element inactive_on_update="false" label="OAuth" sequence="2" value="2"/>
+                <element inactive_on_update="false" label="Basic" sequence="1" value="1"/>
+            </choice>
+        </element>
+        <element label="Server Fail - Recipient" max_length="32" name="u_fail_group" reference="sys_user_group" type="reference"/>
+        <element choice="3" default="Status Not Verified" label="Server Status" max_length="40" name="server_status" read_only="true" type="choice">
+            <choice>
                 <element inactive_on_update="false" label="Checking Status" sequence="20" value="Checking Status"/>
+                <element inactive_on_update="false" label="Available" sequence="10" value="Available"/>
+                <element inactive_on_update="false" label="Status Not Verified" sequence="5" value="Status Not Verified"/>
                 <element inactive_on_update="false" label="Unavailable" sequence="30" value="Unavailable"/>
             </choice>
         </element>
-        <element attributes="is_multi_text= false;" label="Server URL" mandatory="true" max_length="512" name="server_url" type="string"/>
-        <element label="Source" mandatory="true" max_length="40" name="source" type="string"/>
         <element label="Username" mandatory="true" max_length="64" name="username" type="string"/>
-        <element label="Server Fail - Recipient" max_length="32" name="u_fail_group" reference="sys_user_group" type="reference"/>
-        <element label="Workflow Metadata" mandatory="true" max_length="8192" name="workflow_metadata" type="string"/>
+        <element attributes="is_legacy_password2=true" label="password" mandatory="true" max_length="255" name="password" type="password2"/>
         <index name="index">
             <element name="u_fail_group"/>
         </index>

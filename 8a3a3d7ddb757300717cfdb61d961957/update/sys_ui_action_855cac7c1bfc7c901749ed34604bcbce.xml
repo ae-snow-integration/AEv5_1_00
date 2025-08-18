@@ -80,12 +80,27 @@ function performOperation(parent) {
             result.push(tuple);
         }
     }
+    var snObjPayload = {};
+    if (isCatalog === 'true') {
+        snObjPayload.SNClass_L1 = 'sc_request';
+        snObjPayload.SNObjID_L1 = '%%SC_REQUEST_ID%%';
+        snObjPayload.SNChild_L1 = {};
+        snObjPayload.SNChild_L1.SNClass_L2 = 'sc_req_item';
+        snObjPayload.SNChild_L1.SNObjID_L2 = '%%SC_REQ_ITEM_ID%%';
+        snObjPayload.SNChild_L1.SNChild_L2 = {};
+        snObjPayload.SNChild_L1.SNChild_L2.SNClass_L3 = 'sc_req_item';
+        snObjPayload.SNChild_L1.SNChild_L2.SNObjID_L3 = '%%SC_REQ_ITEM_ID%%';
+    } else {
+        snObjPayload.SNClass_L1 = '%%NON_SC_ENTITY%%';
+        snObjPayload.SNObjID_L1 = '%%NON_SC_ENTITY_ID%%';
+    }
     var payLoadJson = {};
     payLoadJson.workflowName = g_form.getValue('workflow_name');
     payLoadJson.userId = '%%USERID%%';
     payLoadJson.sourceId = '%%SOURCEID%%';
     payLoadJson.source = '%%SOURCE%%';
     payLoadJson.orgCode = '%%ORGCODE%%';
+    payLoadJson.SNDetails = snObjPayload;
     payLoadJson.params = result;
     g_form.setValue('payload_template', JSON.stringify(payLoadJson));
 }]]></script>
@@ -99,7 +114,7 @@ function performOperation(parent) {
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>855cac7c1bfc7c901749ed34604bcbce</sys_id>
-        <sys_mod_count>16</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_name>Map Attributes</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
@@ -107,7 +122,7 @@ function performOperation(parent) {
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_ui_action_855cac7c1bfc7c901749ed34604bcbce</sys_update_name>
         <sys_updated_by>dev.sharmaa</sys_updated_by>
-        <sys_updated_on>2023-08-23 17:52:08</sys_updated_on>
+        <sys_updated_on>2024-02-07 10:04:24</sys_updated_on>
         <table>x_aetp_ae500_autotask_template</table>
         <ui11_compatible>false</ui11_compatible>
         <ui16_compatible>false</ui16_compatible>

@@ -3,77 +3,92 @@
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>number</element>
-            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c8da8a6c1bf47c901749ed34604bcb83</list_id>
+            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">7b24a88b1b89b5101749ed34604bcbb5</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>0</position>
             <sum>false</sum>
             <sys_created_by>dev.sharmaa</sys_created_by>
-            <sys_created_on>2021-06-14 05:42:27</sys_created_on>
-            <sys_id>44da8a6c1bf47c901749ed34604bcb84</sys_id>
+            <sys_created_on>2023-09-07 11:39:10</sys_created_on>
+            <sys_id>3724a88b1b89b5101749ed34604bcbb6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>dev.sharmaa</sys_updated_by>
-            <sys_updated_on>2021-06-14 05:42:27</sys_updated_on>
+            <sys_updated_on>2023-09-07 11:39:10</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
             <element>active</element>
-            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c8da8a6c1bf47c901749ed34604bcb83</list_id>
+            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">7b24a88b1b89b5101749ed34604bcbb5</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>1</position>
             <sum>false</sum>
             <sys_created_by>dev.sharmaa</sys_created_by>
-            <sys_created_on>2021-06-14 05:42:27</sys_created_on>
-            <sys_id>c4da8a6c1bf47c901749ed34604bcb84</sys_id>
+            <sys_created_on>2023-09-07 11:39:10</sys_created_on>
+            <sys_id>b724a88b1b89b5101749ed34604bcbb6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>dev.sharmaa</sys_updated_by>
-            <sys_updated_on>2021-06-14 05:42:27</sys_updated_on>
+            <sys_updated_on>2023-09-07 11:39:10</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>is_catalog_automation</element>
-            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c8da8a6c1bf47c901749ed34604bcb83</list_id>
+            <element>service_catalog</element>
+            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">7b24a88b1b89b5101749ed34604bcbb5</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>2</position>
             <sum>false</sum>
             <sys_created_by>dev.sharmaa</sys_created_by>
-            <sys_created_on>2021-06-14 05:42:27</sys_created_on>
-            <sys_id>48da8a6c1bf47c901749ed34604bcb84</sys_id>
+            <sys_created_on>2023-09-07 11:39:10</sys_created_on>
+            <sys_id>3b24a88b1b89b5101749ed34604bcbb6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>dev.sharmaa</sys_updated_by>
-            <sys_updated_on>2021-06-14 05:42:27</sys_updated_on>
+            <sys_updated_on>2023-09-07 11:39:10</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>catalog_item</element>
-            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c8da8a6c1bf47c901749ed34604bcb83</list_id>
+            <element>category</element>
+            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">7b24a88b1b89b5101749ed34604bcbb5</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>3</position>
             <sum>false</sum>
             <sys_created_by>dev.sharmaa</sys_created_by>
-            <sys_created_on>2021-06-14 05:42:27</sys_created_on>
-            <sys_id>c8da8a6c1bf47c901749ed34604bcb84</sys_id>
+            <sys_created_on>2023-09-07 11:39:10</sys_created_on>
+            <sys_id>bb24a88b1b89b5101749ed34604bcbb6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>dev.sharmaa</sys_updated_by>
-            <sys_updated_on>2021-06-14 05:42:27</sys_updated_on>
+            <sys_updated_on>2023-09-07 11:39:10</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list_element action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
-            <element>trigger_table</element>
-            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">c8da8a6c1bf47c901749ed34604bcb83</list_id>
+            <element>catalog_item</element>
+            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">7b24a88b1b89b5101749ed34604bcbb5</list_id>
             <max_value>false</max_value>
             <min_value>false</min_value>
             <position>4</position>
             <sum>false</sum>
             <sys_created_by>dev.sharmaa</sys_created_by>
-            <sys_created_on>2021-06-14 05:42:27</sys_created_on>
-            <sys_id>4cda8a6c1bf47c901749ed34604bcb84</sys_id>
+            <sys_created_on>2023-09-07 11:39:10</sys_created_on>
+            <sys_id>3f24a88b1b89b5101749ed34604bcbb6</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>dev.sharmaa</sys_updated_by>
-            <sys_updated_on>2021-06-14 05:42:27</sys_updated_on>
+            <sys_updated_on>2023-09-07 11:39:10</sys_updated_on>
+        </sys_ui_list_element>
+        <sys_ui_list_element action="INSERT_OR_UPDATE">
+            <average_value>false</average_value>
+            <element>sequential_tasks</element>
+            <list_id display_value="x_aetp_ae500_automationedge_mapping" element="NULL" name="x_aetp_ae500_automationedge_mapping" parent="NULL" relationship="NULL" sys_domain="global" view="Default view">7b24a88b1b89b5101749ed34604bcbb5</list_id>
+            <max_value>false</max_value>
+            <min_value>false</min_value>
+            <position>5</position>
+            <sum>false</sum>
+            <sys_created_by>dev.sharmaa</sys_created_by>
+            <sys_created_on>2023-09-07 11:39:10</sys_created_on>
+            <sys_id>bf24a88b1b89b5101749ed34604bcbb6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2023-09-07 11:39:10</sys_updated_on>
         </sys_ui_list_element>
         <sys_ui_list action="INSERT_OR_UPDATE">
             <average_value>false</average_value>
@@ -87,18 +102,18 @@
             <sum>false</sum>
             <sys_class_name>sys_ui_list</sys_class_name>
             <sys_created_by>dev.sharmaa</sys_created_by>
-            <sys_created_on>2021-06-14 05:42:27</sys_created_on>
+            <sys_created_on>2023-09-07 11:39:10</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_id>c8da8a6c1bf47c901749ed34604bcb83</sys_id>
+            <sys_id>7b24a88b1b89b5101749ed34604bcbb5</sys_id>
             <sys_mod_count>0</sys_mod_count>
             <sys_name>x_aetp_ae500_automationedge_mapping</sys_name>
             <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
             <sys_policy/>
             <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
             <sys_update_name>sys_ui_list_x_aetp_ae500_automationedge_mapping_null</sys_update_name>
-            <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
-            <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
+            <sys_updated_by>dev.sharmaa</sys_updated_by>
+            <sys_updated_on>2023-09-07 11:39:10</sys_updated_on>
             <sys_user/>
             <view display_value="Default view" name="NULL">Default view</view>
             <view_name/>

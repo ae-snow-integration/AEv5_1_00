@@ -11,34 +11,51 @@
         <name>OnChange GetWorkflowParamChoiceList</name>
         <order>302</order>
         <script><![CDATA[function onChange(control, oldValue, newValue, isLoading, isTemplate) {
-	if (isLoading) {
-		return;
-	}
-	if(g_form.isNewRecord()){
-		jslog('AETP OnChange GetWorkflowParamChoiceList : Loaded');
-		if(!isLoading && newValue === ''){
-			//alert('backup')
-			g_form.clearOptions("workflow_parameters");
-			g_form.setReadOnly('workflow_parameters', true);
-			return;
-		}
-		if(!isLoading && newValue !== ''){
-			var ga = new GlideAjax('AutomationEdgeIntegrationUtils');
-			ga.addParam('sysparm_name', 'getWorkFlowParametersForChoices');
-			ga.addParam('sysparm_aeConfigID', g_form.getValue('automationedge_server'));
-			ga.addParam('sysparm_wfName', newValue);
-			ga.getXML(onResponseInput);
-		}
-	}
+    if (isLoading) {
+        return;
+    }
+    if (g_form.isNewRecord()) {
+        jslog('AETP OnChange GetWorkflowParamChoiceList : Loaded');
+        if (!isLoading && newValue === '') {
+            //alert('backup')
+            g_form.clearOptions("workflow_parameters");
+            g_form.setReadOnly('workflow_parameters', true);
+            return;
+        }
+        if (!isLoading && newValue !== '') {
+            var ga = new GlideAjax('AutomationEdgeIntegrationUtils');
+            ga.addParam('sysparm_name', 'getWorkFlowParametersForChoices');
+            ga.addParam('sysparm_aeConfigID', g_form.getValue('automationedge_server'));
+            ga.addParam('sysparm_wfName', newValue);
+            ga.getXML(onResponseInput);
+
+            var gao = new GlideAjax('AutomationEdgeIntegrationUtils');
+            gao.addParam('sysparm_name', 'getWorkFlowOutputParametersForChoices');
+            gao.addParam('sysparm_aeConfigID', g_form.getValue('automationedge_server'));
+            gao.addParam('sysparm_wfName', newValue);
+            gao.getXML(onResponseOutput);
+        }
+    }
 }
+
 function onResponseInput(serverResponse) {
-	var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
-	choices = choices.split(',');
-	g_form.clearOptions("workflow_parameters");
-	g_form.setReadOnly('workflow_parameters', false);
-	for(var key=0;key<choices.length;key++){
-		g_form.addOption("workflow_parameters", choices[key], choices[key]);
-	}
+    var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+    choices = choices.split(',');
+    g_form.clearOptions("workflow_parameters");
+    g_form.setReadOnly('workflow_parameters', false);
+    for (var key = 0; key < choices.length; key++) {
+        g_form.addOption("workflow_parameters", choices[key], choices[key]);
+    }
+}
+
+function onResponseOutput(serverResponse) {
+    var choices = serverResponse.responseXML.documentElement.getAttribute("answer");
+    choices = choices.split(',');
+    g_form.clearOptions("output_parameters");
+    g_form.setReadOnly('output_parameters', false);
+    for (var key = 0; key < choices.length; key++) {
+        g_form.addOption("output_parameters", choices[key], choices[key]);
+    }
 }]]></script>
         <sys_class_name>sys_script_client</sys_class_name>
         <sys_created_by>dev.sharmaa</sys_created_by>
@@ -46,15 +63,15 @@ function onResponseInput(serverResponse) {
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>d9ed98701bfc7c901749ed34604bcbed</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_name>OnChange GetWorkflowParamChoiceList</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_client_d9ed98701bfc7c901749ed34604bcbed</sys_update_name>
-        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
-        <sys_updated_on>2023-03-24 07:28:51</sys_updated_on>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2024-01-19 08:37:29</sys_updated_on>
         <table>x_aetp_ae500_autotask_template</table>
         <type>onChange</type>
         <ui_type>10</ui_type>

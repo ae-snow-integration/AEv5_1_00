@@ -11,12 +11,18 @@
         <name>Hide MapAttributes Button on Form Banner</name>
         <order/>
         <script><![CDATA[function onLoad() {
-var items = $$('BUTTON').each(function(item){
-   if(item.innerHTML.indexOf('Map Attributes') > -1){
-      item.hide();
-      throw $break; //Exit after hiding the first 'Submit' button  
-   }
-});
+    var items = $$('BUTTON').each(function(item) {
+        if (item.innerHTML.indexOf('Map Attributes') > -1) {
+            item.hide();
+            throw $break; //Exit after hiding the first 'Submit' button  
+        }
+    });
+    var items2 = $$('BUTTON').each(function(item2) {
+        if (item2.innerHTML.indexOf('Map Output Attributes') > -1) {
+            item2.hide();
+            throw $break; //Exit after hiding the first 'Submit' button  
+        }
+    });
 }]]></script>
         <sys_class_name>sys_script_client</sys_class_name>
         <sys_created_by>dev.sharmaa</sys_created_by>
@@ -24,15 +30,15 @@ var items = $$('BUTTON').each(function(item){
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>980b3fa01b5d7410e4546395604bcb38</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>1</sys_mod_count>
         <sys_name>Hide MapAttributes Button on Form Banner</sys_name>
         <sys_overrides/>
         <sys_package display_value="AutomationEdge" source="x_aetp_ae500">8a3a3d7ddb757300717cfdb61d961957</sys_package>
         <sys_policy/>
         <sys_scope display_value="AutomationEdge">8a3a3d7ddb757300717cfdb61d961957</sys_scope>
         <sys_update_name>sys_script_client_980b3fa01b5d7410e4546395604bcb38</sys_update_name>
-        <sys_updated_by>AE_Dev_Vaibhav_Tore</sys_updated_by>
-        <sys_updated_on>2022-11-14 18:31:32</sys_updated_on>
+        <sys_updated_by>dev.sharmaa</sys_updated_by>
+        <sys_updated_on>2024-02-06 17:33:40</sys_updated_on>
         <table>x_aetp_ae500_autotask_template</table>
         <type>onLoad</type>
         <ui_type>10</ui_type>
